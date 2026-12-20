@@ -12,6 +12,22 @@ had only small fixes.
 
 ---
 
+## 1.0.2 · Dec 20, 2026
+
+- Every page now loads its saved settings, however you open it. Safety and Cloud AI keep Save off until the settings
+  have loaded, and show a Try again notice if loading fails.
+- Damaged settings and key files are now kept aside, never written over. Voice runs on safe defaults and the
+  Dashboard says so until you save the Safety page.
+- Speakers Voice can't use are kept and listed on the Speakers page with a Remove button.
+- Stricter "yes" before unlocking, opening or disarming: a reply that asks something back, or "sure" in the middle of
+  a sentence, no longer counts.
+- Voice checks a door or lock again before acting, so it never sends a second "open" to a door that is already open
+  or moving.
+- The Safety page checks your away modes against your house's real modes, and says plainly that routines skip its
+  rules.
+- Getting started now says to use your speaker's own wake word (most start with "Okay Nabu").
+- The Echo setup guides now add each Echo with its own key, and list FreeKiosk as the optional alternative.
+
 ## 1.0.1 · Dec 20, 2026
 
 - History now shows one row per day, newest at the top, with a total for the days shown.
