@@ -1,0 +1,261 @@
+# Skypane Voice — what's new
+
+Skypane Voice is developed in a private repository; this is the plain-words list of what each build added or fixed. Newest first.
+
+Voice is **still under heavy development, and we are making great headway.** It is with a small group of testers
+only and is not public yet. Build numbers ran from 0.3.0-dev.1 to 0.3.0-dev.100 (after earlier 0.1 and 0.2 work),
+then 1.0.0.
+
+A note on the history: exact records weren't kept for the early builds, so builds before dev.48 are **grouped** at
+the bottom of this page and their dates are approximate (the date for dev.58 is approximate too). Builds not listed
+had only small fixes.
+
+---
+
+## 1.0.0 · Dec 20, 2026
+
+- **Released to testers.**
+- Speech start-up is more reliable, and the "speech is stuck" notice is clearer.
+- Models from the catalog are checked again, to make sure they are complete and genuine, before you use or test them.
+- Sharing your local AI test results is simpler: one Share switch. (Not fully live yet.)
+- Updated the local AI engine, which fixes a big slowdown on NVIDIA, AMD and Intel graphics.
+- Echo Spot: the mute button step no longer needs extra access on the device. Setup guides are linked from Voice.
+- Adding time to a timer now tells you how much time is left.
+- Rename a timer by voice (Voice's own timers for now; Skypane timers will follow).
+- Voice checks in with Skypane Satellite tablets more often. Includes Skypane Satellite 0.7.1.
+- "Set up again" for a speaker that was reset.
+- Better logging when a speaker hears nothing.
+
+## dev.100 · Dec 19, 2026
+
+- More speech recognition models to choose from.
+- Speech recognition can run separately from the local AI, so both stay fast.
+- First step toward sharing local AI test results.
+
+## dev.99 · Dec 19, 2026
+
+- Updated the local AI engine.
+
+## dev.98 · Dec 19, 2026
+
+- One install for every graphics card (NVIDIA, AMD and Intel).
+
+## dev.96 – dev.97 · Dec 19, 2026
+
+- **Model catalog:** downloads are checked to make sure they are complete and genuine, top-10 lists for each kind of
+  graphics card, and your own custom models.
+
+## dev.95 · Dec 19, 2026
+
+- New "Converted Echos" tiles for the EchoMuse Echo Dot and converted Echo Show and Spot devices.
+
+## dev.94 · Dec 19, 2026
+
+- The sign-in page now matches Skypane Manager.
+
+## dev.93 · Dec 18, 2026
+
+- The EchoMuse add-on download is now checked to make sure it is complete and genuine.
+
+## dev.92 · Dec 18, 2026
+
+- Setup steps for the top 10 voice speakers (12 models).
+
+## dev.91 · Dec 18, 2026
+
+- **New speaker setup guide** with "Is this your speaker?".
+- Speakers that can't be secured are added only after you agree.
+
+## dev.90 · Dec 18, 2026
+
+- NVIDIA graphics card support for local AI.
+
+## dev.89 · Dec 17, 2026
+
+- **Encrypted link to Skypane Satellite tablets** (with Skypane Satellite 0.7.0). New tablets need a tap on Allow.
+
+## dev.88 · Dec 15, 2026
+
+- Repeating alarms ("every weekday").
+
+## dev.87 · Dec 15, 2026
+
+- "Alarm 8:30 am" now works.
+
+## dev.86 · Dec 15, 2026
+
+- A speaker's alarms include the alarms on its linked panel.
+
+## dev.85 · Dec 15, 2026
+
+- Ask about your alarms, and snooze them.
+
+## dev.83 – dev.84 · Dec 15, 2026
+
+- More ways of saying alarms are understood, even when misheard.
+
+## dev.82 · Dec 15, 2026
+
+- **Spoken alarms are real Skypane alarms**, so they show up on your Skypane panels too (needs a recent Skypane
+  Manager).
+
+## dev.81 · Dec 14, 2026
+
+- Includes Skypane Satellite 0.6.10.
+
+## dev.80 · Dec 14, 2026
+
+- Includes Skypane Satellite 0.6.9.
+
+## dev.79 · Dec 14, 2026
+
+- **Alarms at a clock time.**
+- Includes Skypane Satellite 0.6.8.
+
+## dev.78 · Dec 14, 2026
+
+- Requests from the phone app need the phone PIN where a device requires it.
+
+## dev.77 · Dec 12, 2026
+
+- The red mute light works on the Echo Show 5 (1st gen) and Echo Show 8.
+
+## dev.76 · Dec 12, 2026
+
+- Voice finds speakers that moved to a new network address.
+- Mute button on the Echo Show 5 (1st gen).
+
+## dev.75 · Dec 12, 2026
+
+- Speakers can be linked to their own Skypane panel.
+
+## dev.74 · Dec 12, 2026
+
+- Cancel timers the way people really ask.
+
+## dev.73 · Dec 11, 2026
+
+- Commands said during the wake chime are no longer lost.
+
+## dev.72 · Dec 11, 2026
+
+- Includes Skypane Satellite 0.6.5: screen brightness can go all the way down.
+
+## dev.71 · Dec 11, 2026
+
+- Includes Skypane Satellite 0.6.4.
+
+## dev.70 · Dec 10, 2026
+
+- Includes Skypane Satellite 0.6.3: soft screen off, touch to wake.
+
+## dev.69 · Dec 10, 2026
+
+- The Echo Show settings on the Speakers page keep your changes.
+
+## dev.68 · Dec 10, 2026
+
+- Pairing Echo Shows on any home network.
+
+## dev.66 – dev.67 · Dec 10, 2026
+
+- Android buttons hidden on tablets, and device list refresh.
+
+## dev.65 · Dec 9, 2026
+
+- **Includes Skypane Satellite 0.6.0:** voice speaker and Skypane panel in one app.
+
+## dev.64 · Dec 9, 2026
+
+- Skypane Satellite can update itself through Voice.
+
+## dev.63 · Dec 9, 2026
+
+- Timers you set on an Echo show up on its linked Skypane panel.
+
+## dev.62 · Dec 9, 2026
+
+- Voice sets up the mute button on the Echo Show 5 (2nd gen) for you.
+
+## dev.60 – dev.61 · Dec 8, 2026
+
+- Fixes for adding an Echo Show over Wi-Fi.
+
+## dev.59 · Dec 8, 2026
+
+- **Add a converted Echo Show or Spot over Wi-Fi.** Voice installs Skypane Satellite for you.
+
+## dev.58 · Dec 8, 2026
+
+- If speech recognition gets stuck, Voice shows a notice so you can restart it, then uses a simpler mode for a day.
+
+## dev.57 · Dec 4, 2026
+
+- Speech recognition on the graphics card.
+- A list of words Voice should expect to hear.
+- A way to test speech recognition with a recorded clip.
+
+## dev.56 · Dec 3, 2026
+
+- Voice reports its AI status to Skypane's AI card.
+
+## dev.54 – dev.55 · Dec 3, 2026
+
+- **Cloud balance tracking** (pay as you go or monthly), a low-balance notice, and a stop at $0.
+
+## dev.53 · Dec 3, 2026
+
+- Usage counts, a "Who answered" card and a History page.
+- A gauge that shows how much memory local AI uses, to help you pick a model size.
+
+## dev.52 · Dec 3, 2026
+
+- Fixed long conversations running out of room.
+
+## dev.51 · Dec 3, 2026
+
+- **Chat with Voice from the Skypane phone app.**
+
+## dev.49 · Dec 1, 2026
+
+- **New Devices page:** Use, Ask, Off or Hide for each device. All devices are shown by default.
+
+## dev.48 · Dec 1, 2026
+
+- **Routines:** your own phrases, steps that can ask Voice, and a choice of reply.
+
+## dev.33 – dev.47 · Nov 26 – 29, 2026 (grouped)
+
+- **dev.46 – dev.47:** Whisper mode tuning and a whisper sensitivity setting.
+- **dev.39 – dev.44:** Whisper mode: whisper a command and the answer comes back quieter.
+- **dev.37:** Better at telling your voice from a TV in the room.
+- **dev.36:** Listens for speech right after the wake word.
+- **dev.34 – dev.35:** Messages to the Skypane phone app, timers and lists through Skypane, asking which timer to
+  cancel when there's more than one, and fixes.
+- **dev.33:** Fixes for Echo Shows running our earlier voice app (a repeated reminder on screen).
+
+## dev.12 – dev.31 · Nov 21 – 25, 2026 (grouped)
+
+- **dev.30 – dev.31:** EchoMuse add-on built into Voice (off by default) for the Echo Dot.
+- **dev.28:** Echo Show 8 added as a speaker.
+- **dev.27:** First Echo Dot (2nd gen) working through EchoMuse.
+- **dev.20:** Cloud AI page: Claude, ChatGPT or compatible services, keys stored encrypted, and a monthly spend limit.
+- **dev.19:** A page that shows what Voice is doing, for troubleshooting.
+- **dev.16:** Voice lets you know when an answer is taking a moment.
+- **dev.12:** Speaker updates and "Find new speakers".
+
+## dev.1 – dev.11 · Nov 19 – 21, 2026 (grouped)
+
+- One Docker container.
+- Owner sign-in with a setup code.
+- Joins Skypane with a code.
+- ESPHome speakers work with no Home Assistant (first speaker test passed).
+- Three brains: built-in instant commands, local AI and cloud AI.
+- Voices to choose from (dev.9).
+- Voice secures the connection to a reset speaker (dev.9).
+- Settings for each speaker: wake word, light, volume and follow-up time (dev.9).
+- Early fixes (dev.10 – dev.11).
+
+## 0.1 – 0.2 · before Nov 19, 2026 (grouped)
+
+- Early experiments and planning before the 0.3.0 development builds.
