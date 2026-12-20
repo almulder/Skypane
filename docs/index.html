@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What's in Skypane</title>
-<meta name="description" content="Browse what Skypane, the Hubitat wall-panel dashboard, can do: panels, cards, device drawings, themes, integrations and every release.">
+<meta name="description" content="Browse what Skypane can do: the Manager and wall panels, the Skypane app for phones and Skypane Voice. Panels, cards, device drawings, the family map, voice control, integrations and every release.">
 <link rel="icon" href="../assets/icon-256.png">
 <style>
 :root {
@@ -147,9 +147,12 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
     <img src="../assets/skypane-header.png" alt="Skypane — Dashboard Designer for Hubitat" width="540" height="516">
     <div>
       <h2>What's in Skypane</h2>
-      <p>Skypane turns a wall tablet into a beautiful, easy dashboard for a Hubitat home, all set up from one web page, the
-        Manager. Browse what it can do by category, search for a feature, or pick a release to see what it added.</p>
-      <div class="badges"><span class="badge ver" id="latest"></span><span class="badge dev">Under heavy development</span><span class="badge">Runs on your own network</span></div>
+      <p>Skypane turns wall tablets and phones into a beautiful, easy dashboard for a Hubitat home, all set up from one web
+        page, the Manager. It comes in three parts: the <b>Skypane Manager</b> (the server, the Manager and the wall panels),
+        the <b>Skypane app</b> for phones, with a private family map where your family keeps all of its own data, and
+        <b>Skypane Voice</b> for private voice control. Browse what they can do by category, search for a feature, or pick a
+        release to see what it added.</p>
+      <div class="badges"><span class="badge ver" id="latest"></span><span class="badge dev">Under heavy development, making great headway</span><span class="badge" id="stats"></span><span class="badge">Runs on your own network</span></div>
     </div>
   </div>
 
@@ -158,12 +161,12 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
       <rect width="56" height="56" rx="14" fill="rgba(0,0,0,.25)"/><circle cx="28" cy="25" r="22" fill="url(#bg1)"/>
       <path d="M17 12h22l-5 13H22z" fill="#f3efff"/><path d="M22 25h12" stroke="#c4b5fd" stroke-width="2"/><circle cx="28" cy="30" r="4.5" fill="#ffd27a"/>
       <path d="M28 25v-13" stroke="#6d5bb8" stroke-width="1.5"/><rect x="18" y="44" width="20" height="3" rx="1.5" fill="#a78bfa"/><path d="M28 34v10" stroke="#a78bfa" stroke-width="2.5"/></svg>
-    <div><b>See all ~1,500 device drawings</b><span>Lights, appliances, plants, people, pets and more, every one built into Skypane. Try their colors and menus in the gallery.</span></div>
+    <div><b>See all 1,600+ device drawings</b><span>Lights, appliances, plants, people, pets and more, every one built into Skypane. Try their colors and menus in the gallery.</span></div>
     <span class="go">Open the gallery ↗</span>
   </a>
 
   <section id="features" aria-labelledby="fh">
-    <div class="sh"><h2 id="fh">Features</h2><small>What Skypane can do so far</small></div>
+    <div class="sh"><h2 id="fh">Features</h2><small>What Skypane can do so far, across all three parts</small></div>
     <div class="tools">
       <label class="qwrap"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 11l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         <input class="q" id="q" type="search" placeholder="Search features…" aria-label="Search features" autocomplete="off"></label>
@@ -175,15 +178,18 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
   </section>
 
   <section id="releases" aria-labelledby="rh">
-    <div class="sh"><h2 id="rh">Release timeline</h2><small>Pick a version to see what it added · full list in <a href="https://github.com/almulder/Skypane/blob/main/CHANGELOG.md">CHANGELOG.md</a></small></div>
+    <div class="sh"><h2 id="rh">Release timeline</h2><small>Pick a part and a version to see what it added · full list in <a id="logl" href="https://github.com/almulder/Skypane/blob/main/manager/CHANGELOG.md">manager/CHANGELOG.md</a></small></div>
+    <div class="chips" id="parts" role="group" aria-label="Skypane part"></div>
     <div class="tl">
       <div class="rail" id="rail" role="tablist" aria-label="Releases" aria-orientation="vertical"></div>
       <div class="rel" id="rel" role="tabpanel" tabindex="0"></div>
     </div>
   </section>
 
-  <p class="foot">Skypane is built in a private repository; there are no public downloads or install guides right now. Ideas and
-    questions are welcome: <a href="https://github.com/almulder/Skypane/issues">open an issue</a>.</p>
+  <p class="foot">Skypane is still under heavy development, and making great headway. All three parts are built in private
+    repositories, so there are no public downloads or install guides right now; whenever a part ships something, its
+    changelog on GitHub is updated too. Ideas and questions are welcome:
+    <a href="https://github.com/almulder/Skypane/issues">open an issue</a>.</p>
 </main>
 
 <script>
@@ -201,7 +207,12 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
     drawings: I('<path d="M8 3h8l-2 7h-4z"/><path d="M12 10v3"/><circle cx="12" cy="15.5" r="2.5"/><path d="M5 21h14"/>'),
     looks: I('<path d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.8 2-1.8 0-1.3-1-1.6-1-2.7 0-1 .8-1.5 2-1.5h2a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7" r="1"/>'),
     family: I('<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><circle cx="12" cy="13" r="2"/><path d="M8.5 20c.5-2 1.8-3 3.5-3s3 1 3.5 3"/>'),
+    phones: I('<path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>'),
+    app: I('<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18.5h2"/><rect x="8.5" y="5.5" width="3" height="3" rx=".6"/><rect x="12.5" y="5.5" width="3" height="3" rx=".6"/><rect x="8.5" y="10" width="3" height="3" rx=".6"/><rect x="12.5" y="10" width="3" height="3" rx=".6"/>'),
+    voice: I('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21M9 21h6"/>'),
     setup: I('<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/>'),
+    security: I('<path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>'),
+    plugins: I('<path d="M10 4.5a2 2 0 0 1 4 0V6h4v4h-1.5a2 2 0 0 0 0 4H18v4h-4v-1.5a2 2 0 0 0-4 0V18H6v-4h1.5a2 2 0 0 0 0-4H6V6h4z"/>'),
     hubitat: I('<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>'),
     unifi: I('<path d="M2 9a15 15 0 0 1 20 0"/><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/>'),
     protect: I('<rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 11l5-3v8l-5-3"/><circle cx="9.5" cy="12" r="2"/>'),
@@ -211,15 +222,17 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
     unraid: I('<rect x="3" y="4" width="18" height="5" rx="1.5"/><rect x="3" y="10" width="18" height="5" rx="1.5"/><rect x="3" y="16" width="18" height="4" rx="1.5"/><path d="M7 6.5h.01M7 12.5h.01M7 18h.01"/>')
   };
 
-  /* ---------- data (from the public CHANGELOG.md) ---------- */
+  /* ---------- data (from the public changelogs and READMEs) ---------- */
   const CATS = [
-    ["panels", "Panels & layouts"], ["cards", "Cards"], ["drawings", "Device drawings"], ["looks", "Looks & themes"],
-    ["family", "Home & family"], ["setup", "Manager & setup"], ["hubitat", "Hubitat"], ["unifi", "UniFi Network"],
-    ["protect", "Protect & cameras"], ["sonos", "Sonos & music"], ["ups", "UPS & power"], ["bambu", "Bambu Lab 3D printers"],
-    ["unraid", "Unraid servers"]
+    ["panels", "Panels & layouts"], ["cards", "Cards"], ["drawings", "Device drawings"], ["looks", "Looks & screensavers"],
+    ["family", "Home & family"], ["phones", "Phones & family map"], ["app", "Skypane app"], ["voice", "Skypane Voice"],
+    ["setup", "Manager & setup"], ["security", "Security & remote access"], ["plugins", "Plugins & integrations"], ["hubitat", "Hubitat"],
+    ["unifi", "UniFi Network"], ["protect", "Protect & cameras"], ["sonos", "Sonos & music"], ["ups", "UPS & power"],
+    ["bambu", "Bambu Lab 3D printers"], ["unraid", "Unraid servers"]
   ];
   const CN = Object.fromEntries(CATS);
-  /* [category, title, text, version] */
+  /* [category, title, text, version, "in"?]; Manager versions are bare, app and Voice ones start with "app " / "Voice ".
+     A fifth item "in" means the first version isn't recorded: the button then says "In …" instead of "Since …". */
   const F = [
     ["panels", "One layout per tablet", "Build each wall tablet's layout by drag and drop in the Manager's layout builder, with ready-made templates.", "3.0.0"],
     ["panels", "Builder settings in tabs", "A card's settings are split into Shows · Style · Actions · When · Place, and the page's into Page · Look · Dock · Grid. A dot marks a tab with something set.", "3.0.39"],
@@ -227,47 +240,187 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
     ["panels", "Card and page templates", "Save one card or a whole page as a template and reuse it anywhere.", "3.0.39"],
     ["panels", "One blank card for everything", "Place devices, fans, text, values, pictures, gates and bins anywhere on a blank card, with alignment guides.", "3.0.5"],
     ["panels", "Undo and redo everywhere", "Buttons and the usual keyboard shortcuts, plus a trash with Restore. Something in use can't be deleted by accident.", "3.0.5"],
-    ["panels", "Room pages and the room bar", "Room pages fill themselves in for every room; the room bar goes on any edge, with its own style.", "3.0.4"],
+    ["panels", "Room pages and the room bar", "Room pages filled themselves in for every room (since 3.0.45 they are pages, see below); the room bar goes on any edge, with its own style.", "3.0.4"],
     ["panels", "Panels pair with a code", "A new tablet shows a code; approve it in the Manager. A panel only works on the tablet you approved.", "3.0.2"],
     ["panels", "Fonts per panel, page or card", "Twenty fonts built in, or import your own. Panels never need the internet for them.", "3.0.12"],
+    ["panels", "Pages replace Rooms", "A panel shows pages, and one page can be on several panels. Manage → Pages is the library of every page; saving a shared page asks whether to save it for all.", "3.0.45"],
+    ["panels", "Pages from your Hubitat rooms", "Create pages from your Hubitat rooms, filled with ordinary cards you can edit one by one.", "3.0.48"],
+    ["panels", "Copy, cut and paste cards", "Across pages and panels, with keyboard shortcuts.", "3.0.65"],
+    ["panels", "Real screen sizes", "The layout editor's grid uses the screen's real pixels, with pixel-exact moves, and you can pick a screen by brand and model.", "3.0.67"],
+    ["panels", "Pages before the tablet arrives", "Build a panel's pages before its tablet is even there.", "3.0.68"],
+    ["panels", "Swipe between pages", "Page dots to tap and jump, or hide the bar and get around by swiping.", "3.1.028"],
+    ["panels", "Swipe-in room bar", "The room bar stays off screen until you slide it in from the edge, also over music and framed pages.", "3.1.011"],
+    ["panels", "Round screens (Echo Spot)", "Seven built-in round pages (Home, Clock, Weather, Light, Thermostat, Scenes, Now playing); alerts, keypad, PIN pad and clock all fit the circle.", "3.1.024"],
+    ["panels", "Your own round pages", "Style, reorder or hide the round screens in the builder, or add your own round page.", "3.1.027"],
+    ["panels", "Replace a panel's tablet", "Swap the tablet without setting it up again: pages, settings, alarms and speaker links stay. A reinstalled tablet is recognized, and a panel's setup can be copied to a new one.", "3.1.060"],
+    ["panels", "Panel Settings that fill the screen", "As many columns as fit on every tablet, and inside the circle on round screens.", "3.1.062"],
+    ["panels", "Settings even when Skypane is away", "Panel Settings open even when Skypane can't be reached, with the same panel PIN, so you can fix Wi-Fi.", "3.1.066"],
+    ["panels", "Edge margin for the whole panel", "Picked up within seconds without a reload, and a Settings gear that can be turned off.", "3.1.061"],
 
     ["cards", "Mix-and-match cards", "The Unraid card lets every part pick its own look (ring, tile, bar, list), order and on / off per card size, with presets to start from.", "3.0.40"],
     ["cards", "Devices card", "Lights, switches, readings, buttons, locks, fans and scenes as a list, tiles, freeform or one big item. Press and hold for more options.", "3.0.4"],
     ["cards", "Garage doors", "One to four doors with a building look: roof, wall and door colors, windows. A vibration sensor can show Opening and Closing.", "3.0.11"],
+    ["cards", "Garage doors with any sensors", "Any mix of opener, contact sensor and tilt sensor, with doors drawn to look like yours.", "3.0.65"],
     ["cards", "Gates", "Up to four sets of gates in ten animated ways a gate opens. Always asks first, then the PIN.", "3.0.13"],
-    ["cards", "Bins / Trash", "Animated bins that fill up until pickup day, real schedules, holiday shifts and a reminder with a button.", "3.0.4"],
+    ["cards", "Bins / Trash", "Animated bins that fill up until pickup day, real schedules, holiday shifts and a reminder with a button. Hold to mark the bins out.", "3.0.4"],
     ["cards", "Timers & countdowns", "One button to start, pause and resume; lights can flash and house speakers can speak when time is up.", "3.0.26"],
+    ["cards", "Timer card", "Works like a phone's timer and keeps running through reloads.", "3.0.62"],
     ["cards", "Weather", "1 to 14 days, tap a day for its hours, warnings as alerts. Weather from Open-Meteo, OpenWeatherMap or a Hubitat device.", "3.0.4"],
     ["cards", "Notifications", "Alerts from Hubitat in a compact or list card, up to 100 at a time.", "3.0.5"],
     ["cards", "Picture screensaver", "Photos with a calm clock at night, optional weather and a status line; wakes on a motion sensor or a touch.", "3.0.13"],
+    ["cards", "Alarm keypad", "74 keypad drawings for the keypad and PIN prompts, with mode keys you set yourself (label, action, hold to press), including Panic, Fire and Medical.", "3.0.51"],
+    ["cards", "Parts tab in the builder", "Tie each part of a drawing to a device for that card, show up to 16 values per device, and size sliders up to 500%.", "3.0.75"],
+    ["cards", "Round thermostat modes", "Pick Heat, Cool, Fan, Auto or Off right on a round screen.", "3.1.034"],
 
-    ["drawings", "About 1,500 device drawings", "Skypane's own drawings in 16 groups, each showing its device live: on / off, brightness and color, fan speed, shade position, a plant's moisture.", "3.0.36"],
+    ["drawings", "More than 1,600 device drawings", "Skypane's own drawings in 16 groups, each showing its device live: on / off, brightness and color, fan speed, shade position, a plant's moisture. About 1,500 arrived in 3.0.36; 1,603 by 3.0.50.", "3.0.36"],
     ["drawings", "Drawing pickers", "Pick a drawing per device for the whole house, or per card from the Drawings tab with search.", "3.0.36"],
     ["drawings", "Colors, menus and scenery", "Per drawing: its colors, its menus (model, style) and its own scenery on or off. No circle or square behind it.", "3.0.37"],
     ["drawings", "Plant and tree builders", "Pick the plant, the pot, the pot's color and the flowers' color.", "3.0.36"],
     ["drawings", "People & pets", "People with outfits, hair, glasses, skin tones and mobility aids who show home or away; dogs and cats; pet habitats that warn outside the animal's range.", "3.0.38"],
     ["drawings", "Chicken coops", "With the auto door, heat lamp, light and waterer.", "3.0.38"],
+    ["drawings", "Multi-Function Images", "Each part of a drawing follows its own device: a fridge's doors, a washer and dryer, a fan and its light. About 400 drawings have parts.", "3.0.44"],
+    ["drawings", "Devices+", "One drawing for several devices, such as washer & dryer, TV + soundbar, double ovens or pool & hot tub.", "3.0.78"],
+    ["drawings", "Appliances in their own words", "Appliance states show their own words (\"Washer · Stop\"), with a Show the name switch.", "3.0.77"],
 
     ["looks", "Nearly 30 themes", "Each with Light, Dark and Night, its own variants and color palettes, and a Home and room template.", "3.0.13"],
     ["looks", "Premium themes", "Lucent, Reach, Residence, Alpine Lake and Pine Mist draw their own cards.", "3.0.21"],
     ["looks", "Kids themes", "Fifteen simple, playful themes with 60 animated characters that blink, wave and jump when tapped.", "3.0.18"],
     ["looks", "Backgrounds for any theme", "Use any theme's background with any theme, or your own pictures and slide shows.", "3.0.14"],
     ["looks", "Animated sky", "The real sun, moon, clouds and weather, in the theme's colors or realistic ones, with weather effects behind or in front of the cards.", "3.0.0"],
+    ["looks", "Online photos and Aerial videos", "Screensavers and rotating backgrounds from online photos and aerial video clips.", "3.0.44"],
+    ["looks", "One photo and video library", "One shared library for the whole house, by category, with Fetch more, Fetch new and your own space limit. Panels just pick which categories play.", "3.1.069"],
+    ["looks", "Alarms screen on every panel", "Like a phone's Clock app: flip an alarm on or off, spin the wheels to change it, or tap + to add one. 20 alarm tones, or your own.", "3.1.073"],
+    ["looks", "Calm clock in the dark", "A calm clock when the room is dark, with size, font, color and date choices.", "3.1.021"],
+    ["looks", "Readable, burn-in-friendly clock", "Screensaver clock and info opacity, plus an outline (Crisp, Soft glow or Off) that stays readable on light pictures.", "3.1.069"],
+    ["looks", "Night dimming", "Dimming that follows the room light, extra dimming in the dark, and brightness down to 0%.", "3.0.64"],
+    ["looks", "Smoother weather effects", "Up to 60 frames a second.", "3.0.64"],
+    ["looks", "Clock card styling", "Clock card color, tint and shadow controls.", "3.1.023"],
+    ["looks", "Wake on motion with the tablet's camera", "The tablet's own camera can wake the screen.", "3.0.52.5"],
 
     ["family", "Personal views", "The panel puts the person at it first: their rooms, calendar, to-dos and favorites. By itself when only one person is home, or with one tap.", "3.0.21"],
     ["family", "Holiday calendars", "By country and state, with Federal, State, Observances and Religious kept apart, and a Popular only switch.", "3.0.27"],
     ["family", "Calendars, lists and notes", "Calendars with event icons, to-do lists and a family note board you can fill from Hubitat rules.", "3.0.5"],
     ["family", "Panel PIN", "Guards locks, the alarm, garage doors and anything else you choose. Checked by the server, never stored on the tablet.", "3.0.2"],
     ["family", "Guest Wi-Fi", "A QR code card for guests; panels can hide the calendar while guests stay.", "3.0.0"],
+    ["family", "Quantities and list icons", "List items get quantities (\"Eggs ×12\"), also by voice and from Hubitat rules, and lists get icons.", "3.0.71"],
+    ["family", "People first", "Add everyone who lives here, with their phones, presence sensors, calendars, a login and one color everywhere.", "3.0.98"],
+
+    ["phones", "Phones get their own tab", "Phones have their own tab in the Manager, with their own pages (a simple List or free layout).", "3.0.82"],
+    ["phones", "Add a phone with a QR code", "In one step on your home Wi-Fi.", "3.0.84"],
+    ["phones", "Home or away from the app", "Each phone's Hubitat device works as a presence sensor.", "3.0.87"],
+    ["phones", "Push notifications", "To the Skypane app, encrypted per phone, even when the app is closed. Hubitat alerts arrive with their real words, once per message.", "3.0.86"],
+    ["phones", "Notifications per person", "A switch for each kind of push, quiet hours, Recent pushes and Send a test push. Life-safety alerts can't be turned off.", "3.1.022"],
+    ["phones", "Maps & Places", "One map with Family, Trips and Places side by side: live positions, trip replay, map layers and satellite pictures.", "3.1.048"],
+    ["phones", "Trip playback", "Heading-up, follow the car, and trip events such as hard braking or speeding on the map.", "3.1.025"],
+    ["phones", "Places with arrive and leave alerts", "Who gets each place, a home area you move and size yourself, and arrive and leave delays.", "3.0.100"],
+    ["phones", "Family alerts", "No Show (\"hasn't reached School by 3:30\"), severe weather where someone is, low battery and a weekly driving summary.", "3.1.001"],
+    ["phones", "\"I'm in trouble\" and \"… is safe\"", "Help alerts and speed alerts from the family's phones.", "3.0.100"],
+    ["phones", "Crash alerts", "To the phones a person picked, with the nearest street and town; panels show who and when, never where.", "3.0.88"],
+    ["phones", "Trips", "Trips from the Skypane app, each with its path on a map.", "3.0.88"],
+    ["phones", "Driving alerts you choose", "Hard braking, rapid acceleration, high speed and phone use are always recorded; you pick which ones alert.", "3.1.070"],
+    ["phones", "Trips & mileage", "A permanent trip log with tags, vehicles and notes, and PDF, Excel or CSV exports for work mileage and taxes.", "3.1.086"],
+    ["phones", "Who can see whom", "Who sees whom on the map, who can see trips and how far back, and approximate location.", "3.1.001"],
+    ["phones", "Asked, never located", "A paused phone is asked instead of located; only its owner can allow being located without being asked.", "3.1.059"],
+    ["phones", "Live location links", "Share your live location with a link that runs out.", "3.0.100"],
+    ["phones", "Phone access", "Device groups given to each person as View or Control, with mode and alarm rights.", "3.1.006"],
+    ["phones", "Schedules for kids' phones", "Weekly schedules with overrides and a calendar view; access switches on time, even with the app closed.", "3.1.007"],
+    ["phones", "A person's own panel", "A wall panel that shows only that person's devices and follows their schedule.", "3.1.008"],
+    ["phones", "Monitor", "Groups that show \"All good\", \"Issue\" or \"Alert\" on a phone's Home screen.", "3.1.021"],
+    ["phones", "Shopping trips", "A list sent to phones syncs live, shows who got what, and clears when everyone is home.", "3.1.047"],
+    ["phones", "Replace a phone, keep everything", "A new phone takes over the old one's pages, settings, trips and Hubitat device.", "3.0.97"],
+    ["phones", "Map icons", "A map icon for each person, or your own picture, the same everywhere.", "3.0.96"],
+    ["phones", "Family and Travel map cards", "Who's home or away on a wall panel, as a list or a live map. Trips never show on a wall.", "3.0.89"],
+
+    ["app", "Your dashboards on your phone", "The same dashboard pages as your Skypane panels, on the phone. Swipe between pages.", "app 0.1 – 0.19"],
+    ["app", "Pages kept on the phone", "You still see the last copy when the connection drops.", "app 0.25.1"],
+    ["app", "Your family, your data", "Like Life360, except locations, places, trips and alerts go to your own Skypane at home. No third-party location cloud, never sold, no ads.", "app 0.38.2", "in"],
+    ["app", "Live family map", "Tap someone for their street address, last seen, battery and speed; a people list, map styles and a dark map at night.", "app 0.20 – 0.23"],
+    ["app", "GPS tab", "The family map, people, trips and places in one tab.", "app 0.38.0"],
+    ["app", "Home and places from Skypane", "One shared Home for the family with arrive and leave alerts; you're never alerted about your own comings and goings.", "app 0.30.0"],
+    ["app", "Arrive and leave waits", "A place can wait a little before counting an arrival or a departure, so a quick drive past the edge doesn't alert.", "app 0.30.1"],
+    ["app", "Trip log", "After a trip the app can ask \"What was this trip?\": tag it, pick the vehicle, mark passengers, keep track of the miles.", "app 0.37.0"],
+    ["app", "Family trips", "See trips of family members who share them with you, and choose who can see yours.", "app 0.26.1"],
+    ["app", "Help and crash alerts", "\"I'm in trouble\" sends your location and address with one press; crash detection alerts your family unless you cancel.", "app 0.1 – 0.19"],
+    ["app", "Full-screen life-safety alarms", "Help, crash, smoke and gas alerts are loud, full-screen alarms that get through Do Not Disturb.", "app 0.25.0"],
+    ["app", "Locate a phone, with consent", "A paused phone's owner chooses Share once, Resume sharing or Not now, and always sees who located them and when.", "app 0.35.0"],
+    ["app", "Pause sharing", "From the app, a quick-settings tile or the tracking notification; your family is told, so nobody worries.", "app 0.35.0"],
+    ["app", "Home and Devices tabs", "Your favorites (up to 12) as buttons or rows, and your devices in groups: lights with dimming and color, locks, garage doors, thermostats, modes and more.", "app 0.26.0"],
+    ["app", "Instant icons", "A tap shows the result right away while the house catches up.", "app 0.35.2"],
+    ["app", "Monitor at a glance", "Green \"All good\", orange for an issue, red for an alert, live.", "app 0.27.0"],
+    ["app", "Lists and shopping trips", "Shared household lists that work offline; mark what you got and how many, so the family knows what's still needed.", "app 0.29.0"],
+    ["app", "Notification settings", "Choose which kinds of alerts you get and from which level up, quiet hours and sounds. Five alert levels.", "app 0.28.0"],
+    ["app", "App lock", "Its own PIN with Biometrics, and a Lock after setting from \"Always\" to \"Never\". Help and crash alerts still work while locked.", "app 0.38.2"],
+    ["app", "Forgot your PIN?", "An admin resets it from Skypane; your pairing, trips and settings stay put.", "app 0.38.1"],
+    ["app", "Phone PIN for sensitive devices", "For devices such as door locks, the app asks for your fingerprint, face or screen lock first.", "app 0.35.1"],
+    ["app", "Voice in the app", "Talk to Skypane Voice by typing or speaking, with an optional floating mic.", "app 0.31.0"],
+    ["app", "Conversation mode", "Voice answers out loud and listens again, hands-free, until you say you're done.", "app 0.38.0"],
+    ["app", "A whole new look", "Five tabs (Home, Devices, Dashboards, Lists, Family), light and dark themes that follow your phone, and a much smaller app.", "app 0.36.0"],
+
+    ["voice", "Skypane Voice joins Skypane", "The companion app for talking to your house joins Skypane with a typed code, like a panel.", "3.0.69"],
+    ["voice", "You pick Voice's devices", "Voice gets full control of the devices you give it, with every command each device has.", "3.1.038"],
+    ["voice", "Alarms by voice on the panel", "Spoken alarms show on the panel's Alarms screen with Stop and Snooze.", "3.1.036"],
+    ["voice", "Echo timers on the panel", "A timer asked of an Echo shows on its panel, with 8 countdown styles and new timer sounds.", "3.1.055"],
+    ["voice", "Speakers link themselves", "An Echo running Skypane Satellite links its own speaker to the panel it shows.", "3.1.065"],
+    ["voice", "Voice from the Skypane app", "Chosen people can talk to Skypane Voice from the phone app; away from home it never unlocks, opens or disarms.", "3.1.049"],
+    ["voice", "Notices from Voice", "Notices such as a low cloud AI balance go to phones and panels.", "3.1.051"],
+    ["voice", "AI status card", "Whether the local AI is running, and the cloud AI's balance, spending and reset date.", "3.1.053"],
+    ["voice", "Talk to your home", "Turn devices on and off, set levels and ask how things are, using the devices you already have in Skypane. One Docker container, no Home Assistant.", "Voice dev.1 – dev.11"],
+    ["voice", "Three brains", "Basic AI, built in, instant and free; an optional Local AI on your own machine; an optional Cloud AI (Claude, ChatGPT or compatible) on your own account.", "Voice dev.1 – dev.11"],
+    ["voice", "You decide what leaves the house", "Your words plus devices only when needed, questions only, or only when you ask. Speech is turned into text and back on your own machine.", "Voice 1.0.0", "in"],
+    ["voice", "Cloud AI with limits", "Keys stored encrypted, a monthly spend limit, balance tracking and a stop at $0.", "Voice dev.20"],
+    ["voice", "Local AI on any graphics card", "NVIDIA, AMD and Intel graphics, or the processor alone, from one install.", "Voice dev.98"],
+    ["voice", "Model catalog", "Suggests models that fit your machine, checks downloads are complete and genuine, and takes your own custom models.", "Voice dev.96 – dev.97"],
+    ["voice", "ESPHome speakers", "Works directly with ESPHome voice speakers and secures the connection to each one.", "Voice dev.1 – dev.11"],
+    ["voice", "Converted Echo Shows and Spots", "Skypane Satellite is a voice speaker and a Skypane panel in one app; Voice sets it up over Wi-Fi.", "Voice dev.59"],
+    ["voice", "Echo Dot through EchoMuse", "An add-on built into Voice for the Echo Dot (2nd gen).", "Voice dev.27"],
+    ["voice", "Speaker setup guide", "Walks you through each step and checks \"Is this your speaker?\" before adding one.", "Voice dev.91"],
+    ["voice", "Timers by voice", "Set, check, change, rename and cancel timers the way people really ask.", "Voice 1.0.0", "in"],
+    ["voice", "Alarms by voice", "Alarms for a clock time, repeating ones (\"every weekday\") and snooze; spoken alarms are real Skypane alarms.", "Voice dev.79"],
+    ["voice", "Lists and messages", "Add to your lists and send messages to the Skypane phone app.", "Voice dev.34"],
+    ["voice", "Weather, calendar and scenes", "Ask about the weather and what's coming up, and run your Skypane scenes.", "Voice 1.0.0", "in"],
+    ["voice", "Teach it your words", "Tell Voice what you call a device: \"pot lights means the kitchen recessed lights\".", "Voice 1.0.0", "in"],
+    ["voice", "Announcements", "Your hub can speak through your speakers in Voice's voice.", "Voice 1.0.0", "in"],
+    ["voice", "Voices and follow-ups", "Choose from many free voices; after an answer the speaker keeps listening a moment for a follow-up.", "Voice dev.9"],
+    ["voice", "Routines", "Your own phrases that run a set of steps, answering with a short reply, a simple \"OK\" or nothing.", "Voice dev.48"],
+    ["voice", "Whisper mode", "Whisper a command and the answer comes back quieter.", "Voice dev.39"],
+    ["voice", "Devices page", "Set each device to Use, Ask first, Off or Hide; routines follow the same page.", "Voice dev.49"],
+    ["voice", "Voice safety", "Unlocking and opening are off by default and need a clear spoken yes; never unlocks while you're away; the alarm is never disarmed by voice.", "Voice 1.0.0", "in"],
 
     ["setup", "Guided setup", "From the very first sign-in: home location, preferences, Hubitat, the weather, optional extras, and pairing your first tablet.", "3.0.9"],
     ["setup", "Every connection has a Test", "Connected, Not reachable, Wrong key… in plain words, before anything is saved.", "3.0.9"],
     ["setup", "Accounts for the family", "An owner, admins, family and limited logins, plus Health checks with a timeline.", "3.0.0"],
     ["setup", "Send feedback", "Report a bug or an idea right from the Manager, no GitHub account needed.", "3.0.0"],
+    ["setup", "Feedback with pictures", "Point at something, take a picture, mark it up, and follow the replies in My reports.", "3.0.59"],
+    ["setup", "Logs", "For every panel, the server and the hub (no passwords or keys), optionally sent with a feedback report.", "3.0.66"],
+    ["setup", "Skypane Satellite", "The new Android tablet app, with tablet settings in the Manager and on the panel, kept in sync.", "3.1.057"],
+    ["setup", "Ready for translations", "Messages from the server can now be translated.", "3.0.61"],
+    ["setup", "A much smaller install", "About 340 MB instead of 940 MB, with faster camera snapshots.", "3.0.59.1"],
+    ["setup", "House files kept safe", "Lists, notes, alarms, timers and calendars are saved safely and restored from the last good copy after a power cut.", "3.1.081"],
+    ["setup", "Pages that don't jump", "Ticking, toggling or sliding no longer jumps the Manager page.", "3.1.020"],
+
+    ["security", "Away from home for the app", "Nothing opened on your router; only approved phones get through, and only to their own pages.", "3.0.81"],
+    ["security", "Tailscale backup way in", "An optional second way to reach Skypane from away, through your own free Tailscale account.", "3.0.94"],
+    ["security", "Encrypted at home and away", "Skypane's own HTTPS at home, and every message between the app and Skypane encrypted.", "3.1.001"],
+    ["security", "\"Am I at home?\" can't be faked", "Another network with the same address (a hotel, an office) can't pass for home.", "3.1.088"],
+    ["security", "Phone PIN", "Fingerprint, face or screen lock for devices you mark, also in the app's Voice chat.", "3.1.041"],
+    ["security", "Deep test and code review", "Testers went through every part of Skypane, then a full code review: many security and privacy fixes.", "3.1.015"],
+    ["security", "Reset a forgotten app PIN", "Admins reset it from the phone's page; pairing, trips and settings stay.", "3.1.091"],
+    ["security", "Re-trust a phone", "A phone locked as a possible copy can be trusted again from its own page, without pairing again.", "3.1.094"],
+    ["security", "Sign out after", "A setting for how long the Manager stays signed in.", "3.0.42"],
+
+    ["plugins", "Plugins", "Import a plugin file, see everything it asks for before you install it, and each one runs on its own.", "3.0.46"],
+    ["plugins", "Install only what you use", "Integrations with Turn off and Uninstall, and plugins with catalog details.", "3.0.58"],
+    ["plugins", "Integrations in tabs", "With UniFi Network as its own step.", "3.0.42"],
+    ["plugins", "County weather warnings", "Warnings for your whole county, straight from the National Weather Service (US).", "3.1.046"],
 
     ["hubitat", "Skypane Helper app", "One Hubitat app does the connecting, set up in a few guided steps. Device rules stay in Hubitat; Skypane shows, commands and runs your scenes.", "3.0.7"],
     ["hubitat", "Alerts from your rules", "Hubitat rules send alerts to every panel, with notification lights and spoken messages on supported tablets.", "3.0.0"],
     ["hubitat", "Modes and the alarm", "Hubitat modes and Safety Monitor on the panels, with the panel PIN.", "3.0.0"],
+    ["hubitat", "Skypane Keypad", "Disarm from a panel with your Hubitat alarm code, recorded like a real keypad; Skypane never keeps the code.", "3.0.53"],
+    ["hubitat", "Works with Hub Login Security", "Live updates keep working through the Skypane Helper.", "3.0.43"],
+    ["hubitat", "The Helper builds its own drivers", "The Skypane Helper makes and updates the Notifier and Keypad by itself.", "3.0.54"],
+    ["hubitat", "Warnings when updates stop", "Panels warn when live updates from Hubitat stop or the Skypane Helper is out of date.", "3.0.66"],
+    ["hubitat", "A Hubitat device for each phone", "So your rules can notify it, named after its person.", "3.0.86"],
 
     ["unifi", "Network cards", "Internet lines, a live network map, clients, PoE power, status tabs and a client log, each in three styles.", "3.0.4"],
     ["unifi", "Internet speed test", "A live gauge for ping, download and upload, then the result and the last five tests.", "3.0.28"],
@@ -275,11 +428,16 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
 
     ["protect", "Live cameras", "From UniFi Protect or any RTSP camera, through Skypane's own video server.", "3.0.0"],
     ["protect", "Your own camera layouts", "Eighteen templates for 1 to 16 cameras; layouts the tablet can't play are grayed out.", "3.0.12"],
+    ["protect", "Camera stills for slower tablets", "Stills that go live when tapped.", "3.0.60"],
+    ["protect", "Cameras from away", "Refreshing stills, and a minute of live video on tap.", "3.0.84"],
+    ["protect", "Pull cameras again", "Re-read everything from UniFi Protect, and Camera details with plain-words warnings, to fix a camera that looks wrong without a restart.", "3.1.087"],
+    ["protect", "Full camera support download", "For unusual video formats, as an optional download.", "3.0.59.1"],
 
     ["sonos", "Speaker card", "Album art with a glow, big touch buttons, a progress bar, and Cover, Strip, Row, Card and Big styles.", "3.0.26"],
     ["sonos", "Covers and progress from Sonos Panel", "Real album art, shuffle, repeat and crossfade; the card's background takes on the cover's color.", "3.0.28"],
     ["sonos", "Sonos groups", "Each speaker's volume and mute, plus a group volume that keeps the balance.", "3.0.30"],
     ["sonos", "Record player", "A spinning record when there's no album art.", "3.0.30"],
+    ["sonos", "Music screensaver", "A screensaver for your Sonos rooms.", "3.0.64"],
 
     ["ups", "Several UPSes", "UniFi, NUT or SNMP, each with a Connect test. Skypane only reads them, never sends a shutdown.", "3.0.11"],
     ["ups", "Power and energy", "A power-now card, energy flow and a battery backup card.", "3.0.5"],
@@ -287,15 +445,195 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
     ["bambu", "3D printer cards", "Each Bambu Lab printer drawn as its own model, with the toolhead moving and the part growing. Bambu Lab only for now.", "3.0.31"],
     ["bambu", "Every AMS and spool", "Each spool's color, material, humidity and how much is left; the spool in use glows.", "3.0.31"],
     ["bambu", "Printer camera", "Live video or snapshots on the card; tap the printer to switch, or go full screen.", "3.0.32"],
-    ["bambu", "Print alerts", "When a print finishes, fails or runs out of filament. Local and read only.", "3.0.31"],
+    ["bambu", "Print alerts", "When a print finishes, fails or runs out of filament. Local and read only; can also go to chosen people's phones.", "3.0.31"],
 
     ["unraid", "Unraid server card", "Unraid 7.2 or newer: array and pools, parity, CPU, RAM and temperature, updates, containers, VMs and the UPS. Read only.", "3.0.40"],
     ["unraid", "Problem drives at a glance", "Errors, too hot or disabled, with your own warning and alarm temperatures for hard drives and SSDs.", "3.0.40"],
     ["unraid", "Tap for details", "Every disk with its temperature, the pools, the containers and the parity history.", "3.0.40"]
   ];
 
-  /* [version, date, [category…], [bullet…]] */
+  /* Skypane Manager releases: [version, date, [category…], [bullet…]], newest first (manager/CHANGELOG.md) */
   const R = [
+    ["3.1.095", "Dec 20, 2026", ["setup", "hubitat", "panels"], ["<b>A cleaner log:</b> an idle connection that simply closed is no longer logged as a timeout.", "When the hub keeps closing its live event connection while the Skypane Helper already delivers live events, Skypane says so once and retries every 30 minutes.", "Skypane Satellite tablets report their light level only when it really changes."]],
+    ["3.1.094", "Dec 20, 2026", ["phones", "security"], ["<b>Re-trust a phone from Phones:</b> a phone locked as a possible copy can be trusted again from its own page, without pairing again.", "A phone renewing its login keeps the old one until the new one arrives."]],
+    ["3.1.093", "Dec 19, 2026", ["phones"], ["After Re-trust, the phone's app is told right away and gets back in within moments.", "The app's routine login renewal no longer adds a Timeline line every time it starts."]],
+    ["3.1.092", "Dec 19, 2026", ["protect", "phones"], ["<b>Fixed: two UniFi Protect cameras could share one panel camera.</b> Each camera now gets its own number for good.", "<b>Phones no longer drop out</b> when the Skypane app is closed at the wrong moment (with the next app update)."]],
+    ["3.1.091", "Dec 19, 2026", ["phones", "security"], ["<b>Reset a forgotten app PIN:</b> Phones → a phone → Reset app PIN. Pairing, trips and settings stay; the Timeline shows who reset it.", "The Phones page says \"GPS map\" for the map in the Skypane app."]],
+    ["3.1.090", "Dec 19, 2026", ["panels", "security"], ["Panels also shows Skypane's HTTPS address, for wall panels that must use an encrypted connection."]],
+    ["3.1.089", "Dec 18, 2026", ["security", "phones"], ["Phone messages are tied to the exact request they answer, so a recorded answer can't be played back later.", "The app's \"am I at home?\" check no longer needs to send its login over the home network."]],
+    ["3.1.088", "Dec 18, 2026", ["security", "phones"], ["<b>Phones move to the encrypted connection at home</b> without pairing again (with the next app update).", "<b>\"Am I at home?\" can't be faked</b> by another network with the same address (a hotel, an office)."]],
+    ["3.1.087", "Dec 18, 2026", ["protect"], ["<b>Pull cameras again:</b> re-read everything from UniFi Protect, so a camera that looked wrong is fixed without a restart.", "<b>Camera details</b> with plain-words warnings, and Copy details (no addresses or passwords) for whoever is helping you."]],
+    ["3.1.086", "Dec 18, 2026", ["phones"], ["<b>New: Trips & mileage.</b> Every finished trip goes into a permanent trip log: tag it (Work, Medical, Charity, your own…), add a note, pick the vehicle, mark a passenger ride or correct the miles.", "<b>Export a mileage log</b> as PDF, Excel or CSV, with totals per tag and optional dollar amounts from a yearly mileage rate.", "A shared list of the household's vehicles and tags; trips are always kept 90 days."]],
+    ["3.1.085", "Dec 18, 2026", ["panels", "security"], ["Skypane Satellite only takes updates your own Skypane Voice vouched for; a faked update is refused.", "<b>Add tablet:</b> Skypane Satellite asks before it connects, and the Manager says \"Tap Allow on the tablet\"."]],
+    ["3.1.084", "Dec 17, 2026", ["panels"], ["<b>No more \"ding dong\" on every panel when Skypane updates.</b> Alerts from your rules, timers and alarms are unchanged."]],
+    ["3.1.083", "Dec 16, 2026", ["family"], ["A list change resent by the app is recognized for a whole day, so it's still added only once."]],
+    ["3.1.082", "Dec 16, 2026", ["panels", "family"], ["The panel boot app is better protected (tablets with the old one need a one-time reinstall).", "A list change the Skypane app sends twice is applied only once."]],
+    ["3.1.081", "Dec 16, 2026", ["setup", "hubitat", "family"], ["<b>Fixes from a full code review:</b> house files (lists, notes, alarms, timers, calendars) are never quietly emptied, and after a power cut the last good copy is put back.", "One bad MQTT message can no longer stop Skypane hearing Hubitat until a restart.", "A single refused answer no longer unlinks the Skypane Helper, and two rules at once never lose an alert."]],
+    ["3.1.080", "Dec 15, 2026", ["panels", "phones"], ["<b>No more \"Possible copy\" notices</b> when your own panel restarts or a phone app has just updated."]],
+    ["3.1.079", "Dec 15, 2026", ["voice", "looks"], ["Panels → a panel → Alarms is one list sorted by time, including the alarms set by voice."]],
+    ["3.1.078", "Dec 15, 2026", ["voice"], ["A panel's alarm count includes the alarms set by voice on its Echo."]],
+    ["3.1.077", "Dec 15, 2026", ["voice", "looks"], ["Alarms set by voice show in the panel's own Alarms list, with on/off, Edit and Delete.", "The Echo Spot's alarm editor has a Delete button."]],
+    ["3.1.076", "Dec 15, 2026", ["voice"], ["An alarm set by voice on an Echo rings only once after Skypane restarts."]],
+    ["3.1.075", "Dec 15, 2026", ["voice", "looks"], ["<b>Echo Spot:</b> tap the big time to open Alarms; the next alarm shows at the top.", "Tapping the screensaver's clock opens Alarms on every panel.", "The Manager lists the alarms set by voice on each panel's speakers."]],
+    ["3.1.074", "Dec 15, 2026", ["voice"], ["<b>Ready for real alarms by voice:</b> spoken alarms (\"wake me up every weekday at 6\") become real alarms on the panel's Alarms screen, with Stop and Snooze."]],
+    ["3.1.073", "Dec 14, 2026", ["looks", "panels"], ["<b>Alarms get their own screen on the panel,</b> like a phone's Clock app: flip an alarm on or off, spin the wheels, or tap + to add one.", "No more limit of 7 alarms; the next alarm within 24 hours shows under every clock.", "A default alarm sound for each panel, and an Alarms screen that fits the round Echo Spot."]],
+    ["3.1.072", "Dec 14, 2026", ["looks"], ["Backgrounds → Aerial videos: clips are tidy, readable tiles again, with the delete × always shown."]],
+    ["3.1.071", "Dec 14, 2026", ["panels"], ["<b>Echo Spot pull-down:</b> an Auto brightness box next to the brightness slider, and the sheet hides by itself after 10 seconds."]],
+    ["3.1.070", "Dec 14, 2026", ["phones"], ["<b>Driving alerts:</b> every driving event (hard braking, rapid acceleration, high speed, phone use) is recorded; you choose which ones send an alert."]],
+    ["3.1.069", "Dec 14, 2026", ["looks", "voice"], ["<b>One photo and video library for the whole house:</b> Online photos and Aerial videos by category, with Fetch more, Fetch new and your own space limit.", "<b>The screensaver clock gets an outline</b> (Crisp, Soft glow or Off) to stay readable on light pictures.", "Also includes 3.1.068."]],
+    ["3.1.068", "Dec 14, 2026", ["voice", "security"], ["<b>Phone PIN for Skypane Voice in the app:</b> devices that need the phone's fingerprint, face or screen lock ask for it in the app's Voice chat too. (Shipped inside 3.1.069.)"]],
+    ["3.1.067", "Dec 12, 2026", ["phones"], ["<b>Phones control everything their groups give them,</b> including virtual switches, buttons, media players and lock unlocks, with an optional phone PIN.", "Lock codes, firmware updates and alarm arm/disarm are never sent this way."]],
+    ["3.1.066", "Dec 12, 2026", ["panels"], ["<b>Panel Settings open even when Skypane can't be reached,</b> with the same panel PIN, so you can fix Wi-Fi and other tablet settings."]],
+    ["3.1.065", "Dec 12, 2026", ["voice", "panels"], ["<b>Speakers link to their panel by themselves:</b> an Echo running Skypane Satellite links its own speaker to the panel it shows."]],
+    ["3.1.064", "Dec 11, 2026", ["looks", "panels"], ["<b>Brightness down to 0%,</b> with a two-handle range slider (Skypane Satellite 0.6.5 or later).", "Extra dimming in the dark works on its own with either tablet app.", "Screens no longer turn themselves off (many can't wake again); screen-off hours still apply."]],
+    ["3.1.063", "Dec 10, 2026", ["looks"], ["<b>Screensaver settings for the round Echo Spot:</b> Top, Center and Bottom positions, with round previews."]],
+    ["3.1.062", "Dec 10, 2026", ["panels"], ["<b>The panel's Settings fill the screen</b> on every tablet; on round screens they fit inside the circle.", "The sound sliders fold under Sound mix."]],
+    ["3.1.061", "Dec 10, 2026", ["panels", "looks"], ["<b>Edge margin for the whole panel,</b> picked up within seconds without a reload."]],
+    ["3.1.060", "Dec 10, 2026", ["panels"], ["<b>Replace a panel's tablet</b> without setting it up again: pages, settings, alarms and speaker links stay.", "<b>A tablet coming back</b> after a reinstall is recognized and put back with one tap.", "<b>Copy this panel's setup to a new panel.</b>"]],
+    ["3.1.059", "Dec 9, 2026", ["phones"], ["<b>A paused phone is asked, never located:</b> the person chooses Share once, Resume sharing or Not now.", "<b>Who may ask, and Always allow:</b> only the phone's owner can allow being located without being asked.", "Tell people when someone pauses sharing, or when a phone has been silent for 2 hours."]],
+    ["3.1.058", "Dec 9, 2026", ["panels"], ["The <b>Need a look</b> pill on Panels names the panel and what's wrong.", "Tablets on Skypane Satellite no longer show FreeKiosk warnings."]],
+    ["3.1.057", "Dec 9, 2026", ["setup", "panels"], ["<b>Ready for Skypane Satellite,</b> the new Android app for wall tablets: the panel full screen, screen care, and it finds Skypane by itself.", "<b>Tablet settings in two places</b> (the Manager and the panel's own Settings), kept in sync, with Restart and Update now.", "An Android tablet's connect screen can download Skypane Satellite straight from Skypane."]],
+    ["3.1.056", "Dec 9, 2026", ["panels"], ["FreeKiosk device names with capitals and spaces now work."]],
+    ["3.1.055", "Dec 9, 2026", ["voice", "panels"], ["<b>Echo timers</b> show on the Echo's panel: a small corner timer, a full list with +1 min and Pause, and a full-screen countdown for the last 15 seconds.", "<b>8 countdown styles and 6 new timer sounds</b> per panel, with Preview."]],
+    ["3.1.054", "Dec 4, 2026", ["phones", "hubitat"], ["<b>Longer phone notices:</b> about 2,700 letters instead of 600, line breaks kept.", "Each phone's Notifications page shows each push's full text, kept 30 days.", "Hubitat phone notifications can be up to 5,000 characters."]],
+    ["3.1.053", "Dec 3, 2026", ["voice", "cards"], ["<b>New: AI status card</b> for the AIs Skypane Voice uses: whether the local AI is running, and the cloud AI's balance, spending and reset date."]],
+    ["3.1.052", "Dec 3, 2026", ["voice", "phones"], ["Voice notices always arrive when switched on (quiet hours still apply), and a newer one replaces the older one.", "Skypane Voice uses the house's time zone."]],
+    ["3.1.051", "Dec 3, 2026", ["voice", "phones"], ["<b>Notices from Skypane Voice</b> (like a low cloud AI balance) go to phones and, if you pick them, to panels."]],
+    ["3.1.050", "Dec 3, 2026", ["phones"], ["<b>Arrive and leave delays</b> for each place and Home, so a quick step outside doesn't count as leaving."]],
+    ["3.1.049", "Dec 3, 2026", ["voice", "phones"], ["<b>Voice in the app:</b> chosen people can type or talk to Skypane Voice from the Skypane app. Away from home it never unlocks, opens or disarms.", "Admins can read and clear a text-only log of app chats (kept 30 days)."]],
+    ["3.1.048", "Dec 2, 2026", ["phones"], ["<b>Maps & Places</b> (was Family map): Family, Trips and Places side by side on one map.", "<b>Places are managed here,</b> with radius, arrive/leave alerts and who gets each place; Home gets its own alerts."]],
+    ["3.1.047", "Dec 2, 2026", ["phones", "family"], ["<b>Shopping trips:</b> a list sent to the Skypane app syncs ticks live with who got each item, and clears when everyone is home.", "Items added during a trip are pushed to the shoppers still out."]],
+    ["3.1.046", "Dec 2, 2026", ["cards", "plugins"], ["<b>Weather warnings for your whole county, like an Echo</b> (US), straight from the National Weather Service."]],
+    ["3.1.045", "Dec 2, 2026", ["phones"], ["<b>One push per message:</b> the same message from Hubitat and Skypane arrives once.", "<b>Card & plugin alerts on phones:</b> bin reminders, 3D printer events and plugin alerts."]],
+    ["3.1.044", "Dec 2, 2026", ["phones", "security"], ["The home area goes down to 10 m (33 ft).", "Fixed: Tailscale Funnel now turns on.", "Dropdowns and map menus are solid in every theme."]],
+    ["3.1.043", "Dec 2, 2026", ["phones", "setup"], ["Maps get a layers button; street names over satellite now come from Esri.", "Devices' three tabs share one header."]],
+    ["3.1.042", "Dec 2, 2026", ["phones"], ["<b>Your home area is in Places:</b> move it on the map and size it from 50 m to 10 mi.", "Places can be as small as 10 m."]],
+    ["3.1.041", "Dec 1, 2026", ["setup", "phones", "security"], ["<b>Devices has tabs:</b> Hubitat · Groups / Rules · Voice.", "<b>One group list for panels and phones,</b> with panel PIN, phone PIN and who gets each group (Off / View / Control).", "<b>Satellite maps</b> for the family and places maps and the Family card."]],
+    ["3.1.040", "Dec 1, 2026", ["phones", "hubitat"], ["A place made in the Skypane app becomes Skypane's, managed in the Manager.", "\"Live updates from Hubitat stopped\" waits 6 minutes, so a short blip never shows it."]],
+    ["3.1.039", "Dec 1, 2026", ["hubitat", "phones"], ["<b>Hubitat alerts reach your phone with their words,</b> not \"An alert from Hubitat\"."]],
+    ["3.1.038", "Dec 1, 2026", ["voice"], ["<b>Skypane Voice gets full control of the devices you give it,</b> with every command each device has."]],
+    ["3.1.037", "Dec 1, 2026", ["voice"], ["Skypane Voice can use every device it's given, not only what the panels can switch."]],
+    ["3.1.036", "Dec 1, 2026", ["voice", "looks"], ["<b>Alarms, set by voice:</b> \"set an alarm for 6:30 tomorrow\", \"every weekday at 6\", snooze, skip a day.", "<b>Full-screen alarms on panels</b> with Stop and Snooze and a gentle rising tone.", "<b>20 alarm tones, or upload your own;</b> alarms per panel and per speaker in the Manager."]],
+    ["3.1.035", "Dec 1, 2026", ["panels", "looks"], ["On a round screen the sun and moon cross the sky again.", "The round pull-down's Auto dim box follows the Manager's dimming setting."]],
+    ["3.1.034", "Nov 30, 2026", ["panels", "cards"], ["<b>Round thermostat: pick the mode</b> (Heat, Cool, Fan, Auto, Off).", "Fixed: gray blocks drifting across the sky on Echo screens."]],
+    ["3.1.033", "Nov 30, 2026", ["sonos", "panels"], ["Fixed: Sonos Panel looking \"down\" in some houses.", "Round screens: no gray strips at the edge and no yellow box after a tap."]],
+    ["3.1.032", "Nov 30, 2026", ["panels", "sonos"], ["<b>Echo Spot pages in Manager → Panels,</b> listed like other pages.", "More style choices on round pages: shadow color, every font, titles that wrap around the circle.", "Round Now playing: volume buttons, record color and album cover options."]],
+    ["3.1.031", "Nov 30, 2026", ["panels"], ["Round screens show the same weather as the screensaver; the calm clock fits inside the circle.", "A sideways swipe across a light or thermostat ring no longer changes it."]],
+    ["3.1.030", "Nov 30, 2026", ["panels", "looks"], ["<b>Round screens: pick the weather place.</b>", "More styling for the round pages, and screensavers that fit the circle."]],
+    ["3.1.029", "Nov 30, 2026", ["panels"], ["<b>Fixed: gray or white blocks left on the screen</b> on Echo Show and other Android tablets."]],
+    ["3.1.028", "Nov 30, 2026", ["panels"], ["<b>Swipe between pages, with page dots.</b> Tap a dot to jump, or hide the bar and get around like on an Echo Spot."]],
+    ["3.1.027", "Nov 30, 2026", ["panels", "looks"], ["<b>Edit the round screens:</b> the Echo Spot's 7 built-in screens show in the builder to adjust, reorder or hide, or add your own round page.", "Round Scenes, keypad and a swipe-down pull-down.", "<b>Extra dimming in the dark.</b>"]],
+    ["3.1.026", "Nov 29, 2026", ["panels"], ["Fixed: the builder stopped responding after \"See it on\" picked the panel being edited."]],
+    ["3.1.025", "Nov 29, 2026", ["phones"], ["<b>Family map trip playback:</b> heading-up, follow the car, and trip events on the map.", "Map layers: Street, Terrain and Dark."]],
+    ["3.1.024", "Nov 29, 2026", ["panels"], ["<b>New: round screens (Echo Spot).</b> A round canvas in the builder; on the panel you swipe through Home, Clock, Weather, Light, Thermostat, Scenes and Now playing.", "Alerts, keypad, PIN pad and calm clock all fit the circle."]],
+    ["3.1.023", "Nov 29, 2026", ["looks", "cards"], ["Small square screens draw your page exactly as built.", "Clock card color, tint and shadow strength.", "Screensaver clock and info opacity, to help prevent burn-in."]],
+    ["3.1.022", "Nov 29, 2026", ["phones", "cards"], ["<b>Notifications tab</b> per person: a switch for each kind of push, quiet hours, Recent pushes and a test push.", "<b>Family map</b> page in the Manager, with live positions and trip replay.", "<b>Family card</b> for panels: who's home or away, as a list or a map."]],
+    ["3.1.021", "Nov 29, 2026", ["phones", "looks"], ["<b>Monitor:</b> view-only device groups for phones (\"All good\", \"Issue\", \"Alert\").", "A Screensaver section with fonts, sizes and a live preview.", "<b>Calm clock when the room is dark.</b>"]],
+    ["3.1.020", "Nov 29, 2026", ["setup", "looks"], ["<b>Fixed: toggles, sliders and dropdowns no longer jump the page</b> anywhere in the Manager.", "Calm clock size, font and date options."]],
+    ["3.1.019", "Nov 28, 2026", ["setup", "phones"], ["Fixed: ticking a checkbox jumped the page to the top.", "In the Skypane app, lights just switch without a \"Turn on?\" question."]],
+    ["3.1.018", "Nov 28, 2026", ["phones"], ["<b>Who can see trips:</b> everyone in the family, admins only, or picked people, and how far back."]],
+    ["3.1.017", "Nov 26, 2026", ["phones", "voice", "looks"], ["Last round of a deep test: nothing is kept while sharing is paused, and a person with two phones shows once.", "Skypane Voice timer and list fixes; many card, theme and builder fixes."]],
+    ["3.1.016", "Nov 26, 2026", ["security", "phones"], ["Round 2 of the deep test: <b>security and privacy fixes</b> (panels can't act as phones; location goes only to people allowed to see it).", "Family alerts no longer set off the phones' full-screen alarm.", "Devices that never reported say unknown instead of made-up values."]],
+    ["3.1.015", "Nov 26, 2026", ["security", "panels"], ["<b>The deep-test release:</b> testers went through every part of Skypane, and most findings are fixed here.", "Security fixes for panel settings and the Manager login.", "Fixed: schedule times, swipes on Home, the room bar, Echo Show 5 layouts and °C thermostats."]],
+    ["3.1.014", "Nov 26, 2026", ["panels"], ["Swipe the room bar in over any framed page (web cards, plugin cards)."]],
+    ["3.1.013", "Nov 25, 2026", ["panels", "sonos"], ["Swipe the room bar in over the music page."]],
+    ["3.1.012", "Nov 25, 2026", ["panels"], ["Swipe in works with the Rail and Split bar styles."]],
+    ["3.1.011", "Nov 25, 2026", ["panels"], ["<b>Swipe-in room bar:</b> the bar stays off screen until you slide it in from the edge.", "<b>Settings gear off</b> for panels managed from the Manager."]],
+    ["3.1.010", "Nov 25, 2026", ["looks"], ["Clock text shadow: Auto or Off."]],
+    ["3.1.009", "Nov 25, 2026", ["sonos"], ["Music page edge margin, down to 0 for edge-to-edge music on small screens."]],
+    ["3.1.008", "Nov 25, 2026", ["phones", "panels"], ["<b>A person's panel:</b> a wall panel that shows only their devices, by their schedule.", "Override messages also show on the person's panel; admins can manage overrides from the app."]],
+    ["3.1.007", "Nov 25, 2026", ["phones"], ["<b>Schedules</b> for kids' phones: weekly schedules (School, Summer…), overrides and a calendar view. Access switches on time, even with the app closed."]],
+    ["3.1.006", "Nov 25, 2026", ["phones", "hubitat"], ["<b>Phone access:</b> groups of devices given to each person as View or Control, plus mode and alarm rights and a safety watch list.", "Skypane Keypad driver: Arm All and Disarm All."]],
+    ["3.1.005", "Nov 25, 2026", ["phones"], ["<b>Add a place on a map:</b> search an address, drag the pin, set the radius.", "Fixed: cameras on the phone over the secure home address."]],
+    ["3.1.004", "Nov 25, 2026", ["phones"], ["Fixed: a blank phone dashboard at home over HTTPS.", "The app's Dashboards tab lists a phone's pages."]],
+    ["3.1.003", "Nov 24, 2026", ["phones"], ["An experimental phone screen was removed; its page stays as a normal phone page you can keep or delete."]],
+    ["3.1.002.1", "Nov 24, 2026", ["phones"], ["Small fixes to that experimental screen's dialog."]],
+    ["3.1.002", "Nov 24, 2026", ["phones"], ["More work on the experimental phone screen (removed again in 3.1.003)."]],
+    ["3.1.001", "Nov 24, 2026", ["phones", "security"], ["<b>Family alerts:</b> No Show (\"hasn't reached School by 3:30\"), severe weather where someone is, low battery and a weekly driving summary.", "<b>Who can see whom</b> on the family map.", "<b>Encrypted at home and away:</b> Skypane's own HTTPS at home, and every message between the app and Skypane encrypted."]],
+    ["3.0.100", "Nov 24, 2026", ["phones"], ["<b>Family features for the Skypane app:</b> request a phone's location, auto-ping, resume sharing, phone health.", "Places with arrive/leave alerts, \"I'm in trouble\", \"… is safe\", speed and battery alerts.", "Approximate location, timed live-location links, arrival time home and passenger trips."]],
+    ["3.0.99", "Nov 24, 2026", ["hubitat", "phones"], ["A phone's Hubitat device takes its person's name."]],
+    ["3.0.98", "Nov 24, 2026", ["family", "phones"], ["<b>People first:</b> add anyone who lives here, with their phones, presence sensors, calendars, a login and one color everywhere.", "The person's name shows on maps and alerts, not the phone's."]],
+    ["3.0.97", "Nov 23, 2026", ["phones"], ["<b>Replace a phone, keep everything:</b> pages, settings, trips and Hubitat device move to the new phone."]],
+    ["3.0.96.1", "Nov 23, 2026", ["phones", "panels"], ["Real map icon drawings (car, pickup, SUV, van, bike, motorcycle, person, child…).", "The builder's top bar stays put after Copy or Cut."]],
+    ["3.0.96", "Nov 23, 2026", ["phones"], ["<b>Map icons for each person,</b> or upload your own, the same everywhere."]],
+    ["3.0.95.1", "Nov 23, 2026", ["security"], ["The Tailscale backup gets a real on/off switch."]],
+    ["3.0.95", "Nov 23, 2026", ["phones"], ["A false jolt deleted on the phone is removed from Skypane too."]],
+    ["3.0.94.1", "Nov 23, 2026", ["security"], ["Live updates through Tailscale stay connected."]],
+    ["3.0.94", "Nov 23, 2026", ["security"], ["<b>Tailscale backup way in (optional):</b> a second way to reach Skypane from away, through your own free Tailscale account."]],
+    ["3.0.93", "Nov 23, 2026", ["phones"], ["<b>Family map for admins</b> in the Skypane app, with battery and last check-in."]],
+    ["3.0.92", "Nov 23, 2026", ["phones"], ["Crash alerts say the nearest street and town."]],
+    ["3.0.91", "Nov 23, 2026", ["phones"], ["Trips show in the house's units."]],
+    ["3.0.90", "Nov 23, 2026", ["phones"], ["Crash events (hard jolts) on the trip maps."]],
+    ["3.0.89", "Nov 23, 2026", ["phones", "cards"], ["<b>New: Travel map card</b> with where the family's phones are while out.", "<b>Trips in the Manager,</b> each with its path on a map.", "Crash banner on the panels (who and when, never where)."]],
+    ["3.0.88", "Nov 23, 2026", ["phones"], ["<b>Trips and places from the Skypane app,</b> kept 90 days on your own server.", "<b>Crash alerts</b> to the phones a person picked."]],
+    ["3.0.87", "Nov 23, 2026", ["phones", "hubitat", "voice"], ["<b>Home or away from the Skypane app,</b> and each phone's Hubitat device works as a presence sensor.", "Skypane Voice can send a list or a message to a family phone."]],
+    ["3.0.86.2", "Nov 23, 2026", ["phones"], ["Phones are left out of the \"panel is disconnected\" health check."]],
+    ["3.0.86.1", "Nov 22, 2026", ["phones"], ["Fixed: push notifications and the away-from-home link were being turned away."]],
+    ["3.0.86", "Nov 22, 2026", ["phones", "hubitat"], ["<b>Push notifications to the Skypane app,</b> encrypted per phone, even when the app is closed.", "<b>A Hubitat device for each phone,</b> so your rules can notify it."]],
+    ["3.0.85.1", "Nov 22, 2026", ["phones"], ["Phone pages use the whole screen, with a small floating menu button."]],
+    ["3.0.85", "Nov 22, 2026", ["phones"], ["The app never shows a connect code; an unpaired phone is asked to pair again."]],
+    ["3.0.84.1", "Nov 22, 2026", ["phones"], ["Delete an unlinked phone (it goes to the Trash)."]],
+    ["3.0.84", "Nov 22, 2026", ["phones", "protect"], ["<b>Add a phone with a QR code,</b> in one step on your home Wi-Fi.", "<b>Cameras from away:</b> refreshing stills, and a minute of live video on tap."]],
+    ["3.0.83.1", "Nov 22, 2026", ["phones"], ["Fixed: a phone's page could stay blank from away."]],
+    ["3.0.83", "Nov 22, 2026", ["security", "phones"], ["<b>Away from home,</b> with no account needed. Only approved phones get through, and only to their own pages."]],
+    ["3.0.82.3", "Nov 22, 2026", ["panels"], ["Builder: selection boxes line up on phone pages again."]],
+    ["3.0.82.2", "Nov 22, 2026", ["panels"], ["Builder: no load meter or benchmark note on phone pages."]],
+    ["3.0.82.1", "Nov 22, 2026", ["phones"], ["Fixed: a phone connecting from away stopped at \"connecting\"."]],
+    ["3.0.82", "Nov 22, 2026", ["phones"], ["<b>Phones get their own tab</b> in the Manager, with their own pages (a simple List or free layout).", "Away from home turns on by itself when a phone pairs."]],
+    ["3.0.81.1", "Nov 22, 2026", ["phones"], ["The Manager recognizes the Skypane app."]],
+    ["3.0.81", "Nov 22, 2026", ["security", "phones"], ["<b>Away from home for the Skypane app (test):</b> direct and encrypted, nothing opened on your router."]],
+    ["3.0.80", "Nov 22, 2026", ["drawings"], ["Fixed: tall drawings spilling over their names."]],
+    ["3.0.79", "Nov 22, 2026", ["drawings"], ["Devices+ uses the regular drawing picker; tidier device text; drawings lose their empty space."]],
+    ["3.0.78", "Nov 22, 2026", ["drawings", "cards"], ["<b>New: Devices+,</b> one drawing for several devices (washer & dryer, TV + soundbar, double ovens, pool & hot tub…)."]],
+    ["3.0.77", "Nov 22, 2026", ["drawings"], ["Appliance states show their own words (\"Washer · Stop\"); a \"Show the name\" switch."]],
+    ["3.0.76", "Nov 22, 2026", ["drawings"], ["Parts pick their device and value from two menus, with better defaults for appliances."]],
+    ["3.0.75", "Nov 22, 2026", ["cards", "drawings"], ["<b>New Parts tab in the builder</b> to tie each part of a drawing to a device for that card.", "Show up to 16 values per device; size sliders up to 500%."]],
+    ["3.0.74", "Nov 21, 2026", ["cards", "family"], ["The List card picks its list from a dropdown with icons."]],
+    ["3.0.73", "Nov 21, 2026", ["family", "voice"], ["\"Tick off Milk\" ticks the line that isn't done yet."]],
+    ["3.0.72", "Nov 20, 2026", ["family"], ["<b>List icons</b> (any emoji), shown on the panel and in phone notifications."]],
+    ["3.0.71", "Nov 20, 2026", ["family"], ["<b>Quantities on list items</b> (\"Eggs ×12\"), also by voice and from Hubitat rules."]],
+    ["3.0.70", "Nov 20, 2026", ["family"], ["Fixed: lists sent to a phone arrived as one long garbled line."]],
+    ["3.0.69", "Nov 19, 2026", ["voice", "family"], ["<b>New: Skypane Voice,</b> the companion app for talking to your house. It joins with a typed code; nobody handles a key.", "Send the shopping list to your phone."]],
+    ["3.0.68", "Nov 19, 2026", ["panels"], ["Build a panel's pages before its tablet arrives.", "Pick a screen by brand and model in the layout editor."]],
+    ["3.0.67", "Nov 19, 2026", ["panels"], ["The layout editor's grid is the screen's real pixels, with pixel-exact moves."]],
+    ["3.0.66", "Nov 19, 2026", ["setup", "hubitat", "cards"], ["<b>Logs</b> for every panel, the server and the hub (no passwords or keys), optionally sent with a feedback report.", "Warnings on panels when live updates stop or the Skypane Helper is out of date.", "Trash card: hold to mark the bins out."]],
+    ["3.0.65", "Nov 18, 2026", ["hubitat", "panels", "cards"], ["The Skypane Helper delivers live events when the hub keeps closing its event connection.", "<b>Copy, cut and paste cards</b> across pages and panels, with keyboard shortcuts.", "<b>Garage doors</b> work with any mix of button, contact and tilt sensor, with new door looks."]],
+    ["3.0.64.1", "Nov 18, 2026", ["looks", "panels"], ["Weather effects no longer freeze every few seconds.", "A panel can turn off its Back button."]],
+    ["3.0.64", "Nov 18, 2026", ["looks", "sonos"], ["<b>Night dimming</b> follows the room light.", "<b>Music screensaver</b> for your Sonos rooms.", "Smoother weather effects at up to 60 frames a second."]],
+    ["3.0.63", "Nov 18, 2026", ["looks", "panels"], ["Smoother snow; wake with the tablet's camera on an awake screen."]],
+    ["3.0.62", "Nov 17, 2026", ["cards"], ["<b>New Timer card,</b> like a phone's timer, kept through reloads.", "24 new network and server icons; garage and wake-on-motion fixes."]],
+    ["3.0.61", "Nov 17, 2026", ["setup"], ["Ready for languages: messages from the server can now be translated."]],
+    ["3.0.60", "Nov 17, 2026", ["protect"], ["<b>Camera stills for slower tablets,</b> live when tapped."]],
+    ["3.0.59.1", "Nov 17, 2026", ["setup", "protect"], ["<b>A much smaller image</b> (about 340 MB instead of 940 MB) and faster snapshots; full camera support as an optional download.", "Feedback in the layout editor."]],
+    ["3.0.59", "Nov 17, 2026", ["setup"], ["<b>Feedback is back:</b> point at something, take a picture, mark it up and send it. No GitHub account needed.", "<b>My reports</b> with replies from the team."]],
+    ["3.0.58", "Nov 17, 2026", ["plugins"], ["<b>Integrations: install only what you use,</b> with Turn off and Uninstall.", "Plugins get catalog details (creator, about, category, screenshot)."]],
+    ["3.0.57", "Nov 16, 2026", ["cards", "drawings"], ["13 wide keypad looks with big keys; 4 chicken lamps."]],
+    ["3.0.56", "Nov 16, 2026", ["cards", "hubitat"], ["Keypad fixes for older tablets; clearer Skypane Keypad setup."]],
+    ["3.0.55", "Nov 16, 2026", ["cards"], ["Only Disarm needs the PIN by default; each mode key can ask for it.", "Just the keypad on screen, with a size slider."]],
+    ["3.0.54", "Nov 16, 2026", ["hubitat"], ["The Skypane Helper makes the Skypane Keypad by itself; a keypad checker shows what's left to set up."]],
+    ["3.0.53.1", "Nov 16, 2026", ["setup"], ["Build fix for 3.0.53."]],
+    ["3.0.53", "Nov 16, 2026", ["hubitat", "cards"], ["<b>Skypane Keypad:</b> disarm with your Hubitat alarm code, recorded like a real keypad. Skypane never keeps the code.", "Fixed: the keypad showing the wrong arm state."]],
+    ["3.0.52.7", "Nov 16, 2026", ["plugins"], ["Drag to reorder in plugin tick lists."]],
+    ["3.0.52.6", "Nov 16, 2026", ["sonos"], ["Fixed: the Music button could be missing on a panel."]],
+    ["3.0.52.5", "Nov 16, 2026", ["looks", "panels"], ["<b>Wake on motion with the tablet's own camera.</b>"]],
+    ["3.0.52.4", "Nov 16, 2026", ["panels"], ["Fixed: Wake on motion couldn't find any sensor."]],
+    ["3.0.52.3", "Nov 16, 2026", ["plugins"], ["Tick lists keep their scroll place; one Plugins tab."]],
+    ["3.0.52.2", "Nov 16, 2026", ["plugins"], ["Fixed: plugins wouldn't install on hotfix versions."]],
+    ["3.0.52.1", "Nov 16, 2026", ["plugins"], ["Plugin tick lists are a proper dropdown."]],
+    ["3.0.52", "Nov 16, 2026", ["plugins"], ["Plugins: slider and tick-list settings."]],
+    ["3.0.51", "Nov 16, 2026", ["cards", "drawings"], ["<b>74 keypad drawings</b> for the Alarm keypad and PIN prompts.", "Mode keys are yours to set (label, action, hold to press), including Panic, Fire and Medical."]],
+    ["3.0.50", "Nov 16, 2026", ["drawings", "plugins"], ["<b>1,603 device drawings</b> (79 new).", "Custom and plugin cards follow the icon size slider and update on the canvas at once.", "Select all / Clear all and search in tick lists."]],
+    ["3.0.49", "Nov 15, 2026", ["plugins", "panels"], ["Custom and plugin cards spread their settings over the builder's tabs, with device slots and the full device editor.", "Create pages from Hubitat rooms: Select all."]],
+    ["3.0.48", "Nov 15, 2026", ["panels", "hubitat"], ["Pages made from Hubitat rooms use ordinary, editable cards.", "\"Turn into an editable card\" for live room cards."]],
+    ["3.0.47", "Nov 15, 2026", ["panels"], ["Pages made from Hubitat rooms show that room's own devices.", "\"Motion keeps the panel awake\"; a wider settings panel in the builder."]],
+    ["3.0.46.1", "Nov 15, 2026", ["setup"], ["Build fix for 3.0.46."]],
+    ["3.0.46", "Nov 15, 2026", ["plugins", "looks"], ["<b>Plugins:</b> import a plugin file, see everything it asks for before installing, and run each one on its own.", "<b>Aerial screensaver library,</b> and Online photos as rotating backgrounds.", "Screensaver: random order, fresh items, more clips and your own space."]],
+    ["3.0.45.1", "Nov 15, 2026", ["looks", "hubitat"], ["Fixes for 3.0.45: self-reading cards, Online photos fetching and a clearer Hubitat update panel."]],
+    ["3.0.45", "Nov 15, 2026", ["panels"], ["<b>Pages replace Rooms:</b> a panel shows pages; a page can be on several panels.", "Manage → Pages library and a new Panels page tree.", "Saving a shared page asks: save for all, or save as a new page."]],
+    ["3.0.44", "Nov 15, 2026", ["drawings", "looks"], ["<b>Multi-Function Images:</b> each part of a drawing follows its own device (about 400 drawings got parts).", "<b>Online photos and Aerial video screensavers.</b>", "Calm clock: any custom color."]],
+    ["3.0.43", "Nov 15, 2026", ["hubitat"], ["Live events work with Hub Login Security, through the Skypane Helper."]],
+    ["3.0.42", "Nov 15, 2026", ["setup", "plugins", "unifi", "security"], ["Easier installs, UniFi as its own step, your own device buttons, real light colors.", "Integrations in tabs and a \"Sign out after\" setting."]],
+    ["3.0.41", "Nov 14, 2026", ["setup", "drawings"], ["A big cleanup: about 26,000 lines of old code removed.", "The toddler drawing gets 7 hair styles and 3 outfits."]],
     ["3.0.40", "Nov 13, 2026", ["unraid", "cards", "panels"], ["<b>New: the Unraid server card</b> (Unraid 7.2 or newer): array and pools, parity, CPU, RAM and temperature, updates, containers, VMs, the UPS and problem drives. Read only.", "<b>Mix and match:</b> every part has its own look, order and on / off per card size, with five presets. Tap the card for the details.", "The page's settings in the builder are now in tabs: Page · Look · Dock · Grid."]],
     ["3.0.39", "Nov 13, 2026", ["panels", "bambu"], ["<b>Builder settings in tabs:</b> Shows · Style · Actions · When · Place.", "<b>Searchable dropdowns</b> for every device picker.", "3D printers in the guided setup (Bambu Lab only for now).", "Save a card or a whole page as a template."]],
     ["3.0.38", "Nov 13, 2026", ["drawings"], ["<b>People & pets drawings:</b> people who show home or away, dogs and cats, and reptile and pet habitats.", "<b>Chicken coops</b> with the auto door, heat lamp and waterer."]],
@@ -331,25 +669,164 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
     ["3.0.1", "Nov 2, 2026", ["setup"], ["Fixes and polish."]],
     ["3.0.0", "Nov 1, 2026", ["panels", "setup", "hubitat", "protect", "family"], ["<b>The first release for testers:</b> wall panels with rooms, lights, locks, the thermostat, cameras, calendars, the weather and an animated sky.", "<b>The Manager</b> with a drag-and-drop layout builder and family accounts.", "Built in: a message broker, camera video and automatic backups."]]
   ];
-  const RECENT = new Set(["3.0.36", "3.0.37", "3.0.38", "3.0.39", "3.0.40"]);
-  /* a release label can be "3.0.6 – 3.0.8" or "3.0.15 – 3.0.17, 3.0.19" */
-  const patch = (v) => +String(v).split(".")[2];
-  const covers = (label, v) => label.split(",").some((part) => {
-    const [a, b] = part.split("–").map((s) => s.trim());
-    return b ? patch(v) >= patch(a) && patch(v) <= patch(b) : a === v;
+
+  /* Skypane app releases, newest first (app/CHANGELOG.md) */
+  const RA = [
+    ["0.38.2", "Dec 19, 2026", ["app", "security"], ["New <b>Lock after</b> setting: how soon the app locks again, from \"Always\" to \"Never\".", "Fingerprint and face unlock become one simple <b>Biometrics</b> choice, alongside the PIN."]],
+    ["0.38.1", "Dec 19, 2026", ["app", "security"], ["<b>Forgot your PIN?</b> An admin can reset your app PIN from Skypane; pairing, trips and settings stay put."]],
+    ["0.38.0", "Dec 19, 2026", ["app", "phones", "voice"], ["New <b>GPS</b> tab for the family map, people, trips and places.", "The app lock now always has a PIN.", "<b>Voice conversation mode:</b> Voice answers out loud, then listens again on its own."]],
+    ["0.37.0", "Dec 19, 2026", ["app", "phones"], ["<b>Trip log:</b> after a trip the app can ask \"What was this trip?\" Tag it with one tap, or add the purpose, vehicle, passengers and miles.", "Trips that still need a tag are marked in the list."]],
+    ["0.36.2", "Dec 19, 2026", ["app"], ["A much <b>smaller app</b>: about 5.6 MB instead of 12.5 MB, updated in place with all your data."]],
+    ["0.36.1", "Dec 19, 2026", ["app", "voice"], ["A <b>Voice mic button</b> in the top bar of every tab, for one-tap Voice chat."]],
+    ["0.36.0", "Dec 19, 2026", ["app"], ["<b>A whole new look:</b> five tabs (Home, Devices, Dashboards, Lists, Family), with Notifications and Settings on every tab.", "Settings in clear groups; light and dark themes follow your phone.", "Notification sounds you pick now really change."]],
+    ["0.35.2", "Dec 15, 2026", ["app", "voice", "security"], ["<b>Voice checks it's you:</b> sensitive requests, like unlocking a door, need your fingerprint, face or screen lock.", "<b>Instant icons:</b> a tapped device shows the result right away.", "Driving events are always recorded with each trip."]],
+    ["0.35.1", "Dec 12, 2026", ["app", "security"], ["<b>Phone PIN for sensitive devices:</b> for devices an admin marks (such as door locks), the app asks for your fingerprint, face or screen lock first. Making things safe never asks."]],
+    ["0.35.0", "Dec 9, 2026", ["app", "phones"], ["<b>Pause sharing until you turn it back on;</b> your family is told.", "<b>Location requests:</b> a paused phone's owner chooses Share once, Resume sharing or Not now.", "<b>Always allow</b> for trusted people, and you always see who located you and when."]],
+    ["0.34.0", "Dec 9, 2026", ["app", "security"], ["Your app PIN is stored more securely, and wrong PINs mean a wait before trying again.", "Voice speech recognition works offline when the phone supports it.", "Logging out also removes the phone's saved trips and places."]],
+    ["0.33.0", "Dec 9, 2026", ["app"], ["Ready for <b>Android 16</b>: edge-to-edge screens, the back gesture everywhere, and tracking that restarts after the app is swiped away."]],
+    ["0.32.3", "Dec 4, 2026", ["app"], ["Notifications in the shade <b>expand to show the full text,</b> line breaks included."]],
+    ["0.32.2", "Dec 3, 2026", ["app"], ["A newer alert of the same kind <b>replaces the older one</b> instead of piling up."]],
+    ["0.32.1", "Dec 3, 2026", ["app", "voice"], ["A switch for <b>Voice's own warnings</b> in notification settings."]],
+    ["0.32.0", "Dec 3, 2026", ["app", "phones"], ["<b>Leave wait:</b> each place, and Home, can wait up to a minute before counting you as gone."]],
+    ["0.31.1", "Dec 3, 2026", ["app", "voice"], ["In Voice chat, \"Unlock\" and \"Open\" buttons go away after 20 seconds, so an old question can't be answered by mistake."]],
+    ["0.31.0", "Dec 3, 2026", ["app", "voice"], ["<b>Voice in the app:</b> chat with your Skypane home assistant by typing or speaking.", "An optional <b>floating mic</b> to talk to Voice from anywhere on the phone."]],
+    ["0.30.2", "Dec 2, 2026", ["app", "phones"], ["No more alerts about your <b>own</b> arrivals and departures, only your family's."]],
+    ["0.30.1", "Dec 2, 2026", ["app", "phones"], ["An <b>arrival counts once you've stayed</b> a short while, so driving past doesn't count."]],
+    ["0.30.0", "Dec 2, 2026", ["app", "phones"], ["<b>Home comes from Skypane:</b> one shared Home for the whole family, with arrive and leave alerts.", "Places set up in Skypane open on the map when tapped.", "Arrivals count after 30 seconds instead of a minute."]],
+    ["0.29.0", "Dec 2, 2026", ["app", "family"], ["<b>Shopping trips:</b> say how many of an item you got and how many are still wanted; the list shows \"2 of 6\" and who got what."]],
+    ["0.28.9", "Dec 2, 2026", ["app"], ["Family alerts open the map on that person; list alerts open Lists.", "Opening the family screen no longer stops a ringing alarm by mistake."]],
+    ["0.28.8", "Dec 2, 2026", ["app"], ["<b>Tap a cut-off notification</b> to read all of it.", "Also includes everything from 0.28.7."]],
+    ["0.28.7", "Dec 2, 2026", ["app", "voice"], ["\"Skypane AI\" is now called <b>Voice</b> everywhere.", "When the same alert arrives from two sources, you get it once.", "Built, then sent out as part of 0.28.8."]],
+    ["0.28.6", "Dec 2, 2026", ["app", "phones"], ["<b>Faster arrive and leave alerts:</b> within about 30 seconds instead of 2 minutes.", "Places can be as small as about 33 feet (10 m) across."]],
+    ["0.28.5", "Dec 1, 2026", ["app"], ["The place editor gets map layers; place edits survive rotating the phone."]],
+    ["0.28.4", "Dec 1, 2026", ["app"], ["Places made in Skypane show read-only on the phone."]],
+    ["0.28.3", "Dec 1, 2026", ["app"], ["No more double \"Arrived at Home\" alerts.", "A filter for family alerts, and the notification list updates live."]],
+    ["0.28.2", "Nov 30, 2026", ["app"], ["OpenStreetMap credit on OpenStreetMap maps; zoom with pinch or double tap."]],
+    ["0.28.1", "Nov 29, 2026", ["app", "security"], ["Fixed a problem that could make Skypane think a phone had been copied."]],
+    ["0.28.0", "Nov 29, 2026", ["app"], ["<b>Notification settings per person:</b> which kinds of alerts, from which level up, and quiet hours (the most urgent still ring).", "See recent alerts sent to your phone and whether they arrived."]],
+    ["0.27.1", "Nov 29, 2026", ["app"], ["Monitor no longer says \"All good\" when nothing is watched or nothing has reported."]],
+    ["0.27.0", "Nov 29, 2026", ["app"], ["<b>Monitor</b> on the Home tab: green \"All good\", orange for an issue, red for an alert, live.", "Device groups get icons, plus the full set of Skypane panel icons."]],
+    ["0.26.3", "Nov 29, 2026", ["app"], ["Color and color temperature for lights that support them.", "Up to 12 favorites on Home, as buttons or rows; reorder device groups."]],
+    ["0.26.2", "Nov 2026 (day not recorded)", ["app"], ["A small update. Its details weren't recorded."]],
+    ["0.26.1", "Nov 28, 2026", ["app", "phones"], ["<b>Family trips:</b> see trips of family members who share them with you.", "<b>Who can see my trips:</b> everyone in the family, or only people you pick."]],
+    ["0.26.0", "Nov 28, 2026", ["app"], ["New <b>Home</b> and <b>Devices</b> tabs: control your home's devices in groups, with favorites and search."]],
+    ["0.25.3", "Nov 26, 2026", ["app"], ["The Lists tab works properly, including offline changes.", "Only true emergencies (a crash, a call for help, gas, smoke) set off the full-screen alarm.", "Clearer messages when Skypane can't be reached from away."]],
+    ["0.25.2", "Nov 25, 2026", ["app"], ["Pairing with a different Skypane starts clean."]],
+    ["0.25.1", "Nov 25, 2026", ["app"], ["<b>Dashboard pages are kept on the phone,</b> so you see the last copy with no connection.", "Places can be up to 10 miles (16 km) across."]],
+    ["0.25.0", "Nov 25, 2026", ["app"], ["<b>New layout</b> with a bar along the bottom: Home, Devices, Dashboards, Notifications, Lists and a Menu.", "<b>Full-screen life-safety alarms</b> for the most urgent alerts.", "The app always opens, even before it's paired."]],
+    ["0.24.0", "Nov 24, 2026", ["app", "phones"], ["Family arrive and leave alerts are grouped into one notification.", "Crash and help screens show the street address and GPS position together.", "The \"Share location\" tile pauses sharing for an hour; crash detection and help keep working."]],
+    ["0.20 – 0.23", "Nov 2026 (grouped)", ["app", "phones"], ["<b>More reliable location tracking:</b> bad GPS readings filtered out, no flicker at a place's edge, home detected by Wi-Fi as well as GPS.", "<b>Better family map:</b> address, last seen, battery and speed; a people list; a dark map; person and vehicle icons.", "A \"Pause tracking\" tile, a permissions setup guide and a Diagnostics screen."]],
+    ["0.1 – 0.19", "2026 (grouped)", ["app", "phones"], ["<b>The first versions:</b> your Skypane dashboard on the phone, access from away, push notifications and shared lists.", "The family side: location sharing, a family map, places, trips, crash detection and the \"I'm in trouble\" help alert."]]
+  ];
+
+  /* Skypane Voice builds, newest first (voice/CHANGELOG.md) */
+  const RV = [
+    ["1.0.0", "Dec 20, 2026", ["voice"], ["<b>Released to testers.</b>", "An updated local AI engine fixes a big slowdown on NVIDIA, AMD and Intel graphics; catalog models are checked again before you use them.", "Rename a timer by voice, and \"Set up again\" for a speaker that was reset. Includes Skypane Satellite 0.7.1."]],
+    ["dev.100", "Dec 19, 2026", ["voice"], ["More speech recognition models, and speech recognition can run separately from the local AI so both stay fast."]],
+    ["dev.99", "Dec 19, 2026", ["voice"], ["Updated the local AI engine."]],
+    ["dev.98", "Dec 19, 2026", ["voice"], ["One install for every graphics card (NVIDIA, AMD and Intel)."]],
+    ["dev.96 – dev.97", "Dec 19, 2026", ["voice"], ["<b>Model catalog:</b> downloads checked to be complete and genuine, top-10 lists for each kind of graphics card, and your own custom models."]],
+    ["dev.95", "Dec 19, 2026", ["voice"], ["New \"Converted Echos\" tiles for the EchoMuse Echo Dot and converted Echo Show and Spot devices."]],
+    ["dev.94", "Dec 19, 2026", ["voice"], ["The sign-in page now matches Skypane Manager."]],
+    ["dev.93", "Dec 18, 2026", ["voice"], ["The EchoMuse add-on download is checked to be complete and genuine."]],
+    ["dev.92", "Dec 18, 2026", ["voice"], ["Setup steps for the top 10 voice speakers (12 models)."]],
+    ["dev.91", "Dec 18, 2026", ["voice"], ["<b>New speaker setup guide</b> with \"Is this your speaker?\".", "Speakers that can't be secured are added only after you agree."]],
+    ["dev.90", "Dec 18, 2026", ["voice"], ["NVIDIA graphics card support for local AI."]],
+    ["dev.89", "Dec 17, 2026", ["voice", "security"], ["<b>Encrypted link to Skypane Satellite tablets</b> (with Skypane Satellite 0.7.0); new tablets need a tap on Allow."]],
+    ["dev.88", "Dec 15, 2026", ["voice"], ["Repeating alarms (\"every weekday\")."]],
+    ["dev.87", "Dec 15, 2026", ["voice"], ["\"Alarm 8:30 am\" now works."]],
+    ["dev.86", "Dec 15, 2026", ["voice"], ["A speaker's alarms include the alarms on its linked panel."]],
+    ["dev.85", "Dec 15, 2026", ["voice"], ["Ask about your alarms, and snooze them."]],
+    ["dev.83 – dev.84", "Dec 15, 2026", ["voice"], ["More ways of saying alarms are understood, even when misheard."]],
+    ["dev.82", "Dec 15, 2026", ["voice", "looks"], ["<b>Spoken alarms are real Skypane alarms,</b> so they show up on your Skypane panels too."]],
+    ["dev.81", "Dec 14, 2026", ["voice"], ["Includes Skypane Satellite 0.6.10."]],
+    ["dev.80", "Dec 14, 2026", ["voice"], ["Includes Skypane Satellite 0.6.9."]],
+    ["dev.79", "Dec 14, 2026", ["voice"], ["<b>Alarms at a clock time.</b>", "Includes Skypane Satellite 0.6.8."]],
+    ["dev.78", "Dec 14, 2026", ["voice", "security"], ["Requests from the phone app need the phone PIN where a device requires it."]],
+    ["dev.77", "Dec 12, 2026", ["voice"], ["The red mute light works on the Echo Show 5 (1st gen) and Echo Show 8."]],
+    ["dev.76", "Dec 12, 2026", ["voice"], ["Voice finds speakers that moved to a new network address.", "Mute button on the Echo Show 5 (1st gen)."]],
+    ["dev.75", "Dec 12, 2026", ["voice", "panels"], ["Speakers can be linked to their own Skypane panel."]],
+    ["dev.74", "Dec 12, 2026", ["voice"], ["Cancel timers the way people really ask."]],
+    ["dev.73", "Dec 11, 2026", ["voice"], ["Commands said during the wake chime are no longer lost."]],
+    ["dev.72", "Dec 11, 2026", ["voice", "panels"], ["Includes Skypane Satellite 0.6.5: screen brightness can go all the way down."]],
+    ["dev.71", "Dec 11, 2026", ["voice"], ["Includes Skypane Satellite 0.6.4."]],
+    ["dev.70", "Dec 10, 2026", ["voice", "panels"], ["Includes Skypane Satellite 0.6.3: soft screen off, touch to wake."]],
+    ["dev.69", "Dec 10, 2026", ["voice"], ["The Echo Show settings on the Speakers page keep your changes."]],
+    ["dev.68", "Dec 10, 2026", ["voice"], ["Pairing Echo Shows on any home network."]],
+    ["dev.66 – dev.67", "Dec 10, 2026", ["voice"], ["Android buttons hidden on tablets, and device list refresh."]],
+    ["dev.65", "Dec 9, 2026", ["voice", "panels"], ["<b>Includes Skypane Satellite 0.6.0:</b> voice speaker and Skypane panel in one app."]],
+    ["dev.64", "Dec 9, 2026", ["voice"], ["Skypane Satellite can update itself through Voice."]],
+    ["dev.63", "Dec 9, 2026", ["voice", "panels"], ["Timers you set on an Echo show up on its linked Skypane panel."]],
+    ["dev.62", "Dec 9, 2026", ["voice"], ["Voice sets up the mute button on the Echo Show 5 (2nd gen) for you."]],
+    ["dev.60 – dev.61", "Dec 8, 2026", ["voice"], ["Fixes for adding an Echo Show over Wi-Fi."]],
+    ["dev.59", "Dec 8, 2026", ["voice"], ["<b>Add a converted Echo Show or Spot over Wi-Fi.</b> Voice installs Skypane Satellite for you."]],
+    ["dev.58", "Dec 8, 2026", ["voice"], ["If speech recognition gets stuck, Voice shows a notice so you can restart it, then uses a simpler mode for a day."]],
+    ["dev.57", "Dec 4, 2026", ["voice"], ["Speech recognition on the graphics card.", "A list of words Voice should expect to hear, and a way to test speech recognition with a recorded clip."]],
+    ["dev.56", "Dec 3, 2026", ["voice", "cards"], ["Voice reports its AI status to Skypane's AI card."]],
+    ["dev.54 – dev.55", "Dec 3, 2026", ["voice"], ["<b>Cloud balance tracking</b> (pay as you go or monthly), a low-balance notice, and a stop at $0."]],
+    ["dev.53", "Dec 3, 2026", ["voice"], ["Usage counts, a \"Who answered\" card and a History page.", "A gauge for how much memory local AI uses, to help you pick a model size."]],
+    ["dev.52", "Dec 3, 2026", ["voice"], ["Fixed long conversations running out of room."]],
+    ["dev.51", "Dec 3, 2026", ["voice", "app"], ["<b>Chat with Voice from the Skypane phone app.</b>"]],
+    ["dev.49", "Dec 1, 2026", ["voice"], ["<b>New Devices page:</b> Use, Ask, Off or Hide for each device. All devices are shown by default."]],
+    ["dev.48", "Dec 1, 2026", ["voice"], ["<b>Routines:</b> your own phrases, steps that can ask Voice, and a choice of reply."]],
+    ["dev.33 – dev.47", "Nov 26 – 29, 2026 (grouped)", ["voice"], ["<b>Whisper mode:</b> whisper a command and the answer comes back quieter, with a sensitivity setting.", "Better at telling your voice from a TV in the room, and listens right after the wake word.", "Messages to the Skypane phone app, and timers and lists through Skypane."]],
+    ["dev.12 – dev.31", "Nov 21 – 25, 2026 (grouped)", ["voice"], ["<b>Cloud AI page:</b> Claude, ChatGPT or compatible services, keys stored encrypted, and a monthly spend limit.", "Echo Show 8 as a speaker, and the first Echo Dot (2nd gen) working through the EchoMuse add-on.", "A page that shows what Voice is doing, and \"Find new speakers\"."]],
+    ["dev.1 – dev.11", "Nov 19 – 21, 2026 (grouped)", ["voice"], ["<b>The first builds:</b> one Docker container, owner sign-in, and joining Skypane with a code.", "ESPHome speakers with no Home Assistant, and three brains: built-in instant commands, local AI and cloud AI.", "Voices to choose from, and settings per speaker (wake word, light, volume, follow-up time)."]],
+    ["0.1 – 0.2", "before Nov 19, 2026 (grouped)", ["voice"], ["Early experiments and planning before the 0.3.0 development builds."]]
+  ];
+  const RECENT = new Set(["3.1.091", "3.1.092", "3.1.093", "3.1.094", "3.1.095"]);
+
+  /* ---------- the three parts ---------- */
+  const LOG = "https://github.com/almulder/Skypane/blob/main/";
+  const PARTS = {
+    manager: { name: "Skypane Manager", head: "Skypane", rel: R, log: "manager/CHANGELOG.md", icon: "panels" },
+    app: { name: "Skypane app", head: "Skypane app", rel: RA, log: "app/CHANGELOG.md", icon: "app" },
+    voice: { name: "Skypane Voice", head: "Skypane Voice", rel: RV, log: "voice/CHANGELOG.md", icon: "voice" }
+  };
+  const PORDER = ["manager", "app", "voice"];
+
+  /* ---------- versions ----------
+     Full dotted compare: 3.0.9 < 3.0.52 < 3.0.52.1 < 3.0.100 < 3.1.001; app 0.9.0 < 0.38.2; Voice dev.N < 1.0.0.
+     A release label can be one version, a range "a – b", or a comma list "3.0.15 – 3.0.17, 3.0.19". */
+  const vkey = (s) => {
+    const t = String(s).trim(), m = /^dev\.(\d+)$/i.exec(t);
+    return m ? [0, 3, 0, +m[1]] : t.split(".").map((n) => parseInt(n, 10) || 0);
+  };
+  const vcmp = (a, b) => {
+    for (let i = 0; i < Math.max(a.length, b.length); i++) { const d = (a[i] || 0) - (b[i] || 0); if (d) return d; }
+    return 0;
+  };
+  const covers = (label, v) => label === v || label.split(",").some((piece) => {
+    const [a, b] = piece.split(/\s+[–-]\s+/).map((s) => s.trim());
+    if (!b) return a === v;
+    const k = vkey(v);
+    return vcmp(k, vkey(a)) >= 0 && (vcmp(k, vkey(b)) <= 0 || v.indexOf(b + ".") === 0);
   });
-  const relIndex = (v) => R.findIndex((r) => covers(r[0], v));
+  /* a feature's version: "3.0.39" (Manager), "app 0.30.0" or "Voice dev.48" */
+  const parseFV = (s) => {
+    const m = /^(app|voice)\s+(.+)$/i.exec(String(s).trim());
+    return m ? { part: m[1].toLowerCase(), v: m[2] } : { part: "manager", v: String(s).trim() };
+  };
+  const relIndex = (part, v) => PARTS[part].rel.findIndex((r) => covers(r[0], v));
+  const REL = () => PARTS[view.part].rel;
 
   /* ---------- state ---------- */
-  const view = { cat: "all", q: "", rel: 0 };
+  const view = { cat: "all", q: "", part: "manager", rel: 0 };
   const P = new URLSearchParams(location.search);
   if (P.get("cat") && CN[P.get("cat")]) view.cat = P.get("cat");
   if (P.get("q")) view.q = P.get("q");
-  if (P.get("v") && relIndex(P.get("v")) >= 0) view.rel = relIndex(P.get("v"));
+  if (P.get("part") && PARTS[P.get("part")]) view.part = P.get("part");
+  if (P.get("v")) {
+    const fv = parseFV(P.get("v"));
+    if (fv.part === "manager" && P.get("part") && PARTS[P.get("part")]) fv.part = P.get("part");
+    const i = relIndex(fv.part, fv.v);
+    if (i >= 0) { view.part = fv.part; view.rel = i; }
+  }
 
   const norm = (s) => String(s).toLowerCase();
   const hl = (s) => { const t = esc(s); if (!view.q) return t; const q = esc(view.q).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); return t.replace(new RegExp(q, "gi"), (m) => `<mark>${m}</mark>`); };
   const matches = (f) => !view.q || norm(f[1] + " " + f[2] + " " + CN[f[0]]).indexOf(norm(view.q)) >= 0;
+  const shortDate = (d) => d.replace(/ \(.*\)$/, "").replace(/,? \d{4}$/, "") || d;
 
   function renderChips() {
     const n = (c) => F.filter((f) => (c === "all" || f[0] === c) && matches(f)).length;
@@ -363,23 +840,39 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
     if (!shown.length) { $("#list").innerHTML = `<div class="empty">Nothing matches “${esc(view.q)}”${view.cat !== "all" ? " in " + esc(CN[view.cat]) : ""}. Try another word, or show everything.</div>`; return; }
     $("#list").innerHTML = CATS.filter(([id]) => shown.some((f) => f[0] === id)).map(([id, name]) => {
       const fs = shown.filter((f) => f[0] === id);
-      return `<div class="cat"><h3>${ICON[id]}${esc(name)} <small>${fs.length}</small></h3><div class="grid">${fs.map((f) =>
-        `<article class="feat"><b>${hl(f[1])}</b><p>${hl(f[2])}</p><div class="meta">${RECENT.has(f[3]) ? '<span class="tag-new">New</span>' : ""}<button type="button" class="vlink" data-v="${f[3]}" aria-label="See release ${f[3]}">Since ${f[3]}</button></div></article>`).join("")}</div></div>`;
+      return `<div class="cat"><h3>${ICON[id]}${esc(name)} <small>${fs.length}</small></h3><div class="grid">${fs.map((f) => {
+        const word = f[4] === "in" ? "In" : "Since", fv = parseFV(f[3]);
+        return `<article class="feat"><b>${hl(f[1])}</b><p>${hl(f[2])}</p><div class="meta">${fv.part === "manager" && RECENT.has(fv.v) ? '<span class="tag-new">New</span>' : ""}<button type="button" class="vlink" data-v="${esc(f[3])}" aria-label="See ${esc(PARTS[fv.part].name)} release ${esc(fv.v)}">${word} ${esc(f[3])}</button></div></article>`;
+      }).join("")}</div></div>`;
     }).join("");
   }
+  function renderParts() {
+    $("#parts").innerHTML = PORDER.map((p) =>
+      `<button type="button" class="chip" data-part="${p}" aria-pressed="${view.part === p}">${ICON[PARTS[p].icon]}${esc(PARTS[p].name)} <small>${esc(PARTS[p].rel[0][0])}</small></button>`).join("");
+    const a = $("#logl"); a.href = LOG + PARTS[view.part].log; a.textContent = PARTS[view.part].log;
+    $("#rail").setAttribute("aria-label", PARTS[view.part].name + " releases");
+  }
   function renderRail() {
-    $("#rail").innerHTML = R.map((r, i) => `<button type="button" role="tab" id="rt${i}" aria-controls="rel" aria-selected="${i === view.rel}" tabindex="${i === view.rel ? 0 : -1}" data-i="${i}"><b>${esc(r[0])}</b><small>${esc(r[1].replace(/, \d{4}$/, ""))}</small></button>`).join("");
+    $("#rail").innerHTML = REL().map((r, i) => `<button type="button" role="tab" id="rt${i}" aria-controls="rel" aria-selected="${i === view.rel}" tabindex="${i === view.rel ? 0 : -1}" data-i="${i}"><b>${esc(r[0])}</b><small>${esc(shortDate(r[1]))}</small></button>`).join("");
   }
   function renderRel() {
-    const r = R[view.rel];
+    const list = REL(), r = list[view.rel];
     $("#rel").setAttribute("aria-labelledby", "rt" + view.rel);
-    $("#rel").innerHTML = `<h3>Skypane ${esc(r[0])}</h3><div class="when">${esc(r[1])}${view.rel === 0 ? " · latest" : ""}</div><ul>${r[3].map((b) => `<li>${b}</li>`).join("")}</ul>`
+    $("#rel").innerHTML = `<h3>${esc(PARTS[view.part].head)} ${esc(r[0])}</h3><div class="when">${esc(r[1])}${view.rel === 0 ? " · latest" : ""}</div><ul>${r[3].map((b) => `<li>${b}</li>`).join("")}</ul>`
       + `<div class="cats">${r[2].map((c) => `<button type="button" class="chip" data-jump="${c}">${ICON[c]}${esc(CN[c])}</button>`).join("")}</div>`
-      + `<div class="nav"><button type="button" class="btn" data-step="1" ${view.rel === R.length - 1 ? "disabled" : ""}>‹ Older</button><button type="button" class="btn" data-step="-1" ${view.rel === 0 ? "disabled" : ""}>Newer ›</button></div>`;
+      + `<div class="nav"><button type="button" class="btn" data-step="1" ${view.rel === list.length - 1 ? "disabled" : ""}>‹ Older</button><button type="button" class="btn" data-step="-1" ${view.rel === 0 ? "disabled" : ""}>Newer ›</button></div>`;
+  }
+  function centerRail() {
+    const rl = $("#rail"), b = $("#rt" + view.rel);
+    if (b) { rl.scrollTop = b.offsetTop - rl.clientHeight / 2; rl.scrollLeft = b.offsetLeft - rl.clientWidth / 2; }
   }
   function pickRel(i, focus) {
-    view.rel = Math.max(0, Math.min(R.length - 1, i)); renderRail(); renderRel();
+    view.rel = Math.max(0, Math.min(REL().length - 1, i)); renderRail(); renderRel();
     const b = $("#rt" + view.rel); if (b) { if (focus) b.focus(); b.scrollIntoView({ block: "nearest", inline: "nearest" }); }
+  }
+  function setPart(p, i) {
+    view.part = p; view.rel = Math.max(0, Math.min(REL().length - 1, i || 0));
+    renderParts(); renderRail(); renderRel(); centerRail();
   }
   function all() { renderChips(); renderList(); }
 
@@ -390,7 +883,12 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
   document.addEventListener("click", (e) => {
     const t = e.target.closest("button"); if (!t) return;
     if (t.dataset.cat) { view.cat = t.dataset.cat; all(); return; }
-    if (t.dataset.v) { const i = relIndex(t.dataset.v); if (i >= 0) { pickRel(i); $("#releases").scrollIntoView({ behavior: "smooth" }); $("#rt" + i).focus({ preventScroll: true }); } return; }
+    if (t.dataset.part) { setPart(t.dataset.part, 0); return; }
+    if (t.dataset.v) {
+      const fv = parseFV(t.dataset.v), i = relIndex(fv.part, fv.v);
+      if (i >= 0) { setPart(fv.part, i); $("#releases").scrollIntoView({ behavior: "smooth" }); $("#rt" + i).focus({ preventScroll: true }); }
+      return;
+    }
     if (t.dataset.i) { pickRel(+t.dataset.i); return; }
     if (t.dataset.step) { pickRel(view.rel + +t.dataset.step); return; }
     if (t.dataset.jump) { view.cat = t.dataset.jump; view.q = ""; $("#q").value = ""; all(); $("#features").scrollIntoView({ behavior: "smooth" }); const c = $(`#chips [data-cat="${view.cat}"]`); if (c) c.focus({ preventScroll: true }); }
@@ -399,15 +897,15 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
     const k = e.key, d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[k];
     if (d) { e.preventDefault(); pickRel(view.rel + d, true); }
     else if (k === "Home") { e.preventDefault(); pickRel(0, true); }
-    else if (k === "End") { e.preventDefault(); pickRel(R.length - 1, true); }
+    else if (k === "End") { e.preventDefault(); pickRel(REL().length - 1, true); }
   });
   document.addEventListener("keydown", (e) => {
     if (e.key === "/" && document.activeElement !== $("#q") && !e.ctrlKey && !e.metaKey) { e.preventDefault(); $("#q").focus(); }
   });
 
-  $("#latest").textContent = "Latest: " + R[0][0];
-  all(); renderRail(); renderRel();
-  { const rl = $("#rail"), b = $("#rt" + view.rel); if (b) { rl.scrollTop = b.offsetTop - rl.clientHeight / 2; rl.scrollLeft = b.offsetLeft - rl.clientWidth / 2; } }
+  $("#latest").textContent = `Latest: Manager ${R[0][0]} · app ${RA[0][0]} · Voice ${RV[0][0]}`;
+  $("#stats").textContent = `${F.length} features · ${R.length + RA.length + RV.length} release notes`;
+  all(); renderParts(); renderRail(); renderRel(); centerRail();
 })();
 </script>
 </body>

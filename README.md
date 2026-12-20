@@ -2,6 +2,10 @@
   <img src="assets/skypane-header.png" alt="Skypane — Dashboard Designer for Hubitat" width="360">
 </p>
 
+<p align="center">
+  <a href="https://buymeacoffee.com/almulder"><img src="assets/buy-me-a-coffee.svg" alt="Buy me a coffee" height="44"></a>
+</p>
+
 # Skypane
 
 Skypane turns wall tablets and phones into a beautiful, easy home dashboard for a Hubitat home: lights, locks, the

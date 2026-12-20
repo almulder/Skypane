@@ -46,6 +46,7 @@ speaker. A few speakers can't be secured this way; Voice tells you and asks befo
 ### Tested by us on real hardware
 
 - Seeed reSpeaker XVF3800
+- Home Assistant Voice Preview Edition: tested, works great (no Home Assistant needed)
 - Amazon Echo Show 8 (1st gen), converted to run our Skypane Satellite app
 - Amazon Echo Show 5 (1st gen and 2nd gen), converted to run Skypane Satellite
 - Amazon Echo Spot (2017), converted to run Skypane Satellite
@@ -58,7 +59,6 @@ one app. Voice can set up a converted Show or Spot over Wi-Fi for you.
 
 These have setup steps in Voice, but we have not tested them ourselves yet:
 
-- Home Assistant Voice Preview Edition
 - Seeed reSpeaker Lite
 - M5Stack Atom Echo
 - ESP32-S3-BOX
