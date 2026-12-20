@@ -1,0 +1,17 @@
+{
+  "id": "battery-bar",
+  "name": "Battery bar",
+  "version": "1.0.0",
+  "author": "Skypane (example)",
+  "description": "One device's battery as a bar that fills up, with its name and the percent. Turns red and says Low battery under 20%.",
+  "tier": "template",
+  "size": {"w": 3, "h": 1},
+  "slots": [
+    {"key": "dev", "label": "Battery device", "attributes": ["battery"]}
+  ],
+  "settings": [
+    {"key": "bar", "label": "Bar color", "type": "color", "default": "#34d399"}
+  ],
+  "html": "<div class=\"wrap\" data-on=\"dev.battery<20\"><div class=\"top\"><span class=\"name\">{{dev.name}}</span><span class=\"pct\" data-if=\"dev.battery\">{{dev.battery}}%</span></div><div class=\"bar\"><div class=\"fill\"></div></div><div class=\"low\" data-if=\"dev.battery<20\">Low battery</div></div>",
+  "css": ".wrap{box-sizing:border-box;height:100%;display:flex;flex-direction:column;justify-content:center;gap:8px;padding:10px 14px}.top{display:flex;justify-content:space-between;gap:8px}.name{color:var(--muted,#a99fd0);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pct{font-weight:700}.bar{height:12px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden}.fill{height:100%;width:calc(var(--dev-battery,0) * 1%);background:var(--set-bar,var(--accent,#8b5cf6))}.wrap.on .fill{background:#ef4444}.low{font-size:13px;color:#ef4444;font-weight:600}"
+}

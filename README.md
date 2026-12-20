@@ -96,6 +96,8 @@ runs your Hubitat scenes. Works on older wall tablets as well as new ones.
 - **[Device drawing gallery](https://almulder.github.io/ha-device-art/)**: the drawings built into Skypane.
 - **[Additional plugins](additional-plugins/)**: integrations you download and install yourself: a Narwal robot
   vacuum with its own map, an NVIDIA Shield TV remote, and Commute (drive time, leave-by and a live traffic map).
+- **[Additional cards](additional-cards/)**: make your own card for the panels: one small file, no server code, with a
+  step-by-step guide and a ready-to-install example.
 
 ## Feedback
 
