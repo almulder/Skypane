@@ -22,7 +22,7 @@ from one web page, the **Manager**. Skypane was designed to be so easy that even
 |---|---|---|
 | **[Skypane Manager](manager/)** | The heart of Skypane: a server that runs on your own network, the web Manager where you set everything up, and the dashboards on your wall tablets. | **3.1.096**, more than **220 releases** so far (180 of them since this page was last updated at 3.0.40). |
 | **[Skypane app](app/)** | The phone app: your home's pages on your phone, plus a private family locator in the spirit of Life360, where **your family keeps all of its own data**. | **0.38.4**, about **90 builds** so far (a test build on a few phones; not on Google Play yet). |
-| **[Skypane Voice](voice/)** | Private voice control: talk to your house through your own voice speakers, with instant offline commands and an optional AI. | **1.0.2** (Dec 20, 2026), after **100 development builds** and 1.0.0, with a small group of testers. |
+| **[Skypane Voice](voice/)** | Private voice control: talk to your house through your own voice speakers, with instant offline commands and an optional AI. | **1.0.3** (Dec 20, 2026), after **100 development builds** and 1.0.0, with a small group of testers. |
 
 Each part has its own folder here with a README and a **CHANGELOG** in plain words. From now on, whenever any of the
 three parts ships something, its changelog here is updated too.

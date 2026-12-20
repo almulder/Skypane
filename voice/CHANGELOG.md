@@ -12,6 +12,20 @@ had only small fixes.
 
 ---
 
+## 1.0.3 · Dec 20, 2026
+
+- A "yes" that speech-to-text writes with a question mark ("Yes, unlock it?") now counts. A reply that asks something
+  back still refuses.
+- Routine steps that unlock, open a door, gate or garage, or disarm need an "I understand the danger" tick before the
+  routine can be saved. Routines saved earlier keep running as they are, and the Safety page lists every routine with
+  such a step.
+- Away modes are tick boxes for Skypane houses too, like Hubitat.
+- If Voice can't read its settings file, changes it makes on its own now say "Done, but not saved" instead of failing
+  quietly.
+- The Add Echo Show page says plainly that Skypane Satellite 0.7.x pairs with its own key.
+- Echo setup kit: the Echo Spot now installs Skypane's own Spot build, checks its checksum, and asks you to confirm a
+  clean install first. The guide's Voice screenshots show the key-based Add.
+
 ## 1.0.2 · Dec 20, 2026
 
 - Every page now loads its saved settings, however you open it. Safety and Cloud AI keep Save off until the settings
