@@ -2,6 +2,23 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.097 · Dec 20, 2026
+- **A panel's settings in 8 tabs under 4 headings** (Device, Screen, Content, Alerts and safety), the same header on
+  every tab and one **Panel actions** menu. Each group says whether it waits for Save, applies right away, or is for
+  admins only, and the Save bar names each waiting change in plain words.
+- **Keep the screensaver off during an alert:** one house-wide setting with a choice per panel; it starts on.
+- **The layout builder, redesigned:** a tidier top bar with a screen-size chip and a fixed Paste button, Save lists
+  cards that still need setting up (with **Save anyway**), eight resize handles, settings that start with the basics,
+  and Page / Layout / Editor tabs that say how they save.
+- **Links between screens:** "go to X" hints are now links, breadcrumbs are clickable, a **?** beside groups opens the
+  right Help topic, and words like Alias and Benchmark explain themselves. New Help topic **Words used in Skypane**.
+- **One color per alert level everywhere:** 1 blue, 2 green, 3 amber, 4 orange, 5 red, on the panel, in the
+  Manager and on the lights.
+- **Cards and plugins pick their alert level** (1 to 3); a failed 3D print is now **Action needed**.
+- **Server health** says Notice / Warning / Problem.
+- **Hubitat Notifier driver 3.0.9:** the old Critical / Alert / Warning / Notice / Info / Dismiss All commands are
+  removed (use Notify with a level), with a help block at the top of Preferences.
+
 ## 3.1.096 · Dec 20, 2026
 - **Pages are safer:** a moment of trouble reading saved pages no longer makes panels drop them, and a page that
   fails a check is kept and listed instead of deleted. Saved page templates and uploaded cards save safely too.
