@@ -2,6 +2,13 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.098 · Dec 20, 2026
+- **Now playing keeps up with music started elsewhere:** start a song from your phone or the Sonos app and the card
+  shows it within a few seconds while it's on screen. Panels only ask about the speaker cards on screen, and nothing
+  while the screen is off.
+- **Album covers in the Skypane app:** on speaker cards, the round page and the music screensaver (they were blocked
+  over the app's secure connection).
+
 ## 3.1.097 · Dec 20, 2026
 - **A panel's settings in 8 tabs under 4 headings** (Device, Screen, Content, Alerts and safety), the same header on
   every tab and one **Panel actions** menu. Each group says whether it waits for Save, applies right away, or is for
