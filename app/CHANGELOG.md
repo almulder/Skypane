@@ -35,6 +35,12 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.38.4 · Dec 20, 2026
+
+- The app's connection to your dashboard (its menu, settings and notifications buttons) now only answers Skypane's
+  own page. Cards and other frames shown inside a dashboard can't reach it.
+- A small hardening fix: a broken dashboard menu can no longer crash the app.
+
 ## 0.38.3 · Dec 20, 2026
 
 - Turning location tracking off now ends the trip under way, and trips record again as soon as tracking is back on.
