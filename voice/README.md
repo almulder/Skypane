@@ -10,7 +10,7 @@
 to your home only through Skypane (plus any cloud AI you choose to turn on), so it controls your Hubitat devices with
 no Home Assistant and no extra hub.
 
-**Version:** 1.0.0 (released to testers Dec 20, 2026), after 100 development builds (0.3.0-dev.1 to dev.100) plus
+**Version:** 1.0.1 (Dec 20, 2026). 1.0.0 went to testers the same day, after 100 development builds (0.3.0-dev.1 to dev.100) plus
 earlier 0.1 and 0.2 work.
 
 - **[CHANGELOG.md](CHANGELOG.md):** every build in plain words, newest first.

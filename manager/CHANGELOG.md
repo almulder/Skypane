@@ -2,6 +2,21 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.096 · Dec 20, 2026
+- **Pages are safer:** a moment of trouble reading saved pages no longer makes panels drop them, and a page that
+  fails a check is kept and listed instead of deleted. Saved page templates and uploaded cards save safely too.
+- **A panel's Save goes out in one piece.** If someone else changed the same settings meanwhile, you choose
+  **Keep mine** or **Load theirs**. Renaming a page no longer hides "someone else saved".
+- **"Sign out after"** now works while a panel's live view is open.
+- **One set of alert level names everywhere:** 1 Reminder, 2 Finished, 3 Action needed, 4 Damage, 5 Life safety,
+  with a new Help topic on what each level does.
+- **Hubitat Notifier driver 3.0.8:** every box and setting explains itself, tags like "Front Door" are cleaned up
+  instead of dropped, and the old Critical / Alert / Warning / Notice / Info commands are marked "going away".
+- **Alerts on the Timeline:** alerts from your Hubitat rules, and who dismissed them.
+- **Builder:** unfinished cards are marked and listed before you Save; a refused layout names the card; buttons
+  that open a missing page and devices removed from Hubitat are flagged; saved page templates can be renamed,
+  exported and removed; Undo covers the List / Free switch; rules offer the device's own readings.
+
 ## 3.1.095 · Dec 20, 2026
 - **A cleaner log:** an idle connection that simply closed is no longer logged as "Request timed out".
 - When the hub keeps closing its live event connection while the Skypane Helper already delivers live events, Skypane

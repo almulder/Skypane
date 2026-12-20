@@ -12,6 +12,17 @@ had only small fixes.
 
 ---
 
+## 1.0.1 · Dec 20, 2026
+
+- History now shows one row per day, newest at the top, with a total for the days shown.
+- Step back and forward through your history 7 or 30 days at a time, or pick any date range.
+- History remembers the range you last looked at.
+- Days with nothing on them show as grayed zeros, so every day is listed.
+- Download saves just the days you're looking at.
+- The speaker picker marks only the speakers we've really tested (reSpeaker XVF3800 and Voice Preview Edition). The
+  others say "Untested with Voice".
+- New guide: Echo Show 8 (2nd gen). Voice links to it from Add a speaker. It hasn't been tested by us yet.
+
 ## 1.0.0 · Dec 20, 2026
 
 - **Released to testers.**

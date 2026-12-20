@@ -454,6 +454,7 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
 
   /* Skypane Manager releases: [version, date, [category…], [bullet…]], newest first (manager/CHANGELOG.md) */
   const R = [
+    ["3.1.096", "Dec 20, 2026", ["panels", "hubitat", "setup"], ["<b>Pages are safer:</b> a moment of trouble reading saved pages no longer makes panels drop them; a page that fails a check is kept and listed.", "<b>A panel's Save goes out in one piece</b>, with Keep mine / Load theirs when someone else changed the same settings.", "<b>One set of alert level names everywhere</b> (1 Reminder to 5 Life safety), the Hubitat Notifier driver 3.0.8 explains every box, and the builder lists unfinished cards before you Save."]],
     ["3.1.095", "Dec 20, 2026", ["setup", "hubitat", "panels"], ["<b>A cleaner log:</b> an idle connection that simply closed is no longer logged as a timeout.", "When the hub keeps closing its live event connection while the Skypane Helper already delivers live events, Skypane says so once and retries every 30 minutes.", "Skypane Satellite tablets report their light level only when it really changes."]],
     ["3.1.094", "Dec 20, 2026", ["phones", "security"], ["<b>Re-trust a phone from Phones:</b> a phone locked as a possible copy can be trusted again from its own page, without pairing again.", "A phone renewing its login keeps the old one until the new one arrives."]],
     ["3.1.093", "Dec 19, 2026", ["phones"], ["After Re-trust, the phone's app is told right away and gets back in within moments.", "The app's routine login renewal no longer adds a Timeline line every time it starts."]],
@@ -721,6 +722,7 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
 
   /* Skypane Voice builds, newest first (voice/CHANGELOG.md) */
   const RV = [
+    ["1.0.1", "Dec 20, 2026", ["voice"], ["<b>History by day:</b> one row per day with a total, step through 7 or 30 days or pick any range, and download just those days.", "The speaker picker marks only the speakers we've really tested; a new Echo Show 8 (2nd gen) guide."]],
     ["1.0.0", "Dec 20, 2026", ["voice"], ["<b>Released to testers.</b>", "An updated local AI engine fixes a big slowdown on NVIDIA, AMD and Intel graphics; catalog models are checked again before you use them.", "Rename a timer by voice, and \"Set up again\" for a speaker that was reset. Includes Skypane Satellite 0.7.1."]],
     ["dev.100", "Dec 19, 2026", ["voice"], ["More speech recognition models, and speech recognition can run separately from the local AI so both stay fast."]],
     ["dev.99", "Dec 19, 2026", ["voice"], ["Updated the local AI engine."]],
@@ -774,7 +776,7 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
     ["dev.1 – dev.11", "Nov 19 – 21, 2026 (grouped)", ["voice"], ["<b>The first builds:</b> one Docker container, owner sign-in, and joining Skypane with a code.", "ESPHome speakers with no Home Assistant, and three brains: built-in instant commands, local AI and cloud AI.", "Voices to choose from, and settings per speaker (wake word, light, volume, follow-up time)."]],
     ["0.1 – 0.2", "before Nov 19, 2026 (grouped)", ["voice"], ["Early experiments and planning before the 0.3.0 development builds."]]
   ];
-  const RECENT = new Set(["3.1.091", "3.1.092", "3.1.093", "3.1.094", "3.1.095"]);
+  const RECENT = new Set(["3.1.092", "3.1.093", "3.1.094", "3.1.095", "3.1.096"]);
 
   /* ---------- the three parts ---------- */
   const LOG = "https://github.com/almulder/Skypane/blob/main/";
