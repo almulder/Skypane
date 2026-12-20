@@ -35,6 +35,24 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.38.3 · Dec 20, 2026
+
+- Turning location tracking off now ends the trip under way, and trips record again as soon as tracking is back on.
+- If the app's phone key ever gets out of step with Skypane, the app fixes it by itself; if Skypane thinks the phone
+  may be a copy, the app says so clearly, and help and crash alerts still go out.
+- Home is only offered when you are really at home with a good GPS fix.
+- Notifications are saved more safely, and a damaged notifications file no longer loses new ones.
+- Links on dashboards open in your browser only when you tap them, and outside sites can't set cookies in the
+  dashboard.
+- Bigger touch targets and press feedback on cards, rows, stars and buttons.
+- The tab bar color runs to the bottom edge on newer Android, and the PIN screen keeps the Unlock button above the
+  keyboard.
+- Lists' Undo sits above the add bar; filters are remembered, and a line tells you when filters hide everything.
+- "Yesterday" is right on January 1.
+- My map icon keeps your choices when you rotate or fold the phone; wider layouts on tablets and foldables.
+- Logs you share are scrubbed of locations, addresses and names.
+- Behind the scenes: tidier code and less unused stuff, so the app is a little smaller.
+
 ## 0.38.2 · Dec 19, 2026
 
 - New **Lock after** setting: choose how soon the app locks again after you leave it, from "Always" to "Never".
