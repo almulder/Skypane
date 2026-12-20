@@ -12,6 +12,16 @@ had only small fixes.
 
 ---
 
+## 1.0.4 · Dec 20, 2026
+
+- Fixed: when Skypane Voice and Skypane Manager run as two Dockers on the same server, using the server's address
+  with different ports, phone chat, the AI status card and tablet app updates now work. Before, Voice refused the
+  Manager's calls in that setup.
+- New: in that setup the Connect page says "Skypane Manager runs on this same machine" and explains what it means.
+  Every call from the Manager still needs the secret key the two share.
+- Tip: to keep it stricter, give Skypane Manager its own address on your network (on Unraid: Custom: br0 with a fixed
+  IP). The notice then goes away by itself.
+
 ## 1.0.3 · Dec 20, 2026
 
 - A "yes" that speech-to-text writes with a question mark ("Yes, unlock it?") now counts. A reply that asks something
