@@ -2,6 +2,10 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.103 · Dec 21, 2026
+- **Guest pages in the layout builder** now open on the guest panel's own panel, not the first panel in the list.
+- **Guest pages get their own Look & Feel:** theme, background, sky and font, per panel using the guest panel.
+
 ## 3.1.102 · Dec 21, 2026
 - **Skypane Voice in guest mode:** Devices → Voice has a new card. Pick the devices guests can use by voice, what
   else Limited speakers may still do (timers, alarms, weather, lists, calendars, where people are, announcements,
