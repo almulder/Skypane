@@ -12,6 +12,13 @@ had only small fixes.
 
 ---
 
+## 1.0.6 · Dec 21, 2026
+- **New: guest mode.** When guest mode is on in Skypane Manager, speakers you mark as Limited only control the devices
+  on your guest list, and only use what you allow for guests (timers, alarms, weather, lists, calendars, people,
+  announcements, chat). Anything else gets a friendly "not in guest mode" reply. Needs Skypane Manager 3.1.102 or newer.
+- **New:** the Speakers page shows which speakers are limited while guest mode is on, and the Safety page shows when
+  guest mode is on.
+
 ## 1.0.5 · Dec 20, 2026
 
 - New: when Skypane Manager runs on Docker's bridge network and its admin turns on "Phones through Docker's network
