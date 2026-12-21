@@ -454,6 +454,7 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
 
   /* Skypane Manager releases: [version, date, [category…], [bullet…]], newest first (manager/CHANGELOG.md) */
   const R = [
+    ["3.1.099", "Dec 20, 2026", ["panels", "fixes"], ["<b>Speaker cards on two pages</b> each show their own song and cover again.", "<b>Docker bridge setups:</b> a clear notice and an admin switch so phones at home count as home for Voice.", "<b>Notifier driver 3.0.10:</b> the help block always shows."]],
     ["3.1.098", "Dec 20, 2026", ["panels", "phones"], ["<b>Now playing keeps up</b> with music started from a phone or the Sonos app, within a few seconds while the card is on screen.", "<b>Album covers in the Skypane app</b> on speaker cards, the round page and the music screensaver."]],
     ["3.1.097", "Dec 20, 2026", ["panels", "hubitat", "setup"], ["<b>A panel's settings in 8 tabs</b> under 4 headings, one Panel actions menu, and every group says how it saves.", "<b>The layout builder, redesigned</b>, with links between screens, help beside the controls and a glossary.", "<b>One color per alert level everywhere</b>; cards and plugins pick levels 1 to 3; Hubitat Notifier driver 3.0.9."]],
     ["3.1.096", "Dec 20, 2026", ["panels", "hubitat", "setup"], ["<b>Pages are safer:</b> a moment of trouble reading saved pages no longer makes panels drop them; a page that fails a check is kept and listed.", "<b>A panel's Save goes out in one piece</b>, with Keep mine / Load theirs when someone else changed the same settings.", "<b>One set of alert level names everywhere</b> (1 Reminder to 5 Life safety), the Hubitat Notifier driver 3.0.8 explains every box, and the builder lists unfinished cards before you Save."]],
@@ -783,7 +784,7 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
     ["dev.1 – dev.11", "Nov 19 – 21, 2026 (grouped)", ["voice"], ["<b>The first builds:</b> one Docker container, owner sign-in, and joining Skypane with a code.", "ESPHome speakers with no Home Assistant, and three brains: built-in instant commands, local AI and cloud AI.", "Voices to choose from, and settings per speaker (wake word, light, volume, follow-up time)."]],
     ["0.1 – 0.2", "before Nov 19, 2026 (grouped)", ["voice"], ["Early experiments and planning before the 0.3.0 development builds."]]
   ];
-  const RECENT = new Set(["3.1.094", "3.1.095", "3.1.096", "3.1.097", "3.1.098"]);
+  const RECENT = new Set(["3.1.095", "3.1.096", "3.1.097", "3.1.098", "3.1.099"]);
 
   /* ---------- the three parts ---------- */
   const LOG = "https://github.com/almulder/Skypane/blob/main/";

@@ -2,6 +2,15 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.099 · Dec 20, 2026
+- **Speaker cards on two pages:** two Now playing cards with the same name on different pages each show their own
+  song, cover and color again.
+- **Skypane in a Docker bridge network:** Settings → Skypane Voice now explains when phones at home arrive through
+  Docker's port forwarding, with an admin switch (off at first) to count them as home. The best fix is still to
+  give Skypane its own address on your network.
+- **Skypane Notifier driver 3.0.10:** the help block at the top of Preferences always shows (the Show help switch
+  is gone).
+
 ## 3.1.098 · Dec 20, 2026
 - **Now playing keeps up with music started elsewhere:** start a song from your phone or the Sonos app and the card
   shows it within a few seconds while it's on screen. Panels only ask about the speaker cards on screen, and nothing
