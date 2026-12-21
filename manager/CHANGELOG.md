@@ -2,6 +2,18 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.101 · Dec 21, 2026
+- **Guest panels:** Panels → Guest panels lets an admin make a set of pages just for guests, built for one panel's
+  screen size. Pick its pages, the room bar style, whether guests get Music, the guest switches that turn it on, and
+  the panels of that size that use it.
+- **While a guest switch is on,** those panels show the guest pages instead of their own. The gear asks the panel's
+  own PIN; then its own pages show until nobody touches it for a minute (adjustable) or the lock button is pressed.
+  The screensaver works as normal.
+- **Panels → Status** is now a sortable list with a small picture of each screen (round for an Echo Spot) and its
+  age. Opening Status asks every awake panel for a fresh picture. Tiles is still one click away.
+- **Panels → Setup** folds the other panels when you open one. On an Echo Spot, Edit layout for the Spot itself
+  opens the first page in its list.
+
 ## 3.1.100 · Dec 20, 2026
 - **Skypane in a Docker bridge network:** the guided install now has a "Skypane's network" step. Give Skypane its
   own address on your network (recommended), or let phones through Docker's network count as home after ticking
