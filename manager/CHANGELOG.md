@@ -2,6 +2,14 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.102 · Dec 21, 2026
+- **Skypane Voice in guest mode:** Devices → Voice has a new card. Pick the devices guests can use by voice, what
+  else Limited speakers may still do (timers, alarms, weather, lists, calendars, where people are, announcements,
+  chat history), and set each speaker to Full access or Limited.
+- **While a guest switch is on,** Skypane refuses a Limited speaker's device that isn't on the guest list, and Voice
+  says "That isn't available in guest mode." Full access speakers work as always. Needs a Skypane Voice update that
+  says which speaker heard each request; until then nothing changes.
+
 ## 3.1.101 · Dec 21, 2026
 - **Guest panels:** Panels → Guest panels lets an admin make a set of pages just for guests, built for one panel's
   screen size. Pick its pages, the room bar style, whether guests get Music, the guest switches that turn it on, and
