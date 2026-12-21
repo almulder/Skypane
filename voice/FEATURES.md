@@ -1,0 +1,369 @@
+# Skypane Voice - features
+
+[Back to the Voice page](README.md)
+
+Everything Skypane Voice can do as of version 1.0.6 (December 21, 2026).
+
+Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
+
+## At a glance
+
+- **Talk to your home** - Turn things on and off, set levels and colors, lock up, and ask how things are, using the devices you already have.
+- **Speech stays at home** - Hearing and talking for your speakers run on your own machine, so what a speaker hears is never sent to the internet.
+- **Three brains** - Basic AI answers everyday requests instantly and free, an optional Local AI runs on your own hardware, and an optional paid Cloud AI works within limits you set.
+- **Timers and alarms** - Set them by voice; in a Skypane home they show on your wall panels too.
+- **Lists, weather, calendar and time** - Add to a list, send it to your phone, and ask what is coming up.
+- **Routines** - Your own phrases that run a set of steps.
+- **Careful with locks and doors** - Unlocking and opening by voice are off until you turn them on, and then Voice asks "Are you sure?" first.
+- **Many speakers** - ESPHome voice speakers work directly, and converted Echo Show, Echo Spot and Echo Dot speakers get a guided setup.
+- **Speaker and wall panel in one** - Skypane Satellite turns a converted Echo Show or Echo Spot into both.
+- **Voice in the Skypane phone app** - Chosen people can type or talk to Voice at home and away.
+- **Guest mode** - While guests stay, the speakers you choose keep to the guest devices.
+- **See what happened** - The Dashboard and Log show what was asked and answered in words only, never audio, and History keeps daily counts.
+
+## Getting started
+
+- **One container** - Voice installs as a single Docker container; speech, the local AI and the add-ons all run inside it.
+- **Create login** - On first start you make the owner login with a one-time setup code from Voice's log, a user name and a password of at least 8 characters.
+- **Getting started** - The Dashboard shows five steps (create your login, download speech, connect your house, add a speaker, say the wake word), with Open buttons on the steps that have a page, until everything works.
+- **Download speech** - One download of about 550 MB puts the hearing and talking models on your machine.
+- **Sign in and Sign out** - The owner pages need your user name and password, and the sign-in ends 30 minutes after you close the page.
+- **Change password** - The Account page changes your password with a strength meter and signs out your other browsers and phones.
+- **Forgot your password?** - The sign-in and Account pages show how to reset the login on your server; speakers, voices and settings are kept.
+- **Updates keep your setup** - Your login, speakers, voices and settings stay in place when Voice is updated.
+
+## The owner pages
+
+- **Sidebar** - Pages are grouped under Main (Dashboard, Try it, Lists, Log, History) and Setup (Connect, Speech, Speakers, Routines, Local AI, Cloud AI, Devices, Safety, Add-ons, Account); Lists is hidden while Voice is linked to Skypane, because Skypane keeps the lists then, and "Pin the sidebar" keeps the menu open.
+- **Tabs** - Tabs above each page jump to the other pages of the same group, and the top bar shows where you are.
+- **Phone layout** - On a narrow screen the sidebar becomes a page list and bottom tabs.
+- **Health pills** - House, Speech and Speakers pills in the top bar show whether each is working, and a click opens the page that needs attention.
+- **Themes** - Light, Dark and Skypane night, remembered per browser.
+- **Connection banner** - If a page can't reach Voice it says "Can't reach Skypane Voice. Trying again...", keeps retrying, and tells you what time the shown data is from.
+- **Newer options** - A dot in the menu and a line such as "2 newer options for your NVIDIA card" appear when newer speech or AI models fit your machine.
+- **Save notices** - If a change could not be saved, the page says which one and the Dashboard lists it.
+- **Settings check** - If Voice ever can't read its saved settings, the Dashboard says so, unlocking and disarming by voice stay off until you save the Safety page again, and your other choices go back to their defaults for you to set again.
+
+## Dashboard
+
+- **House, Speakers, Brain** - Three tiles show the house connection and device count, how many speakers are online, and the brain in use (Basic AI, or Basic AI plus a local model) with the voice Voice speaks in.
+- **Who answered** - A chart for Today, 7 days or 30 days shows how many requests went to Basic AI, Local AI, Cloud AI or "Nothing to do", with a link to History.
+- **Warnings with a button** - A low cloud balance shows "Open Cloud AI", and a local AI that often runs out of memory shows "Make it bigger".
+- **Recent** - The last 20 requests with When, Where, You said, It said and By.
+- **Speech notices** - The Dashboard tells you when the built-in hearing engine had to step in for the graphics card engine, or when speech to text got stuck and whether it recovered.
+
+## Connect your house
+
+- **One connection at a time** - Voice links to Skypane, or directly to a Hubitat hub.
+- **Join Skypane with a code** - Type Skypane's address, Voice shows a code, and you enter it in Skypane Manager under Skypane Voice and press Accept.
+- **You choose the devices** - Skypane Manager decides which devices Voice may use.
+- **Connect Hubitat** - Voice shows a 6-digit code, good for 10 minutes, to type in on your hub, and it never asks for your hub's login; "Advanced: connect by hand" and "Test again" are there if you need them.
+- **Hub status** - With a Hubitat link the Connect page shows the hub's devices and rooms, the house mode, the Safety Monitor state, what the hub allows, the phones picked for lists and when the hub last sent a change.
+- **Switch with a review** - Changing from one link to the other asks "Switch?" first, turns unlocking and disarming by voice off, and lists what to check on the Speakers and Safety pages.
+- **Disconnect** - One button makes Voice forget the house.
+- **Same machine** - When Skypane Manager and Voice run on the same server, the Connect page says "Skypane Manager runs on this same machine." and explains what that means.
+- **Speakers shared with Skypane** - Voice tells Skypane each speaker's name and room and whether it has a screen.
+- **AI status card** - Skypane Manager's AI status card can show Voice's local model, the cloud service, the money left and this month's spend.
+- **Use this voice for Hubitat announcements** - In a home linked directly to Hubitat, your hub can speak its announcements in the voice you picked, using its own key (Show, Copy, New key) that can do nothing else.
+- **Weather source** - In a home linked directly to Hubitat you pick Off, a weather device from your hub, or the Open-Meteo internet weather service (with an "I agree" tick and a town search), and Fahrenheit or Celsius.
+
+## Speech: hearing and voices
+
+- **Hearing (speech to text)** - The built-in engine (Parakeet) turns what a speaker hears into text on your own machine.
+- **Whisper on the graphics card** - An optional second engine on a graphics card, with the built-in engine as its fallback and as a second check on requests to unlock, open or disarm.
+- **More speech models** - Models such as Cohere Transcribe, Qwen3-ASR and Granite Speech can be downloaded and chosen with Use; a download never switches by itself.
+- **Recommended for your machine** - The list is ranked for your card or processor, with fit labels and one model marked Recommended.
+- **Speech runs on** - Choose automatic, the same card as the local AI, the processor only, or a named card.
+- **Who gets the graphics card first** - When speech and the local AI want the same card, you choose which one goes first, and Voice makes the local AI's memory smaller when that is needed for both to fit.
+- **Words to expect** - Room, device, routine and people names plus your own words ("Add a word or name") are given to the speech model as hints; things that can be unlocked or opened, the alarm and house modes are left out on purpose.
+- **Send the words to expect** - A switch turns the hints on or off for the speech models that accept them.
+- **Clip test** - "Keep the audio of requests Voice didn't understand" is off until you turn it on; it keeps the last 20 such requests for 7 days on your machine, only the signed-in owner can play them, whispers and answers to "Are you sure?" are never kept, and turning it off deletes them all.
+- **Try Whisper on these clips** - On a machine that can run Whisper, this runs both hearing engines on your saved clips and shows each one's words and time side by side.
+- **Your voices** - Pick the voice Voice speaks with, press "Hear it" to try one, or delete one.
+- **Get more voices** - Browse the free published Piper voices by language and name, download them, and "Refresh the list".
+- **Import your own voice: From Hugging Face** - Search shared voices, play a sample, try one for 30 minutes with "Say it", and "Keep this voice" after agreeing to its terms.
+- **Import your own voice: From files** - Upload a Piper voice file and its settings file after agreeing to the terms.
+
+## Speakers
+
+- **Direct to the speaker** - Voice works directly with ESPHome voice speakers; no Home Assistant is needed.
+- **Speakers list** - Each speaker shows its name, room, status and when it was last heard, with Settings, Rename and Remove, and small labels such as "Echo Dot", "secure link", "Update" or "not encrypted".
+- **Room** - Each speaker gets a room from your house's rooms, so "the lights" means the lights where you are.
+- **Set up a new speaker** - A guide asks "Which speaker is it?" (Ready-made speakers, Boards you build into a speaker, Converted Echos) and "Where is your speaker now?", then shows the right steps, the maker's installer and "All speaker guides".
+- **Find new speakers** - Searches your home network and lists new speakers, blank boards, ones already added and speakers that belong to another system.
+- **Add by address** - Enter the speaker's address, a name and a room (guessed from the name), with "Test (optional)", "Add speaker", and an Advanced fold for a port or a key for firmware you built yourself.
+- **"Is this your speaker?"** - Before adding, Voice shows what answered at the address (name, model, firmware) and asks "Yes, add it" or "No, that's not it".
+- **Its own key** - Voice gives each speaker that supports encryption its own key, so you normally don't type one.
+- **Speakers without encryption** - A few speakers can't be secured this way; Voice tells you and adds one only after you tick "Allow without encryption for this speaker".
+- **Use encryption** - A Skypane Satellite speaker that has no working key gets a button that gives it its own key and keeps its name, room and settings.
+- **Found again** - When a speaker gets a new address on your network, Voice finds it by itself and keeps using it.
+- **Set up again** - If a different or factory-reset speaker answers in a saved speaker's place, Voice does not talk to it and offers "Set up again" (for an Echo Show or Spot, remove it and add it again).
+- **Nothing lost** - Saved speakers that can't be used are listed in their own card with Remove, and if the saved list can't be read the page says so and keeps the file.
+
+## Speaker settings
+
+- **Wake word** - Pick the wake word a speaker listens for from the ones it offers; most start with "Okay Nabu", some speakers can't change it from Voice, and Echo Dots set theirs in EchoMuse.
+- **Keep listening after answering** - The speaker can listen again for 2 to 10 seconds after an answer, so you can follow up without the wake word.
+- **Say when it's thinking** - The speaker says a short notice such as "Let me think." when an answer takes a moment, with "Test the notice" to hear it.
+- **Quieter answer when I whisper (in testing)** - A whispered request gets a quieter answer (6 to 50 dB quieter), "Whisper sensitivity" tunes it, and "Are you sure?" is always asked at normal volume; quiet whispers may still be missed.
+- **The speaker's own controls** - Volume, mute, lights and other switches the speaker reports are shown in groups (Controls, Settings, Advanced for tinkerers, Diagnostics) while it is online.
+- **Firmware** - "Check for updates" asks the speaker to get its maker's firmware, which the speaker downloads and checks itself; Voice never installs anything on its own, and this is not offered for speakers without encryption.
+- **Sounds and announcements** - Voice plays timer and alarm sounds and spoken announcements on the speaker.
+
+## Echo Show and Echo Spot
+
+- **Add an Echo Show or Echo Spot (LineageOS)** - For an Echo already converted to LineageOS, type its "IP address & Port" and "Wi-Fi pairing code" from Wireless debugging and Voice does the rest over Wi-Fi.
+- **Installs Skypane Satellite** - Voice carries the Skypane Satellite app (0.7.1), installs it, starts it and adds the Echo as a speaker with its own key.
+- **Model check** - Voice knows the Echo Show 8 (1st gen), Echo Show 5 (1st and 2nd gen) and Echo Spot (2017); for anything else it warns and asks before installing.
+- **Panel app on this Show** - Choose "Skypane panel, built into Skypane Satellite" (the default), FreeKiosk, or None.
+- **Mute button** - Voice sets up the mute button on the Show 5 (both generations) and the Echo Spot; on a Show 5 the setup first asks you to turn on one Android developer setting, and skips the button with a notice if it is off.
+- **Red mute light** - On the Show 5 (1st gen) and Show 8 the red light follows mute; where it can't, the app shows a red ring on screen.
+- **Android buttons** - Hidden (swipe gestures) keeps Android's buttons off the panel, and Shown brings them back.
+- **Turn Wireless debugging off when done** - Ticked by default, so Voice switches Wireless debugging off again when the setup is finished.
+- **Upkeep** - The speaker's settings offer Update or Reinstall for Skypane Satellite, "Switch the panel to Skypane Satellite", Wireless debugging, and Pair or Forget pairing.
+- **Plain problem messages** - Each thing that can go wrong (wrong code, Wireless debugging off, a screen lock and so on) has its own text, with "Try again" and "Start over".
+- **Guides** - The Speakers page links step-by-step guides for the Echo Spot, the Show 5 (1st and 2nd gen) and the Show 8 (1st gen).
+
+## Skypane Satellite
+
+- **Speaker and panel in one app** - Skypane Satellite makes a converted Echo Show or Echo Spot a Voice speaker and a Skypane wall panel at once.
+- **Wake words on the device** - "Okay Nabu" by default, or "Alexa", "Hey Jarvis" or "Hey Mycroft", two at once if you like, plus your own wake word files and your choice of wake, timer and error sounds.
+- **Encrypted link only** - The app accepts only an encrypted link to Voice, shown in its settings as "Skypane Voice encryption key" with "Forget the key?".
+- **Finds Skypane by itself** - The tablet looks for Skypane on your home network ("Found Skypane", then "Tap to connect this tablet.") or takes a typed address, and the pairing is approved in Skypane Manager.
+- **Always back to the panel** - The Skypane panel is the tablet's home screen with Android's bars hidden, and the app's settings have "Back to panel".
+- **Screen care** - Brightness is set by you or adjusts to the room's light, and "Wake when someone walks up" can use the tablet's front camera to wake the screen; no picture from the camera is stored or sent.
+- **Reconnects by itself** - If Skypane can't be reached the tablet shows "Reconnecting to Skypane..." and reloads the panel when it is back.
+- **Updates through Skypane** - The tablet gets newer versions of the app through Skypane Manager, checks each download, and never goes back to an older version.
+- **Tablet controls** - The panel's Settings has a Tablet tab (brightness, motion wake, restart the app, and Wi-Fi, Android and Satellite settings), and Skypane Manager can restart the app, start an update, open Android or Satellite settings and show the pairing code again; Skypane also sets the tablet's volume and speaks its announcements through it.
+
+## Echo Dot (EchoMuse add-on)
+
+- **Turn on Echo Dot support** - The Add-ons page downloads EchoMuse (about 160 MB) and runs it inside Voice, so an Echo Dot (2nd gen) becomes a Voice speaker with no Home Assistant and no Amazon account (the page also names the Echo (2nd gen), which we have not tested); the page tells you which two ports to add to the container.
+- **Set up an Echo Dot** - Four steps: unlock the Dot, let Chrome use USB, "Open the setup wizard", then "Approve and add to Speakers" with a name and room.
+- **Echo Dots list** - The Dots EchoMuse sees are listed for you to approve or ignore.
+- **Ring** - Pick the ring's look (Standard, Airy, Malevolent, Pride or Custom with your own listening and thinking colors), "Show the volume arc", and "Identify (30 s)" to flash the ring of one Dot.
+- **Dot updates** - "Check for Dot updates" and "Install newest" put the newest Dot firmware or emOS from EchoMuse on a Dot after a question.
+- **Set up a Dot again or repair one** - Written steps for a Dot that moved, lost its Wi-Fi or will not connect.
+- **EchoMuse upkeep** - "Check for EchoMuse updates", "Go back" to the previous version, "Load a package file" or "Use inbox" when offline, "Remove downloaded files", "Reset sign-in" and "Delete EchoMuse's data".
+- **EchoMuse's dashboard and expert tools** - A link opens EchoMuse's own dashboard already signed in, and its Dot terminal, SSH keys and uploads stay off until you turn them on with your Voice password.
+- **Add an EchoMuse Echo Dot** - A Dot run by a separate EchoMuse controller can be added with "Find my Dot" or "Type its address".
+
+## What you can say
+
+- **On and off** - "Turn on the kitchen light" switches a named device, and "lights off" switches the lights in the speaker's own room.
+- **Levels** - "Set the lamp to 40 percent" sets brightness, and the same works for shade position, fan speed and speaker volume.
+- **Colors** - Name a color for a light that supports it, from red, blue or purple to warm white, cool white, daylight and soft white.
+- **Lock and close** - Locking a door or closing a garage door happens right away, unless you set that device to "Ask first".
+- **Unlock and open** - Off until you allow it on the Safety page (see Safety).
+- **Thermostats, fans, shades and media** - Setting a thermostat's temperature or mode, and play, pause, next and mute on a media player, are in Voice's vocabulary; Basic AI does not handle these, so they need the Local or Cloud AI and a device that offers the command.
+- **Ask about a device** - "Is the garage door open?", "is the porch light on?" and "what's the temperature in the bedroom?" are answered from the house's current state.
+- **Ask about earlier** - "How long has the oven been on?", "did I leave the iron on?" and "when was the front door opened?" are answered from the changes Voice has seen since it last started.
+- **It, them, here** - After talking about a device you can say "turn it off", and "here" means the speaker's own room.
+- **Everyday words** - "TV" and "television", "fridge" and "refrigerator", or "oven", "stove" and "range" find the same device.
+- **"Which one?"** - When several devices match, Voice asks and waits for your answer.
+- **"Did you mean ...?"** - When Voice is unsure of a name it asks, and a plain yes carries it out.
+- **Checks that it worked** - After a command Voice reads the device again and tells you if it didn't happen or it isn't sure; "Wait before checking a change" on the Safety page sets how long it waits.
+- **Stop** - "Stop", "never mind", "cancel", "no thanks" or "that's all" end the conversation, and also stop a ringing timer or a running routine.
+- **Teaching nicknames by voice (in testing)** - On speakers you tick on the Safety page, say "pot lights means the kitchen recessed lights" and Voice asks "Shall I remember that ...?", flashes the lights and asks "Did that work?"; today a taught name is kept only until Voice restarts or reconnects to the house, there is no list of taught names, and locks, doors and the alarm can't be given a nickname.
+
+## Timers and alarms
+
+- **Start a timer** - "Set a pizza timer for 10 minutes" starts a timer with an optional name, up to 24 hours long.
+- **On a wall panel** - In a Skypane home, "set a timer for 5 minutes on the kitchen panel" puts it on that panel; with several panels Voice uses the one in the speaker's room or asks "Which panel?".
+- **Shown on the linked panel** - A timer set on a speaker that is linked to a wall panel in Skypane Manager shows as a countdown on that panel, where it can be stopped, paused or given more time.
+- **Manage timers** - Cancel a timer, pause and resume it, add time, or ask how long is left.
+- **Stop the ringing** - Say "stop" or "ok thanks" and a ringing timer goes quiet.
+- **Rename a timer (in testing)** - Works for timers Voice keeps itself, not for timers kept by Skypane.
+- **Set an alarm** - "Set an alarm for 7 am", "wake me up at 6 tomorrow" or "every weekday at 7", with an optional name.
+- **Real Skypane alarms** - An alarm set by voice shows on the panel's Alarms screen with Stop and Snooze.
+- **Manage alarms** - Ask what alarms you have or when the next one is, and cancel, turn off or on, skip or move one; "delete all my alarms" asks first.
+- **Rings on the speaker** - The alarm plays its tone on its speaker, can start quiet and get louder over a minute, and stops by itself after 10 minutes; a converted Echo Show that is also a panel rings it on the panel.
+- **Snooze or stop** - While it rings say "snooze", "snooze for 10 minutes", "I'm up" or "stop".
+- **Rings even if Skypane Manager is down** - Voice keeps a copy of your alarms and still rings them when it can't reach Skypane Manager.
+- **In a home linked directly to Hubitat** - Voice keeps the timers itself and announces "Your pasta timer is done" on the room's speaker (or every speaker) up to three times, 20 seconds apart, unless someone says "stop" or presses "Stop ringing" on the Dashboard or Lists page first; alarms there are one-time and up to 24 hours ahead.
+
+## Lists, weather, calendar and time
+
+- **Add to a list** - "Add milk to the shopping list" adds it, with an amount if you say one ("a dozen eggs").
+- **Hear or tick off a list** - Reading a list out or ticking an item off is done by the Local or Cloud AI.
+- **Send a list to the phone** - "Send the shopping list to my phone" sends it to the phones picked under "Send lists to" in Skypane Manager (in a home linked directly to Hubitat, the phones picked on the hub), or only to your own phone when you ask from the app.
+- **Skypane's lists** - In a Skypane home Voice uses the household lists kept in Skypane, where new lists are made.
+- **Voice's own lists** - In a home linked directly to Hubitat, Voice keeps the lists itself: say "make a garden list", or use the Lists page (New list, add items with a quantity, tick, Clear ticked, Send to phones, Rename list, Delete list).
+- **Weather** - Ask about the weather and Voice answers from Skypane's forecast, or from the weather source you picked on the Connect page.
+- **Calendar** - In a Skypane home, ask what is on the calendar.
+- **Time and date** - Ask the time or the date; this is always answered.
+
+## Questions and the three brains
+
+- **Basic AI (instant, free)** - Built in; it handles everyday requests right away on your own machine with no internet.
+- **Local AI (optional)** - A smarter brain on your own machine takes the requests Basic AI doesn't catch.
+- **Cloud AI (optional, paid)** - Harder requests go on to the cloud service you chose, if you allow it.
+- **General questions and chat** - Questions that are not about the house are answered by the AI model, and stories, poems and jokes go straight to the Cloud AI when one is set up.
+- **Ask for the cloud** - Start with "Ask Claude ..." or "Ask ChatGPT ..." to send one question to the cloud, or "think hard ..." to use its stronger model.
+- **Honest answers** - If a model says it did something when no command was sent, Voice does not speak that reply and uses its own words instead.
+- **Outside text stays outside** - After Voice has read out a calendar, a list, or a timer or alarm name, it won't unlock, open or disarm in that conversation and asks you to say it again directly.
+
+## Local AI
+
+- **This machine** - Shows the processor, memory and graphics cards Voice found, with "Scan again" and advice when a card can't be used.
+- **Run on** - Choose automatic, a graphics card (NVIDIA, AMD or Intel) or the processor alone.
+- **Recommended for your hardware** - A ranked list of models with fit labels such as "Fits", "Works, but slower" and "Won't fit", and one marked Recommended.
+- **Download** - A download is checked when it arrives, can continue after a dropped connection, can be stopped, and keeps nothing if the check fails.
+- **Use and Turn off** - Use starts the model inside Voice on your own machine; Voice restarts it by itself up to five times if it stops, and Turn off stops it at any time.
+- **House test** - Sends about 10 everyday requests to a practice copy of your home (3 to 5 minutes) and scores whether the model understood, claimed nothing it didn't do, and asked before unlocking; afterwards Voice suggests a better-fitting model or says a cloud AI would answer better.
+- **Find the best model for this machine** - Downloads and tests the models that fit, one after another, and recommends the best, while Voice keeps working with Basic AI.
+- **Memory** - Pick one of five sizes for how much the local AI can keep in mind; Voice restarts the model and goes back to the old size if the new one fails.
+- **Your other models** - Model files already on your machine are listed with size, fit and house test result, and a downloaded model can be deleted when it is not in use.
+- **Install a model not listed** - Behind your owner password, paste a model's Hugging Face page, let Voice check the file and accept a warning; Voice runs such a model with fewer rights than its own.
+- **Share my test results** - Off until you turn it on once; "Share result" then runs a short standard test and publishes the numbers together with your graphics card, driver, processor and memory details, the model, and a random id that links this Voice's results to each other but not to a person.
+- **Also test speech (12 short clips)** - Ticked unless you clear it, this adds speech numbers to a shared result.
+- **See what was sent** - The last 5 results you shared can be read and copied.
+- **Shared test results** - Models show how many other people tested them on the same card.
+- **Check for newer options** - The model list is refreshed about once a day and on this button; offline, Voice uses the last good copy or its built-in list, and a withdrawn model is never downloaded or used.
+- **Technical details** - A fold-out with the local AI's own last messages when something goes wrong.
+
+## Cloud AI
+
+- **Cloud service** - Choose None, Claude, ChatGPT or Other service (OpenRouter, Google Gemini, Groq or Mistral), using your own account.
+- **API key** - Save key, Remove key and Test; the key is kept encrypted and never shown again.
+- **Everyday model and For hard questions** - One model for normal requests and a stronger one for when the first hands over or you say "think hard".
+- **Monthly limit** - "Stop at" sets a dollar limit per month with this month's estimated spend; at the limit Voice says it can only help with the house until the 1st.
+- **What may go to the cloud** - Pick one of three choices, plus a separate tick for "Lists, timers and calendar may go to the cloud":
+  - your words, plus the room's devices only when needed
+  - questions only (no device information, and the cloud can't control anything)
+  - only when you ask for it ("Ask Claude ...", "think hard ...")
+- **Agreement** - The cloud is used only after you tick "I agree", which spells out who receives what and is asked again when the service or what is sent changes.
+- **Balance** - Track your cloud credit as Off, Pay as you go, Monthly allowance or OpenRouter (read automatically), with "Warn me at", "I added credit", "Correct the balance" and "Check now"; the cloud stops at $0.
+- **Low-balance notice** - When the balance reaches your line, the Dashboard says so and, in a Skypane home, Skypane sends a notice.
+- **Prices** - A table of prices per million tokens that you can type yourself or fill with "Check prices (OpenRouter)".
+
+## Routines
+
+- **When you say** - Pick a ready-made phrase or type your own; the routine runs only when the whole request is that phrase.
+- **Or if you say** - Up to 10 other wordings start the same routine.
+- **Works on** - "Every speaker" or "Only these speakers", so the same phrase can do something else in another room.
+- **Do this** - Steps run in order: "+ Say", "+ Device", "+ Ask Voice" and "+ Wait", each with move up, move down and remove.
+- **When it has nothing to say** - Choose "Confirmation tone", Say "OK." or "Nothing".
+- **Routine list** - Every routine shows its phrase, variations and steps, with an on/off switch, Edit and Delete.
+- **Test** - Shows step by step what the routine would do as if a chosen speaker heard it; nothing is sent to the house.
+- **Run now** - Really runs the routine from the page after a question, and never takes the house out of an away mode.
+- **Runs without asking** - Routines you build run their steps without asking, and the Devices page decides what they may touch: a device set to Use runs, while Ask first, Off and hidden devices are skipped.
+- **Red danger tick** - A step that unlocks, opens or disarms can be saved only after you tick a red box, and an hourly limit stops a routine from repeating such steps in a loop.
+- **Made only on the page** - Nobody can add or change a routine by voice.
+- **From the phone app** - At home, typing a routine's phrase in the app runs its ordinary device steps; steps that would need a yes and speaker-only steps are skipped, and Voice says how many.
+
+## Devices
+
+- **Use, Ask first, Off, Hide** - For each device choose: use it, ask "Are you sure?" first, know it but never control it, or act as if it is not there.
+- **Two choices for locks and doors** - A device that can unlock or open has one choice for "Close and the rest" and a separate one for "Unlock, open and other protected".
+- **Find devices** - Search by name and filter by room or kind, or show only changed or hidden devices.
+- **Set all shown to..** - Sets every device on screen to Use, Ask first or Hide after a question.
+- **Refresh list** - Reads the devices from the house again and says how many are new or gone.
+- **Reset everything** - Puts all changed devices back to Use after a question.
+
+## Safety
+
+These rules cover what people ask for by voice or in the app. Routines you build yourself follow the Devices page instead (see Routines).
+
+- **Allow unlocking and opening by voice** - The main switch, off by default; while it is off a spoken request never unlocks a lock or opens a garage door, gate, door, window or valve.
+- **Only what you tick** - "Locks that may be unlocked" and "Garage doors, gates, doors, windows and valves that may be opened" list the only devices voice may unlock or open.
+- **Speakers that may do it** - Only the speakers you tick may be asked to unlock or open.
+- **"Are you sure?"** - Voice asks first and needs a clear yes on the same speaker within a few seconds, such as "yes, unlock it" or "yes, do it"; a bare "yes" is not enough, and an AI model can never give that yes.
+- **At most, per hour** - A cap on voice unlocks and opens (3 unless you change it) that a restart does not reset.
+- **Away modes** - Tick or type the house modes that count as away; a spoken request never unlocks or opens in them, and an unknown mode counts as away.
+- **Heard-right check** - When a graphics card speech model is in use, the built-in engine listens too; if the two hear a protected request or its yes differently, Voice says "I want to be sure I heard that right. Please say it again" and does nothing.
+- **Already open or locked** - Before acting Voice reads the real state, so it tells you a door is already open or moving instead of sending "open" again.
+- **Routines that unlock, open or disarm** - A read-only list of every such routine step, each with "Open routine".
+- **One Save** - The page has one Save button with an "Unsaved changes" hint.
+
+## House mode and alarm
+
+These work only in a home linked directly to a Hubitat hub. In a Skypane home, the alarm is never disarmed by voice.
+
+- **Change the house mode** - "Set the house to night" changes the hub's mode after a spoken yes, and leaving an away mode follows the unlock rules.
+- **Arm the alarm** - "Arm the alarm", "arm the alarm for the night" or "set the alarm to away" arm your hub's Safety Monitor.
+- **Allow disarming by voice** - Off by default; when on, disarming works only from "Speakers that may disarm", after "Are you sure?", and within "Disarms per hour, at most".
+- **No unlocking while armed** - A spoken request to unlock or open is refused while the alarm is armed away or night, or when Voice can't read its state.
+- **What your hub allows** - The Safety page shows the hub's own switches, and anything they do not allow can't be done by voice.
+- **Treat as protected** - Tick a device that opens something but does not look like it, and Voice handles it like a garage door.
+- **House mode in a routine** - A routine can set the house mode when the hub allows it; leaving an away mode needs the tick "Allow this step to take the house out of away".
+
+## Skypane phone app
+
+- **Chat from the Skypane app** - People chosen in Skypane Manager can type or talk to Voice in the app, at home and away, and one switch on the Safety page turns every app request off.
+- **Away from home** - From a phone that is away Voice never unlocks, never opens garages, gates, doors, windows or valves, never touches cameras and never disarms.
+- **Skypane app at home may unlock and open** - Off by default; when on, the app at home follows the same rules as a ticked speaker and needs a yes in the chat within 20 seconds.
+- **House network (optional)** - Fill in your home network and Voice also checks the phone's address before unlocking from the app.
+- **Phone PIN devices** - For a device marked "Phone PIN required" in Skypane Manager, the app first asks for the phone's own fingerprint, face or screen lock before Voice acts.
+- **Guest mode from the app** - Skypane's guest mode switches can be turned on or off from the app, even away, after a yes in the chat.
+- **"Which room?"** - The app has no room, so when a request needs one Voice asks, and it never acts on the whole house instead.
+- **Fair-use limits** - Limits per phone and per person keep one app from flooding Voice.
+- **Phones through Docker's network** - When Skypane Manager's admin has turned on "Phones through Docker's network count as home", Voice treats those phones as at home and the Safety page says so.
+- **The phone's own hearing** - The app uses the phone's own speech to text (part of Android, not of Voice), so Voice only gets the words; Voice does the understanding and the answer.
+
+## Guest mode
+
+- **Limited speakers** - While guest mode is on in Skypane, a speaker marked Limited in Skypane Manager can only use the devices on the guest list.
+- **Guest features** - Skypane Manager's checklist decides what else a Limited speaker may do: timers, alarms and weather unless you untick them, and lists, calendars and chat only if you tick them.
+- **Refusal words** - A refused request gets Skypane's own words, by default "That isn't available in guest mode."
+- **Always works** - Stop, "never mind", stopping or snoozing a ringing alarm or timer, and the time and date.
+- **Never for a guest** - A Limited speaker cannot run a routine or teach a nickname.
+- **Shown on the pages** - The speaker's row says "Limited while guest mode is on (set in Skypane Manager)", the Safety page shows a guest mode line while it is on, and the Log marks a refused request "Not in guest mode".
+
+## Try it, Log and History
+
+- **Try it** - Type what you would say, pick the room it is "as if said in" and press Ask; "What happened" shows the answer and the details, and four sample phrases fill the box for you.
+- **Practice mode** - While on, Voice only says what it would do; locks and doors can never be unlocked from Try it, only from a real speaker or the app.
+- **Log** - Every request step by step with times (what was heard, which brain answered, the reply) for the last 200 requests, kept 7 days, with addresses, links and keys masked.
+- **Log filters** - Filter by speaker, by brain (Basic AI, Local AI, Cloud AI, Problems only, Typed on Try it) or by words, while new entries wait behind a "new: show" button so the page doesn't jump.
+- **Wake words with no speech** - A line under the log counts, per speaker, how often the wake word was heard with nothing after it.
+- **Download and Clear** - Download saves the log as a text file, and Clear removes it together with the Dashboard's Recent list.
+- **History** - Requests per day by who answered for up to 90 days (7, 30 or 90 days, Previous and Next, or two dates), with Requests, Basic, Local, Cloud, Ran out and Cloud cost; only counts and costs are kept.
+- **Download these days (CSV)** - Saves the days on screen as a spreadsheet file, and "Clear history" deletes the kept counts.
+
+## Privacy: what stays home and what goes online
+
+- **Stays home** - Hearing, talking, Basic AI and the Local AI all run on your machine, and the Log and History are kept there in words and numbers, never audio; audio is kept only by the Clip test, and only if you turn it on.
+- **Keys and passwords** - Cloud keys and the house link key are stored encrypted, and your password is kept only as a one-way code, never as the password itself.
+- **Goes online** - Voice uses the internet only for:
+  - downloads (speech, voices, AI models, the Echo Dot add-on)
+  - a daily check for the newest model list and the shared test results summary
+  - the voices list and Hugging Face searches when you look for voices or an unlisted model
+  - the Echo Dot add-on's daily update check while it is installed
+  - shared test results, when you turned sharing on
+  - the Cloud AI when it is used (with OpenRouter, also its balance and prices)
+  - the internet weather service, if you chose it
+
+## Works with
+
+- **Hubs** - Hubitat, through Skypane Manager, or directly through a companion app on the hub.
+- **Skypane** - Skypane Manager and its wall panels (devices, timers, alarms, lists, weather, calendar, guest mode, the AI status card), the Skypane phone app, and Skypane Satellite.
+- **Speakers tested by us**
+  - Seeed reSpeaker XVF3800
+  - Home Assistant Voice Preview Edition (no Home Assistant needed)
+  - Amazon Echo Show 8 (1st gen), Echo Show 5 (1st and 2nd gen) and Echo Spot (2017), converted to run Skypane Satellite
+  - Amazon Echo Dot (2nd gen), through the EchoMuse add-on
+- **Supported, not yet tested by us** - Seeed reSpeaker Lite, M5Stack Atom Echo and Espressif ESP32-S3-BOX (Voice labels these "Untested with Voice" too).
+- **Listed as "Untested with Voice"** - FutureProofHomes Satellite1, M5Stack Voice Pyramid, ThirdReality Voice & Music Assistant, Seeed reSpeaker Flex XVF3800, M5Stack Atom VoiceS3R, MiciMike Home Mini board, and Echos converted with the community echo-dot-assist project (experimental).
+- **Other speakers** - Other speakers running ESPHome voice firmware can be added by address; they are untested.
+- **Graphics cards** - NVIDIA, AMD and Intel cards for the Local AI and speech, or the processor alone.
+- **Cloud AI services** - Claude, ChatGPT, OpenRouter, Google Gemini, Groq and Mistral, each with your own account and key.
+- **Other services** - Piper voices, Hugging Face (voices and unlisted models), Open-Meteo weather, EchoMuse for Echo Dots, and FreeKiosk as another panel app on an Echo Show.
+
+## Good to know
+
+- **Status** - Voice is with a small group of testers; there is no public download yet.
+- **What you need** - A computer in your home that runs Docker and stays on; a graphics card helps the Local AI and Whisper but is not required.
+- **Home network only** - The owner pages are meant for your home network; don't open them to the internet.
+- **English** - Voice's pages and understanding are in English.
+- **One house link at a time** - Calendar, wall-panel timers and real Skypane alarms need the Skypane link; house mode and alarm control by voice need the direct Hubitat link.
+- **Skypane Manager versions** - Alarms set by voice need Skypane Manager 3.1.074 or newer, phones through Docker's network need 3.1.100 or newer, and guest mode needs 3.1.102 or later.
+- **Converted Echos** - An Echo Show or Echo Spot must be converted to LineageOS before Voice can add it; converting wipes the Echo and it no longer works with Alexa.
+- **Skypane Satellite** - Tested only on the Show 5, Show 8 and Spot; other Android tablets are untested.
+- **Scenes** - Voice does not run scenes by voice in this version.
+- **Whisper mode** - Quiet whispers may be missed.
+- **Alarms** - A date given by number is not understood.
+- **Earlier device changes** - "How long has it been on?" is answered from what Voice has seen since it last started.
+- **Local AI restarts** - After five restarts by itself the Local AI stays off until you start it again on the Local AI page.
+- **Cloud costs** - The Cloud AI is billed by your own provider, and the spend Voice shows is an estimate.
+- **Shared test results** - They are public and permanent, and include hardware details of your machine.

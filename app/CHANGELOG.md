@@ -208,7 +208,7 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 ## 0.28.6 · Dec 2, 2026
 
 - **Faster arrive and leave alerts:** within about 30 seconds instead of 2 minutes.
-- Places can now be as small as about 33 feet (10 m) across.
+- Places can now be as small as about 33 feet (10 m) in radius.
 
 ## 0.28.5 · Dec 1, 2026
 
@@ -286,7 +286,7 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 ## 0.25.1 · Nov 25, 2026
 
 - **Dashboard pages are kept on the phone,** so you see the last copy when there's no connection.
-- Places can be up to 10 miles (16 km) across.
+- Places can be up to 10 miles (16 km) in radius.
 
 ## 0.25.0 · Nov 25, 2026
 

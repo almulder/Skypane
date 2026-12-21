@@ -9,9 +9,10 @@ and does three jobs:
   and who may see and control what.
 - **The dashboards:** what your wall tablets and the Skypane app's home pages show.
 
-**Status:** 3.1.100, more than 220 releases so far. Still under heavy development in a private repository; no public
+**Status:** 3.1.103, more than 220 releases so far. Still under heavy development in a private repository; no public
 download yet.
 
+- **[FEATURES.md](FEATURES.md):** the full list of what the Manager can do.
 - **[CHANGELOG.md](CHANGELOG.md):** every release in plain words, newest first.
 - **[HIGHLIGHTS.md](HIGHLIGHTS.md):** the biggest additions since 3.0.40, grouped by area.
 

@@ -128,6 +128,10 @@ admin in Skypane, not on each phone.
 counter, which goes up by one with each version. Of those, we can still name about 43 versions individually; the
 early ones were not written down one by one, so the [changelog](CHANGELOG.md) groups them.
 
+## Every feature
+
+See [FEATURES.md](FEATURES.md) for the full list of what the app can do.
+
 ## What's new
 
 See [CHANGELOG.md](CHANGELOG.md) for the history of every version we could piece together, newest first.
