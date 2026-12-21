@@ -454,6 +454,7 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
 
   /* Skypane Manager releases: [version, date, [category…], [bullet…]], newest first (manager/CHANGELOG.md) */
   const R = [
+    ["3.1.100", "Dec 20, 2026", ["voice", "security"], ["<b>Docker bridge setups:</b> a guided install step, and phones through Docker's network can unlock by voice once the admin accepts the risk.", "Switches turned on in 3.1.099 keep unlocks off until the risk is accepted."]],
     ["3.1.099", "Dec 20, 2026", ["panels", "hubitat"], ["<b>Speaker cards on two pages</b> each show their own song and cover again.", "<b>Docker bridge setups:</b> a clear notice and an admin switch so phones at home count as home for Voice.", "<b>Notifier driver 3.0.10:</b> the help block always shows."]],
     ["3.1.098", "Dec 20, 2026", ["panels", "phones"], ["<b>Now playing keeps up</b> with music started from a phone or the Sonos app, within a few seconds while the card is on screen.", "<b>Album covers in the Skypane app</b> on speaker cards, the round page and the music screensaver."]],
     ["3.1.097", "Dec 20, 2026", ["panels", "hubitat", "setup"], ["<b>A panel's settings in 8 tabs</b> under 4 headings, one Panel actions menu, and every group says how it saves.", "<b>The layout builder, redesigned</b>, with links between screens, help beside the controls and a glossary.", "<b>One color per alert level everywhere</b>; cards and plugins pick levels 1 to 3; Hubitat Notifier driver 3.0.9."]],
@@ -727,6 +728,7 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
 
   /* Skypane Voice builds, newest first (voice/CHANGELOG.md) */
   const RV = [
+    ["1.0.5", "Dec 20, 2026", ["voice"], ["Phones through Skypane Manager's Docker network count as home, unlocking included, when the Manager's admin turned it on and accepted the risk.", "The Safety page says when that setting is in use."]],
     ["1.0.4", "Dec 20, 2026", ["voice"], ["Works when Skypane Voice and the Manager run as two Dockers on the same server (phone chat, the AI status card, tablet app updates).", "The Connect page explains that setup; every call still needs the shared secret key."]],
     ["1.0.3", "Dec 20, 2026", ["voice"], ["Routine steps that unlock, open or disarm need an \"I understand the danger\" tick; the Safety page lists every routine with such a step.", "A spoken \"yes\" written with a question mark now counts; away modes are tick boxes for Skypane houses too.", "\"Done, but not saved\" when settings can't be read; clearer Echo Show and Echo Spot setup."]],
     ["1.0.2", "Dec 20, 2026", ["voice"], ["<b>Safer settings:</b> pages wait for your saved settings before Save; damaged files are kept aside, never written over.", "A stricter \"yes\" before unlocking, opening or disarming; Voice checks a door or lock again before acting.", "Speakers Voice can't use are listed with a Remove button; clearer wake-word tip; Echo guides add each Echo with its own key."]],
@@ -784,7 +786,7 @@ mark { background: rgba(251, 191, 36, .3); color: inherit; border-radius: 3px; p
     ["dev.1 – dev.11", "Nov 19 – 21, 2026 (grouped)", ["voice"], ["<b>The first builds:</b> one Docker container, owner sign-in, and joining Skypane with a code.", "ESPHome speakers with no Home Assistant, and three brains: built-in instant commands, local AI and cloud AI.", "Voices to choose from, and settings per speaker (wake word, light, volume, follow-up time)."]],
     ["0.1 – 0.2", "before Nov 19, 2026 (grouped)", ["voice"], ["Early experiments and planning before the 0.3.0 development builds."]]
   ];
-  const RECENT = new Set(["3.1.095", "3.1.096", "3.1.097", "3.1.098", "3.1.099"]);
+  const RECENT = new Set(["3.1.096", "3.1.097", "3.1.098", "3.1.099", "3.1.100"]);
 
   /* ---------- the three parts ---------- */
   const LOG = "https://github.com/almulder/Skypane/blob/main/";

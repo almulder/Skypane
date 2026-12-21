@@ -2,6 +2,16 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.100 · Dec 20, 2026
+- **Skypane in a Docker bridge network:** the guided install now has a "Skypane's network" step. Give Skypane its
+  own address on your network (recommended), or let phones through Docker's network count as home after ticking
+  "I accept this risk" and entering the admin password.
+- **Unlocking by voice from those phones:** with that switch on and the risk accepted, Skypane Voice 1.0.5 or newer
+  treats them as home, unlocking doors, opening garages and disarming included. Anything that reaches Skypane's port
+  on the server (a VPN or tunnel there, or a router port forward) looks like home too.
+- A switch turned on in 3.1.099 keeps counting phones as home; unlocks stay off until an admin accepts the risk in
+  Settings → Skypane Voice.
+
 ## 3.1.099 · Dec 20, 2026
 - **Speaker cards on two pages:** two Now playing cards with the same name on different pages each show their own
   song, cover and color again.

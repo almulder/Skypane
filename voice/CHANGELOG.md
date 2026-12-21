@@ -12,6 +12,14 @@ had only small fixes.
 
 ---
 
+## 1.0.5 · Dec 20, 2026
+
+- New: when Skypane Manager runs on Docker's bridge network and its admin turns on "Phones through Docker's network
+  count as home" (Skypane Manager 3.1.100 or newer), Skypane Voice treats those phones as at home, unlocking
+  included. The admin accepts the risk when turning it on in Skypane Manager.
+- New: while that setting is in use, the Safety page says so. If "Skypane app at home may unlock and open" is off in
+  Skypane Voice, unlocking from the app stays off.
+
 ## 1.0.4 · Dec 20, 2026
 
 - Fixed: when Skypane Voice and Skypane Manager run as two Dockers on the same server, using the server's address

@@ -9,7 +9,7 @@ and does three jobs:
   and who may see and control what.
 - **The dashboards:** what your wall tablets and the Skypane app's home pages show.
 
-**Status:** 3.1.099, more than 220 releases so far. Still under heavy development in a private repository; no public
+**Status:** 3.1.100, more than 220 releases so far. Still under heavy development in a private repository; no public
 download yet.
 
 - **[CHANGELOG.md](CHANGELOG.md):** every release in plain words, newest first.
