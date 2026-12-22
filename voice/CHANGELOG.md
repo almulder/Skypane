@@ -12,6 +12,21 @@ had only small fixes.
 
 ---
 
+## 1.0.8 · Dec 21, 2026
+
+- **Nicknames you teach by voice** are now remembered after a restart. The Safety page lists them, says why one isn't
+  used, and lets you remove them.
+- **Saving the Safety page while your house isn't answering** no longer loses the locks and doors you picked. Names
+  your house no longer has are shown so you can untick them.
+- **If a saved file is damaged,** Voice now tells you what happened and what to do. Settings come back from the last
+  good copy, with unlocking by voice off until you turn it on again.
+- **If Voice can't read its saved keys or login,** it asks for a restart and never replaces them.
+- **The Connect page** explains why a call from the Skypane app was refused, for example when the clocks are too far
+  apart.
+- **Guest mode:** a limited speaker is told no right away for devices that aren't on the guest list, and the AI only
+  hears about the guest list's devices. The Speakers page shows which speakers are limited.
+- **After adding an Echo Show,** Voice tells you the wake word it starts with.
+
 ## 1.0.7 · Dec 21, 2026
 
 - **Changed: AI model test results are now shared automatically.** Press Test or Find the best model, and if the model

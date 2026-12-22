@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-Everything Skypane Voice can do as of version 1.0.7 (December 21, 2026).
+Everything Skypane Voice can do as of version 1.0.8 (December 21, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -164,7 +164,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **"Did you mean ...?"** - When Voice is unsure of a name it asks, and a plain yes carries it out.
 - **Checks that it worked** - After a command Voice reads the device again and tells you if it didn't happen or it isn't sure; "Wait before checking a change" on the Safety page sets how long it waits.
 - **Stop** - "Stop", "never mind", "cancel", "no thanks" or "that's all" end the conversation, and also stop a ringing timer or a running routine.
-- **Teaching nicknames by voice (in testing)** - On speakers you tick on the Safety page, say "pot lights means the kitchen recessed lights" and Voice asks "Shall I remember that ...?", flashes the lights and asks "Did that work?"; today a taught name is kept only until Voice restarts or reconnects to the house, there is no list of taught names, and locks, doors and the alarm can't be given a nickname.
+- **Teaching nicknames by voice (in testing)** - On speakers you tick on the Safety page, say "pot lights means the kitchen recessed lights" and Voice asks "Shall I remember that ...?", flashes the lights and asks "Did that work?"; taught names are kept after a restart, the Safety page lists them and lets you remove them, and locks, doors and the alarm can't be given a nickname.
 
 ## Timers and alarms
 
