@@ -2,7 +2,7 @@
 
 [Back to the app page](README.md)
 
-What the Skypane app can do as of version 0.39.0 (December 2026).
+What the Skypane app can do as of version 0.39.1 (December 2026).
 
 The Skypane app is the Android phone app for a Skypane home, the self-hosted dashboard system built around a Hubitat hub. It puts your dashboards, devices, shared lists and alerts on your phone, and gives your family a private location map, trip history and help alerts whose data is kept on your own Skypane at home instead of someone else's cloud. Where a feature needs extra setup or is still in testing, this page says so.
 
@@ -149,7 +149,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
 - **Share my location** - Start or stop tracking with the button on the GPS map. It runs in the background with Android's ongoing notice and, once the setup guide's permissions are granted, starts again by itself after a phone restart or an app update.
 - **Sharing status** - A chip on the GPS tab shows Sharing, Paused, Passenger or Tracking off; tap it for the sharing sheet.
 - **Who sees you** - The sharing sheet lists who can see your location, as set in the Skypane Manager.
-- **Pause sharing** - Stops sending live positions and trips until you turn sharing back on, from the GPS tab, the tracking notice or the "Share location" tile in Quick Settings. Your family sees "paused" instead of where you are, not a broken phone, and Skypane still knows whether you are home or away.
+- **Pause sharing** - Stops sending live positions and trips until you turn sharing back on, from the GPS tab, the tracking notice or the "Share location" tile in Quick Settings; the phone has to be unlocked first. Your family sees "paused" instead of where you are, not a broken phone, and Skypane still knows whether you are home or away.
 - **Who is told when I pause** - Shown before you pause; your Skypane admin decides who is told.
 - **Location requests** - When someone asks to see a paused phone, you choose Share once, Resume sharing or Not now. The request shows over every tab and as a notification, says only "Location request" on the lock screen, and expires after an hour.
 - **Allowed to locate without asking** - Tick "Always allow" on a request and that person can see where you are while you are paused without asking again; you get a notice every time they look, with Stop allowing right on it. Only you can add people to this list, and you can take them off it in Settings > GPS & Family.

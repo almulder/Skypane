@@ -35,6 +35,14 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.39.1 · Dec 21, 2026
+
+- **Pausing location sharing now needs your phone unlocked first,** from both the notification and the "Share location"
+  tile in Quick Settings. On an unlocked phone it's still one tap.
+- **"Stop allowing",** on the notice after someone located your phone, needs the phone unlocked too.
+- **On Android 11 and older,** the buttons on the location sharing notifications open the app, so they can't be used
+  from a locked phone either.
+
 ## 0.39.0 · Dec 21, 2026
 
 - **A mic for your phone's home screen.** Tap it, speak, and Voice answers without opening the app. Add it from
