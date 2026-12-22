@@ -2,6 +2,15 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.104 · Dec 21, 2026
+- **Waiting alerts:** a level 4 or 5 alert that waits behind another one now always takes the screen, with its own
+  sound, when the one in front ends or is dismissed. Before, it could stay silent in Notifications.
+- **The family's places, privacy and alert settings are safer:** Skypane keeps a last good copy of that file and puts
+  it back if the file is damaged, and never saves over it while it can't be read. Help alerts keep working meanwhile,
+  and the family maps show no locations until it can be read.
+- **Pages** now shows which guest panels use a page, and such a page can't be deleted until it is taken off the guest
+  panel.
+
 ## 3.1.103 · Dec 21, 2026
 - **Guest pages in the layout builder** now open on the guest panel's own panel, not the first panel in the list.
 - **Guest pages get their own Look & Feel:** theme, background, sky and font, per panel using the guest panel.

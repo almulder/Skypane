@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.103 (December 21, 2026).
+Everything Skypane Manager can do as of version 3.1.104 (December 21, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -129,7 +129,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 ## Pages and the layout builder
 
 - **Pages** - A page has a name and a short alias, can be on several panels at once, and one page per panel is its main page.
-- **Pages library** - Lists every page with a picture, the panels it is on and the devices on it; create, duplicate, rename, add to a panel, or delete to the Trash.
+- **Pages library** - Lists every page with a picture, the panels and guest panels it is on, and the devices on it; create, duplicate, rename, add to a panel, or delete to the Trash.
 - **Pages from Hubitat rooms** - Create a page for every Hubitat room at once, as ordinary cards you can edit, and rebuild a page from its room later.
 - **Drag and drop** - Cards are dragged onto the page, moved, and resized from eight handles.
 - **Grid or Free** - A wall-panel page snaps its cards to a grid or lets you place them freely, with overlap if you allow it; phone pages are arranged as List or Free.
