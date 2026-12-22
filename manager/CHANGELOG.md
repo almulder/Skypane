@@ -2,6 +2,16 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.105 · Dec 21, 2026
+- **Settings files are safer:** when a panel's settings, the schedules, the guest panels, the guest lockdown or Voice's
+  guest mode can't be read for a moment, Skypane keeps using the last good settings and never saves over the file. A
+  damaged file is put back from its last save, and the Manager's pages say when a file can't be read.
+- **The safe side when there is no good copy:** until you restore a backup, people who aren't admins can only look on
+  their phone, Voice speakers are limited while guest mode is on, and calendars stay hidden on the panels.
+- **Guest lockdown** is remembered by each panel, also after a reload.
+- **Alert levels in Hubitat rules** can be sent by their full name, such as "Life safety" or "Action needed". A level
+  Skypane doesn't know now goes out at level 3 or higher, not as a silent note.
+
 ## 3.1.104 · Dec 21, 2026
 - **Waiting alerts:** a level 4 or 5 alert that waits behind another one now always takes the screen, with its own
   sound, when the one in front ends or is dismissed. Before, it could stay silent in Notifications.
