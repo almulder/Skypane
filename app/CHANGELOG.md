@@ -35,6 +35,17 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.39.0 · Dec 21, 2026
+
+- **A mic for your phone's home screen.** Tap it, speak, and Voice answers without opening the app. Add it from
+  Settings > Display > Voice. Your app lock still comes first.
+- **Trips and place alerts are no longer lost** when Skypane refuses one entry in an upload. The rest go through, and
+  Diagnostics tells you if one could not be sent.
+- **A trip that ends while it is being uploaded** now always gets its ending.
+- **The round button on the GPS map** asks before it turns location tracking off, and has a clearer icon.
+- **Notes and check-ins** now say what really happened: sent, not sent, or no answer.
+- **"Call 911" on a received help alert** no longer closes the app on a tablet with no phone app.
+
 ## 0.38.5 · Dec 21, 2026
 
 - **Reconnects away from home.** The app could stay disconnected away from home if it started fresh (after a phone
