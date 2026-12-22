@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-Everything Skypane Voice can do as of version 1.0.8 (December 21, 2026).
+Everything Skypane Voice can do as of version 1.0.9 (December 22, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -171,7 +171,8 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Start a timer** - "Set a pizza timer for 10 minutes" starts a timer with an optional name, up to 24 hours long.
 - **On a wall panel** - In a Skypane home, "set a timer for 5 minutes on the kitchen panel" puts it on that panel; with several panels Voice uses the one in the speaker's room or asks "Which panel?".
 - **Shown on the linked panel** - A timer set on a speaker that is linked to a wall panel in Skypane Manager shows as a countdown on that panel, where it can be stopped, paused or given more time.
-- **Manage timers** - Cancel a timer, pause and resume it, add time, or ask how long is left.
+- **Manage timers** - Cancel a timer, pause and resume it, add time, or ask how long is left (in hours, minutes and seconds).
+- **Where it goes off** - Only on the device you asked, unless you name another one or say "everywhere".
 - **Stop the ringing** - Say "stop" or "ok thanks" and a ringing timer goes quiet.
 - **Rename a timer (in testing)** - Works for timers Voice keeps itself, not for timers kept by Skypane.
 - **Set an alarm** - "Set an alarm for 7 am", "wake me up at 6 tomorrow" or "every weekday at 7", with an optional name.
@@ -198,7 +199,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Basic AI (instant, free)** - Built in; it handles everyday requests right away on your own machine with no internet.
 - **Local AI (optional)** - A smarter brain on your own machine takes the requests Basic AI doesn't catch.
 - **Cloud AI (optional, paid)** - Harder requests go on to the cloud service you chose, if you allow it.
-- **General questions and chat** - Questions that are not about the house are answered by the AI model, and stories, poems and jokes go straight to the Cloud AI when one is set up.
+- **General questions and chat** - Questions that are not about the house, stories, poems and jokes are answered by your Local AI or your Cloud AI; with both, you choose which one on the Cloud AI page.
 - **Ask for the cloud** - Start with "Ask Claude ..." or "Ask ChatGPT ..." to send one question to the cloud, or "think hard ..." to use its stronger model.
 - **Honest answers** - If a model says it did something when no command was sent, Voice does not speak that reply and uses its own words instead.
 - **Outside text stays outside** - After Voice has read out a calendar, a list, or a timer or alarm name, it won't unlock, open or disarm in that conversation and asks you to say it again directly.
@@ -210,11 +211,11 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Recommended for your hardware** - A ranked list of models with fit labels such as "Fits", "Works, but slower" and "Won't fit", and one marked Recommended.
 - **Download** - A download is checked when it arrives, can continue after a dropped connection, can be stopped, and keeps nothing if the check fails.
 - **Use and Turn off** - Use starts the model inside Voice on your own machine; Voice restarts it by itself up to five times if it stops, and Turn off stops it at any time.
-- **House test** - Sends about 10 everyday requests to a made-up house, the same one for everyone (3 to 5 minutes), and scores whether the model understood, claimed nothing it didn't do, and asked before unlocking; afterwards Voice suggests a better-fitting model or says a cloud AI would answer better.
-- **Test with my house** - A separate test on a practice copy of your own home; its result is never shared.
-- **Find the best model for this machine** - Downloads and tests the models that fit, one after another, and recommends the best, while Voice keeps working with Basic AI.
+- **Test** - One test for each model: about 10 everyday requests to a practice copy of your home, where nothing real is switched, plus questions and stories. It scores whether the model understood, claimed nothing it didn't do, and asked before unlocking. What your home doesn't have is made up, so every home gets the same kinds of requests.
+- **Find the best model for this machine** - Tests every model you've downloaded, or downloads and tests all the options for your machine, one after another, and ranks them; you can stop and continue later, and Voice keeps working with Basic AI.
+- **Delete failed models** - Lists the models that did badly, so you can free up space.
 - **Memory** - Pick one of five sizes for how much the local AI can keep in mind; Voice restarts the model and goes back to the old size if the new one fails.
-- **Your other models** - Model files already on your machine are listed with size, fit and house test result, and a downloaded model can be deleted when it is not in use.
+- **Your other models** - Model files already on your machine are listed with size, fit and test result, and a downloaded model can be deleted when it is not in use.
 - **Install a model not listed** - Behind your owner password, paste a model's Hugging Face page, let Voice check the file and accept a warning; Voice runs such a model with fewer rights than its own.
 - **Share my test results** - On unless you turn it off, and nothing is sent before Voice has shown you its notice; when a test of a model on Skypane's list ends, the scores are published together with your graphics card, driver, processor and memory details, software versions, the model, and a random id that links this Voice's results to each other but not to a person.
 - **Also test speech (12 short clips)** - Ticked unless you clear it, this adds speech numbers to a shared result.

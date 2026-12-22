@@ -12,6 +12,23 @@ had only small fixes.
 
 ---
 
+## 1.0.9 · Dec 22, 2026
+
+- **A timer goes off only on the device you asked,** unless you name another one or say "everywhere".
+- **Ask how long is left on a timer** and you hear hours, minutes and seconds.
+- **"Set a 10-minute timer"** now works right away, without the AI.
+- **Your local AI can answer questions and tell stories.** If you also use a cloud AI, choose which one answers on the
+  Cloud AI page.
+- **One Test for each AI model.** It runs on a practice copy of your home, so nothing real is switched. It also scores
+  questions and stories. "Test with my house" is gone.
+- **What is shared:** while sharing is on, the scores of this test are shared as before, with your hardware details,
+  never your devices, rooms or names. Voice shows its updated notice before it sends a new result.
+- **Find the best model** can test every model you've downloaded, or download and test all the options for your machine.
+  You can stop and continue later.
+- **Delete failed models** lists the models that did badly, so you can free up space.
+- After the update, models show as not tested until you test them again.
+- **If a long answer doesn't fit,** only the end is left out. Before, the whole answer was dropped.
+
 ## 1.0.8 · Dec 21, 2026
 
 - **Nicknames you teach by voice** are now remembered after a restart. The Safety page lists them, says why one isn't
