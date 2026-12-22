@@ -2,6 +2,12 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.107 · Dec 22, 2026
+- **Panels with an older browser:** on Chrome 95, the last one for Android 5.1, a panel showed an empty page with only
+  the sky going from day to night over and over, and its benchmark stopped at 0 %. The page loads there now. Not
+  everything looks right on such a browser yet: the clock is small, the thermostat dial and the Now playing buttons have
+  the wrong size, and the guest lockdown screen doesn't hide the page behind it.
+
 ## 3.1.106 · Dec 21, 2026
 - **Alerts on guest pages:** while a panel shows its guest pages, only level 4 and 5 alerts show and sound there, always
   with a Silence button. Dismissing one always asks for the panel's PIN. The other alerts are back with the panel's own
