@@ -2,6 +2,17 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.106 · Dec 21, 2026
+- **Alerts on guest pages:** while a panel shows its guest pages, only level 4 and 5 alerts show and sound there, always
+  with a Silence button. Dismissing one always asks for the panel's PIN. The other alerts are back with the panel's own
+  pages. The doorbell and alert cameras still open.
+- **Clear trips and routes** is the new name of "Delete trips" on a phone's Trips tab. It clears the trips shown in
+  Skypane, their GPS routes and places visited; the trip log keeps every trip. A phone that belongs to nobody has no
+  trips in the trip log, and Skypane says so before you clear them.
+- **Reset app PIN and Re-trust** ask for your password first.
+- **Connecting Skypane Voice:** the Manager now says that Voice shares its AI test scores, what is in them, and where to
+  turn it off.
+
 ## 3.1.105 · Dec 21, 2026
 - **Settings files are safer:** when a panel's settings, the schedules, the guest panels, the guest lockdown or Voice's
   guest mode can't be read for a moment, Skypane keeps using the last good settings and never saves over the file. A

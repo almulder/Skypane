@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.105 (December 21, 2026).
+Everything Skypane Manager can do as of version 3.1.106 (December 21, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -329,7 +329,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **When guests stay** - While a chosen Hubitat switch is on, chosen panels ask the PIN for everything or keep the screen off until touched.
 - **Blur the calendar** - While guests stay, calendar cards on chosen panels are blurred; a tap asks the panel PIN and shows them for a short while.
 - **Guest panels** - Make a set of guest pages for a screen size, with its own bar style, a Music choice, the switches that turn it on and the panels that use it.
-- **Guest pages on the panel** - While a guest switch is on the panel shows the guest pages instead of its own; the gear asks the panel PIN, and the panel's own pages stay until "Stay unlocked" runs out or the lock button is pressed. House alerts and camera pop-ups still show.
+- **Guest pages on the panel** - While a guest switch is on the panel shows the guest pages instead of its own; the gear asks the panel PIN, and the panel's own pages stay until "Stay unlocked" runs out or the lock button is pressed. Level 4 and 5 alerts still show there, with a Silence button, and dismissing one asks the PIN; camera pop-ups still open.
 - **A look of their own** - Guest pages can look like the panel or have their own theme, background, sky and font.
 - **On the safe side** - A panel that has not heard from the hub since it restarted shows the guest pages.
 - **Voice in guest mode** - While a guest switch is on, voice speakers set to "Limited" can use only the devices on a guest list. In testing: it needs a matching Skypane Voice update, and without that update nothing is limited.
@@ -403,7 +403,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Encrypted** - The app's requests to Skypane and the answers are sealed with a key made when the phone was paired, at home and away, and push notifications from your Skypane are sealed for each phone.
 - **Home only** - The Manager and pairing are for use at home; away from home a phone reaches its own pages, and a live location link opens just that one page.
 - **Unlink, replace or delete** - Stop a phone at once while keeping its pages, settings and trips, let a new phone take them over, or delete it to the Trash.
-- **Re-trust and Reset app PIN** - An admin can trust a phone again after a key warning, or make it ask for a new app PIN.
+- **Re-trust and Reset app PIN** - An admin can trust a phone again after a key warning, or make it ask for a new app PIN. Both ask for the admin's password.
 - **Where it is** - The last check-in, battery and paused state, with "Request location" and a request to share again; a paused phone is asked, never located.
 - **Phone health** - Lists the phone settings that can stop location or alerts.
 - **Live location links** - See the links a phone shared and stop one at once.
@@ -436,7 +436,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 
 - **Mileage log** - Admins see anyone's trips; a login linked to a person sees their own.
 - **Trips (90 days)** - Recent trips with Tag, What for, Vehicle, Passenger and a miles override, and a "Needs a tag" filter.
-- **Trip log** - Every trip, kept for good, by date range, with totals per tag in miles and dollars.
+- **Trip log** - Every trip of a phone that belongs to someone, kept for good, by date range, with totals per tag in miles and dollars.
 - **Lock and history** - A trip can be changed for 90 days, then it is locked; every change is listed with who made it.
 - **Export** - A PDF mileage log, Excel or CSV, by dates such as tax year or quarter and by tag.
 - **Tags** - Preset and your own tags with a color, counted as Business, Medical, Charity or Personal.
