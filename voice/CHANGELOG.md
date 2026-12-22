@@ -12,6 +12,23 @@ had only small fixes.
 
 ---
 
+## 1.0.7 · Dec 21, 2026
+
+- **Changed: AI model test results are now shared automatically.** Press Test or Find the best model, and if the model
+  is on Skypane's list, its scores are sent when the test ends. There is no Share button and no second run any more.
+- Voice shows a notice about this first, and sends nothing before you've seen it. You can turn sharing off on the
+  notice, or any time on the Local AI page. If you had turned sharing off before, it stays off.
+- What is sent: your graphics card, processor type, memory size, software versions, the models with their settings and
+  scores, the time, and a random ID. Never names, rooms, your smart home devices or anything you say. Shared results
+  are public and can't be taken back.
+- Each model shows whether its result was shared, or is waiting to be sent. If the results server can't be reached,
+  Voice tries again for up to 7 days.
+- Test always uses a made-up house, so scores can be compared. Test with my house is a separate button, and that result
+  is never shared.
+- Fixed: a model that crashed during a test was given a score. The test now says it failed, with no score, and nothing
+  is sent.
+- Fixed: the AI model you use now comes back reliably after a test.
+
 ## 1.0.6 · Dec 21, 2026
 - **New: guest mode.** When guest mode is on in Skypane Manager, speakers you mark as Limited only control the devices
   on your guest list, and only use what you allow for guests (timers, alarms, weather, lists, calendars, people,
