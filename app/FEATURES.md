@@ -2,7 +2,7 @@
 
 [Back to the app page](README.md)
 
-What the Skypane app can do as of version 0.38.4 (December 2026).
+What the Skypane app can do as of version 0.38.5 (December 2026).
 
 The Skypane app is the Android phone app for a Skypane home, the self-hosted dashboard system built around a Hubitat hub. It puts your dashboards, devices, shared lists and alerts on your phone, and gives your family a private location map, trip history and help alerts whose data is kept on your own Skypane at home instead of someone else's cloud. Where a feature needs extra setup or is still in testing, this page says so.
 

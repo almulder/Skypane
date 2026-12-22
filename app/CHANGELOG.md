@@ -35,6 +35,13 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.38.5 · Dec 21, 2026
+
+- **Reconnects away from home.** The app could stay disconnected away from home if it started fresh (after a phone
+  restart or an app update, for example) and Skypane itself had restarted since the phone was last home. It now finds
+  Skypane's new address by itself and reconnects.
+- **Help and crash alerts use the same fix,** so they no longer have to wait until the phone is home in that situation.
+
 ## 0.38.4 · Dec 20, 2026
 
 - The app's connection to your dashboard (its menu, settings and notifications buttons) now only answers Skypane's
