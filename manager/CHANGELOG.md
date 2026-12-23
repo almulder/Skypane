@@ -2,6 +2,17 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.109 · Dec 22, 2026
+- **H.265 cameras on older panels:** a panel that can't play an H.265 camera (a Crestron touch screen, for example) now
+  gets its video turned into H.264 while it watches; other panels keep the original. It needs full camera support
+  (Integrations → Cameras), which can now be added at any time. Without it, the camera shows as a refreshing still.
+- **Video format:** a new choice in a panel's camera options (Automatic, Original or H.264) and on each camera card,
+  which follows its panel unless you change it. Converting uses the server's processor, so it is limited to 4 cameras
+  at once on a page and 6 in the whole house.
+- **Panel pictures:** a panel's small picture in the Manager is no longer sent when it comes out as one flat color, as
+  the all-yellow one from a Crestron touch screen.
+- **Screen size:** a panel whose browser reports a page wider than its screen now gives the Manager the smaller size.
+
 ## 3.1.108 · Dec 22, 2026
 - **The right look on an older browser:** on a panel whose browser is Chrome 95 (Android 5.1), the clock, the thermostat,
   Now playing, the guest lockdown screen and the timers now have the sizes and colors they have on any other panel. A few
