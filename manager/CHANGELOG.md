@@ -2,6 +2,18 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.117 · Dec 23, 2026
+- **Measure a room's light:** Screen & sleep → Brightness now shows the panel's light reading live. Turn the lights off
+  and press "This is dark", turn them on and press "This is bright", and the whole brightness range is spread over what
+  that sensor sees in that room. You can type the two numbers too.
+- **Only between:** a panel can follow the room's light only during the hours you pick (clock times, sunset or sunrise)
+  and stay at one brightness the rest of the day.
+- **Moved:** "Show the calm clock when the room is dark" is now under Brightness, next to the other room light settings.
+  What you set stays.
+- For tablets with the Skypane Satellite app; the app needs no update.
+- **Fixed:** a tablet whose screen was black at night, or bright for an alert, could go back to its usual brightness for
+  no reason.
+
 ## 3.1.115 · Dec 23, 2026
 - **Timers next to Alarms:** a tap on the clock opens a screen with two tabs, Alarms and Timers. Set a timer with +, pause
   it, add a minute or cancel it; tap its card to change its length or name, or to delete it. Timers set by voice on an
