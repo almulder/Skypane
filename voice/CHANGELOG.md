@@ -12,6 +12,10 @@ had only small fixes.
 
 ---
 
+## 1.0.10 · Dec 22, 2026
+
+- A speaker that still has an old encryption key now tells you how to remove it on an Echo Show or Echo Spot.
+
 ## 1.0.9 · Dec 22, 2026
 
 - **A timer goes off only on the device you asked,** unless you name another one or say "everywhere".
