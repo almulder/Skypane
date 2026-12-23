@@ -2,6 +2,16 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.113 · Dec 23, 2026
+- **Wake when someone walks up:** one switch now ends the screensaver and the calm clock and wakes the screen in the
+  screen-off hours, using the tablet's camera or a motion or presence sensor from Hubitat. If you never picked a wake
+  sensor for a panel, the switch shows Off there; turn it on once (Screen & sleep → Screen off and waking).
+- **The screen stays up while someone is there:** in a dark room, the calm clock waits until you stop moving in front of
+  the panel. It has its own switch.
+- **Fewer false wakes:** with the Skypane Satellite app, the screen's own light changing in a dark room no longer counts
+  as someone moving.
+- **Screensaver and calm clock:** a tap on the time only shows the panel now. Alarms open from the clock on your page.
+
 ## 3.1.112 · Dec 22, 2026
 - **Brighter with touch:** touching a dim screen brings it halfway up to its highest brightness, and it goes back 10
   seconds after the last touch, also on the calm clock and the screensaver. On for every panel with the Skypane

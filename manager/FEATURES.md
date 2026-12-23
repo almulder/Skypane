@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.112 (December 22, 2026).
+Everything Skypane Manager can do as of version 3.1.113 (December 23, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -260,8 +260,8 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Calm clock when the room is dark** - The panel goes calm by itself when the lights go off, using the tablet's light sensor or a Hubitat one.
 - **Music screensaver** - While a chosen room plays music, the screensaver shows the cover, the song and its progress.
 - **Screen off at night** - The screen goes black in the hours you set; a touch wakes it.
-- **Wake on motion** - The tablet's camera or a Hubitat motion or presence sensor wakes the panel, and motion can keep it awake.
-- **Brightness** - With Skypane Satellite: a brightness range from 0 to 100%, "Adjust to the room's light" and "Wake when someone walks up".
+- **Wake when someone walks up** - The tablet's camera or a Hubitat motion or presence sensor ends the screensaver and calm clock and wakes the screen, and the screen can stay up while someone is there.
+- **Brightness** - With Skypane Satellite: a brightness range from 0 to 100% and "Adjust to the room's light".
 - **Brighter with touch** - Touching a dim screen brings it halfway up to its highest brightness, for 10 seconds after the last touch.
 - **Extra dimming in the dark** - For tablets that are still bright at their lowest brightness: darkens the screen further in a dark room (Off, Light or Strong); level 4 and 5 alerts, the PIN pad and Settings stay at full brightness.
 - **Alerts and the screensaver** - Level 4 and 5 alerts wake the screen, and you choose for the house or per panel whether level 1 to 3 alerts keep the screensaver off until dismissed.
