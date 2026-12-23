@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.111 (December 22, 2026).
+Everything Skypane Manager can do as of version 3.1.112 (December 22, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -256,11 +256,13 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Clock and info** - Choose the clock's size, font and corner, a slow pan and zoom on photos, the photo's date and place, and up to three status lines from alarm mode, open doors, waiting notices and the next event.
 - **Clock and info opacity** - Fade the clock and words to help prevent screen burn-in.
 - **Calm clock** - A dim night clock with its own hours, color (White, Warm, Red or your own), size, font and optional date.
+- **Info on the calm clock** - The same as the screensaver, or its own: next alarm, weather now, tomorrow's weather, alarm mode, open doors and windows, alerts, next event and one device.
 - **Calm clock when the room is dark** - The panel goes calm by itself when the lights go off, using the tablet's light sensor or a Hubitat one.
 - **Music screensaver** - While a chosen room plays music, the screensaver shows the cover, the song and its progress.
 - **Screen off at night** - The screen goes black in the hours you set; a touch wakes it.
 - **Wake on motion** - The tablet's camera or a Hubitat motion or presence sensor wakes the panel, and motion can keep it awake.
 - **Brightness** - With Skypane Satellite: a brightness range from 0 to 100%, "Adjust to the room's light" and "Wake when someone walks up".
+- **Brighter with touch** - Touching a dim screen brings it halfway up to its highest brightness, for 10 seconds after the last touch.
 - **Extra dimming in the dark** - For tablets that are still bright at their lowest brightness: darkens the screen further in a dark room (Off, Light or Strong); level 4 and 5 alerts, the PIN pad and Settings stay at full brightness.
 - **Alerts and the screensaver** - Level 4 and 5 alerts wake the screen, and you choose for the house or per panel whether level 1 to 3 alerts keep the screensaver off until dismissed.
 - **Test on panel** - Shows the screensaver or calm clock on the real panel for 15 seconds with the settings you are editing.

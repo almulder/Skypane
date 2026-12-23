@@ -2,6 +2,16 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.112 · Dec 22, 2026
+- **Brighter with touch:** touching a dim screen brings it halfway up to its highest brightness, and it goes back 10
+  seconds after the last touch, also on the calm clock and the screensaver. On for every panel with the Skypane
+  Satellite app or FreeKiosk; one switch per panel turns it off (Screen & sleep → Brightness).
+- **The calm clock's own info:** it can show its own lines instead of the screensaver's: the date, next alarm, weather
+  now, tomorrow's weather, alarm mode, open doors and windows, alerts, next event and one device. Panels you have now
+  keep looking the same until you change it (Screen & sleep → Calm clock at night).
+- **Alarms screen:** the X is gone. Tap anywhere that isn't an alarm to close it. Its buttons also work when your finger
+  slides a little on the glass.
+
 ## 3.1.111 · Dec 22, 2026
 - **Full screen opens right away:** a camera shown as pictures (MJPEG) now opens full screen with its small moving
   picture and turns sharp when the camera's main video arrives, about 5 seconds later. Until now you saw a still.
