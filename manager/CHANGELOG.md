@@ -2,6 +2,12 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.111 · Dec 22, 2026
+- **Full screen opens right away:** a camera shown as pictures (MJPEG) now opens full screen with its small moving
+  picture and turns sharp when the camera's main video arrives, about 5 seconds later. Until now you saw a still.
+- **Smoother pictures:** up to 20 a second on a page and 15 in full screen, instead of 10. Cameras hidden behind full
+  screen aren't drawn meanwhile, which saves the panel work.
+
 ## 3.1.110 · Dec 22, 2026
 - **Cameras as pictures:** Video format has a new choice, Pictures (MJPEG), for a panel that shows every video as solid
   green. It plays 10 pictures a second, without sound. Automatic picks it on a Crestron touch screen, and on any panel
