@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.107 (December 22, 2026).
+Everything Skypane Manager can do as of version 3.1.108 (December 22, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 

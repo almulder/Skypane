@@ -2,6 +2,11 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.108 · Dec 22, 2026
+- **The right look on an older browser:** on a panel whose browser is Chrome 95 (Android 5.1), the clock, the thermostat,
+  Now playing, the guest lockdown screen and the timers now have the sizes and colors they have on any other panel. A few
+  themes still show small differences, such as a plain weather card in Ocean. Other panels don't change.
+
 ## 3.1.107 · Dec 22, 2026
 - **Panels with an older browser:** on Chrome 95, the last one for Android 5.1, a panel showed an empty page with only
   the sky going from day to night over and over, and its benchmark stopped at 0 %. The page loads there now. Not
