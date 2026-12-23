@@ -2,6 +2,14 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.115 · Dec 23, 2026
+- **Timers next to Alarms:** a tap on the clock opens a screen with two tabs, Alarms and Timers. Set a timer with +, pause
+  it, add a minute or cancel it; tap its card to change its length or name, or to delete it. Timers set by voice on an
+  Echo linked to the panel show there too. Round screens have it as well.
+- **As many timers as you need:** it was 4 at a time on each panel.
+- **Stop takes a timer off the list.** A panel timer that rang while nobody was there stays, quiet, for a day.
+- **Fixed:** "Time's up" could open behind the Alarms screen, where you heard it but couldn't see it.
+
 ## 3.1.113 · Dec 23, 2026
 - **Wake when someone walks up:** one switch now ends the screensaver and the calm clock and wakes the screen in the
   screen-off hours, using the tablet's camera or a motion or presence sensor from Hubitat. If you never picked a wake

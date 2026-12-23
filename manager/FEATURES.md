@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.113 (December 23, 2026).
+Everything Skypane Manager can do as of version 3.1.115 (December 23, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -192,7 +192,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Notes** - A family note board with sticky notes anyone can pin up or take down.
 - **Bins / Trash** - Outdoor bins, indoor bins and bags with pickup schedules (weekly, every few weeks, a weekday of the month, seasonal), holiday shifts, a reminder and "Taken out".
 - **Countdown & timers** - Countdowns to a date and timers with presets, shared across panels, with a full-screen "Timer up", flashing lights and an announcement on house speakers.
-- **Timer** - Up to 4 timers set right on the panel, each with Pause, +1 min and Reset, and "Also ring on the other panels".
+- **Timer** - As many timers as you need, set right on the panel, each with Pause, +1 min and Reset, and "Also ring on the other panels". A tap on the clock lists them on the Timers tab, next to Alarms.
 
 ## Cards: people, cameras, pictures and music
 
