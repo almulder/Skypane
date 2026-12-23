@@ -2,6 +2,14 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.110 · Dec 22, 2026
+- **Cameras as pictures:** Video format has a new choice, Pictures (MJPEG), for a panel that shows every video as solid
+  green. It plays 10 pictures a second, without sound. Automatic picks it on a Crestron touch screen, and on any panel
+  whose playing video turns out to be solid green. It needs full camera support, and up to 12 cameras in the house can
+  play this way at once. A 3D printer's camera shows as a refreshing still there.
+- **Smoother start:** Android's big play button should no longer show over a camera that is still starting.
+- **H.264 conversion:** each frame is now sent whole, which is easier for an older tablet's video chip.
+
 ## 3.1.109 · Dec 22, 2026
 - **H.265 cameras on older panels:** a panel that can't play an H.265 camera (a Crestron touch screen, for example) now
   gets its video turned into H.264 while it watches; other panels keep the original. It needs full camera support

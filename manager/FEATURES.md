@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.109 (December 22, 2026).
+Everything Skypane Manager can do as of version 3.1.110 (December 22, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -15,7 +15,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **30 themes, a live sky and screensavers** - Themes for grown-ups and kids, an animated sky that follows the real weather, photo and aerial video screensavers, and a calm night clock.
 - **Five alert levels** - Hubitat rules send alerts that range from a quiet reminder to a full-screen life-safety alarm, with sounds, lights, quiet hours and weather warnings.
 - **Alarm keypad, PIN and guests** - A drawn alarm keypad, one panel PIN, a child lock, and guest pages for visitors.
-- **Cameras** - UniFi Protect and your own cameras, live or as light stills, with pop-ups from a rule or the doorbell. H.265 video is turned into H.264 for a panel that can't play it.
+- **Cameras** - UniFi Protect and your own cameras, live or as light stills, with pop-ups from a rule or the doorbell. H.265 video is turned into H.264, or into plain pictures, for a panel that can't play it.
 - **The family organizer** - Shared lists, notes, calendars, holidays, bin days, timers, countdowns and an alarms screen.
 - **People and phones** - With the Skypane app (in testing): a family map, places, alerts, trips and mileage, and rules for who may see and control what.
 - **Integrations and plugins** - UniFi Network, battery backups, Bambu Lab printers, Unraid, music through Sonos Panel, Skypane Voice, and plugins you install yourself.
