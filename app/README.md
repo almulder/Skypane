@@ -99,7 +99,7 @@ admin in Skypane, not on each phone.
 - Long alerts can be opened to read in full.
 
 **App lock**
-- The app is protected by its own PIN, with fingerprint or face unlock if your phone has them.
+- The app is protected by its own PIN, with fingerprint or face unlock if Android rates your phone's as strong.
 - Choose how soon it locks again after you leave it, from "always" to "never".
 - Forgot your PIN? An admin can reset it from Skypane, and your data and settings stay put.
 - Help and crash alerts still work while the app is locked.
@@ -124,7 +124,7 @@ admin in Skypane, not on each phone.
 
 ## How many versions so far?
 
-**About 90 builds so far (approximate),** from 0.1 up to 0.39.2. That number comes from the app's internal build
+**About 90 builds so far (approximate),** from 0.1 up to 0.39.3. That number comes from the app's internal build
 counter, which goes up by one with each version. Of those, we can still name about 43 versions individually; the
 early ones were not written down one by one, so the [changelog](CHANGELOG.md) groups them.
 

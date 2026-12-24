@@ -2,7 +2,7 @@
 
 [Back to the app page](README.md)
 
-What the Skypane app can do as of version 0.39.2 (December 2026).
+What the Skypane app can do as of version 0.39.3 (December 2026).
 
 The Skypane app is the Android phone app for a Skypane home, the self-hosted dashboard system built around a Hubitat hub. It puts your dashboards, devices, shared lists and alerts on your phone, and gives your family a private location map, trip history and help alerts whose data is kept on your own Skypane at home instead of someone else's cloud. Where a feature needs extra setup or is still in testing, this page says so.
 
@@ -58,7 +58,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
 
 ## Devices
 
-- **Groups** - Your devices in the groups an admin set up, each with its icon and a count; roll groups up or down (the app remembers), and press and hold a group name to change the order of groups.
+- **Groups** - Your devices in the groups an admin set up, each with its icon and a count; roll groups up or down (the app remembers), and change the order of groups with the button for it or by pressing and holding a group name.
 - **Search** - Find a device by its name or room.
 - **Device tiles** - A round icon colored by state that you tap for the main action, a line with the current state, the battery level (red when low), a star for Favorites and a "..." button for the full control card.
 - **Instant feedback** - Lights, switches, outlets and fans show the new state right away; a lock shows "locking..." or "unlocking..." until the lock itself confirms.
@@ -72,7 +72,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
   - Button devices: a button for each of the device's buttons.
   - Sensors: readings such as temperature, humidity, light, motion, presence, water, smoke, gas and CO.
 - **Ask first** - Locks, garage doors and valves always ask "are you sure" before acting, and so do other devices an admin marks that way, except lights.
-- **Phone PIN required** - For devices an admin protects this way, the phone asks for your fingerprint, face or screen lock before it sends a command, except commands that only make things safe (turning off, locking, closing). One check covers small follow-up changes to that device for about 30 seconds; turning on, unlocking and opening ask every time. The phone needs a screen lock for this.
+- **Phone PIN required** - For devices an admin protects this way, the phone asks for your fingerprint, face or screen lock before it sends a command, except commands that only make things safe (turning off, locking, closing). Fingerprint or face unlock has to be one Android rates as strong (on Android 9 and 10, any the phone offers). One check covers small follow-up changes to that device for about 30 seconds; turning on, unlocking and opening ask every time. The phone needs a screen lock for this.
 - **Unlock limits** - An admin can keep phones from unlocking a lock; the card then points you to a panel or the keypad.
 - **View only** - Devices you may see but not control show their controls grayed out, with a note.
 - **Not responding** - A device that has gone quiet says so, with when it was last heard from.
@@ -217,7 +217,7 @@ Voice needs a Skypane Voice server in your home, and an admin has to switch it o
 ## App lock and security
 
 - **App lock** - Skypane opens with your 4-digit PIN, whichever way you come into the app.
-- **Biometrics** - Unlock with your fingerprint or face instead, whichever your phone offers; your PIN always works too.
+- **Biometrics** - Unlock with your fingerprint or face instead, if Android rates your phone's as strong; your PIN always works too.
 - **Lock after** - Choose when the app locks again: Always, after 30 seconds, 1, 2, 5 or 10 minutes away, or Never (only when the app starts again). Coming back within 2 minutes from something Skypane opened for you, such as a maps app or a share, does not ask again.
 - **Wrong-PIN wait** - After too many wrong PINs the app makes you wait, longer each time.
 - **Change PIN** - Confirm it is you, then enter the new PIN twice.
@@ -271,4 +271,4 @@ Voice needs a Skypane Voice server in your home, and an admin has to switch it o
 - **Maps and addresses** - Map pictures come from Google or OpenStreetMap, so the map area you look at is sent to that service. Street addresses are looked up by the phone's address service (Google's on most phones), which is sent the position being looked up.
 - **Camera and microphone** - The camera is used only to scan the pairing code. The microphone is used only for Voice and for a dashboard page of your own Skypane that asks for it.
 - **Logging out** - Logging out deletes the trips and places on the phone.
-- **Language and units** - The app is in English, and speeds and most distances are shown in mph, miles and feet; the place editor uses meters and kilometers.
+- **Language and units** - The app is in English. Distances and speeds follow your phone's region: miles or kilometers. The trip log is always in miles.

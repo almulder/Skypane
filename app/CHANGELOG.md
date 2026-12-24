@@ -35,6 +35,20 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.39.3 · Dec 24, 2026
+
+- **Biometric unlock now accepts only fingerprint or face unlock that Android rates as strong.** If your phone's face
+  unlock doesn't qualify, the Skypane app says so and asks for your PIN, which always works.
+- **The check before a protected device,** such as a lock or garage door, follows the same rule, or takes your phone's
+  screen lock. On Android 9 and 10, that check still accepts any biometric the phone offers.
+- **Voice chat's Conversation mode** now has a switch in Settings too.
+- **Device groups** have a visible button for changing their order.
+- **The bell on Home** shows how many notifications are unread.
+- **Distances and speeds follow your phone's region:** miles or kilometers.
+- **Clearer wording** for home and away and for 911, and clearer messages when a page can't load or the camera isn't
+  allowed, with a Try again button where it helps.
+- **Filter chips** are easier to tap and work better with screen readers and large text.
+
 ## 0.39.2 · Dec 24, 2026
 
 - **Pausing location sharing now holds back everything.** Trips and places recorded while you're paused stay on your
