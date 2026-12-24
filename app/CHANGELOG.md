@@ -44,7 +44,7 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Voice chat's Conversation mode** now has a switch in Settings too.
 - **Device groups** have a visible button for changing their order.
 - **The bell on Home** shows how many notifications are unread.
-- **Distances and speeds follow your phone's region:** miles or kilometers.
+- **Distances and speeds follow your phone's region:** miles or kilometers. The trip log stays in miles.
 - **Clearer wording** for home and away and for 911, and clearer messages when a page can't load or the camera isn't
   allowed, with a Try again button where it helps.
 - **Filter chips** are easier to tap and work better with screen readers and large text.
