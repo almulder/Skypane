@@ -2,7 +2,7 @@
 
 [Back to the app page](README.md)
 
-What the Skypane app can do as of version 0.39.1 (December 2026).
+What the Skypane app can do as of version 0.39.2 (December 2026).
 
 The Skypane app is the Android phone app for a Skypane home, the self-hosted dashboard system built around a Hubitat hub. It puts your dashboards, devices, shared lists and alerts on your phone, and gives your family a private location map, trip history and help alerts whose data is kept on your own Skypane at home instead of someone else's cloud. Where a feature needs extra setup or is still in testing, this page says so.
 
@@ -162,7 +162,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
 - **Home and away** - The phone tells Skypane when you are home or away, using the Home location and, if you like, your Home Wi-Fi (up to two networks); you can switch this reporting off.
 - **Set Home** - If Skypane has no Home yet, a phone that is at home with a good GPS fix can set it for the whole family.
 - **Show the tracking notice** - Hide or show Android's ongoing tracking notice; tracking keeps running either way.
-- **Trips while paused** - Trips that start while you are paused stay on your phone and are not uploaded later. Places, crash detection and "I'm in trouble" keep working on the phone.
+- **Trips while paused** - Trips and places recorded while you are paused stay on your phone and are not uploaded later. A trip that ends while you are paused finishes on Skypane without showing where it ended. Places, crash detection and "I'm in trouble" keep working on the phone.
 
 ## Places
 

@@ -35,6 +35,18 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.39.2 · Dec 24, 2026
+
+- **Pausing location sharing now holds back everything.** Trips and places recorded while you're paused stay on your
+  phone, and aren't sent later either. Home or away is still shared, and so is your spot with a crash alert, an "I'm
+  in trouble" alert, a check-in you send, or a location request you allow.
+- **A trip that ends while you're paused** now finishes properly on Skypane, without showing where it ended.
+- **Trips are no longer lost** when you turn sharing back on without a signal.
+- **The People page** looks up street addresses only while you're looking at it.
+- **The setup guide and the map** now say clearly which services your location is sent to, and those pages scroll when
+  you use large text.
+- **The wait after too many wrong app PINs** can no longer be skipped by changing the phone's clock.
+
 ## 0.39.1 · Dec 21, 2026
 
 - **Pausing location sharing now needs your phone unlocked first,** from both the notification and the "Share location"
