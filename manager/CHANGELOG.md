@@ -2,6 +2,12 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.121 · Dec 24, 2026
+- **Quick settings on square panels:** swipe down from the top edge, or tap the small handle at the top center, for the
+  speaker volume, the screen brightness and auto-dim. Round screens already had this. On a panel whose bar sits at the
+  top, the bar keeps that edge. (New in 3.1.119; one swipe is enough since 3.1.121, where it could take several.)
+- **Fixed:** that swipe no longer changes a light or scrolls a list it starts on.
+
 ## 3.1.117 · Dec 23, 2026
 - **Measure a room's light:** Screen & sleep → Brightness now shows the panel's light reading live. Turn the lights off
   and press "This is dark", turn them on and press "This is bright", and the whole brightness range is spread over what
