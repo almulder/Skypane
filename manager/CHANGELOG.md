@@ -2,6 +2,15 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.122 · Dec 24, 2026
+- **Quick settings on the Home page only (square panels):** the swipe down and its small handle are no longer on the other
+  pages. Swipe up from anywhere, or tap beside it, to close it; the page behind it doesn't react.
+- **Out of the way of a timer:** it closes when an Echo timer counts down its last seconds or rings.
+- **Lighter to draw:** the page behind it is no longer blurred, meant for the slower Echo Shows.
+- **Room bar at the top:** "Swipe in from the edge" is now for the bottom, left and right only, because a swipe down from
+  the top opens quick settings. A bar at the top that was swiped in now shows folded; tap it to open.
+- **Fixed on the Echo Spot:** the swipe down didn't open the pull-down on a page you built yourself.
+
 ## 3.1.121 · Dec 24, 2026
 - **Quick settings on square panels:** swipe down from the top edge, or tap the small handle at the top center, for the
   speaker volume, the screen brightness and auto-dim. Round screens already had this. On a panel whose bar sits at the
