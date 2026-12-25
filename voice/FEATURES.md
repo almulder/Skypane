@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-Everything Skypane Voice can do as of version 1.1.2 (December 24, 2026).
+Everything Skypane Voice can do as of version 1.1.4 (December 25, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -215,6 +215,9 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Use and Turn off** - Use starts the model inside Voice on your own machine; Voice restarts it by itself up to five times if it stops, and Turn off stops it at any time.
 - **Test** - One test for each model: about 10 everyday requests to a practice copy of your home, where nothing real is switched, plus questions and stories. It scores whether the model understood, claimed nothing it didn't do, and asked before unlocking. What your home doesn't have is made up, so every home gets the same kinds of requests.
 - **Find the best model for this machine** - Tests every model you've downloaded, or downloads and tests all the options for your machine, one after another, and ranks them; you can stop and continue later, and Voice keeps working with Basic AI.
+- **Heat check during tests** - "Find the best model" waits for the graphics card to cool before each test and stops a test that gets close to the card's own limit; it works for AMD, NVIDIA and Intel cards that report a temperature, and others get a 30-second break between tests.
+- **Results that stay** - Each result shows the highest card temperature next to the card's limit; results are kept after you delete a model on Skypane's list, and a failed test stays in red with the reason until you test again.
+- **House, Tools and Speed** - Ratings follow real tests, your own or shared ones: green is good, orange is so-so and red is poor.
 - **Delete failed models** - Lists the models that did badly, so you can free up space.
 - **Memory** - Pick one of five sizes for how much the local AI can keep in mind; Voice restarts the model and goes back to the old size if the new one fails.
 - **Your other models** - Model files already on your machine are listed with size, fit and test result, and a downloaded model can be deleted when it is not in use.
@@ -222,7 +225,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Share my test results** - On unless you turn it off, and nothing is sent before Voice has shown you its notice; when a test of a model on Skypane's list ends, the scores are published together with your graphics card, driver, processor and memory details, software versions, the model, and a random id that links this Voice's results to each other but not to a person.
 - **Also test speech (12 short clips)** - Ticked unless you clear it, this adds speech numbers to a shared result.
 - **See what was sent** - The last 20 results you shared can be read and copied.
-- **Shared test results** - Models show how many other people tested them on the same card.
+- **Shared test results** - See everyone's shared results as green, orange or red, with how many people tested each model; Details shows the numbers.
 - **Check for newer options** - The model list is refreshed about once a day and on this button; offline, Voice uses the last good copy or its built-in list, and a withdrawn model is never downloaded or used.
 - **Technical details** - A fold-out with the local AI's own last messages when something goes wrong.
 

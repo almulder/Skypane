@@ -12,6 +12,22 @@ had only small fixes.
 
 ---
 
+## 1.1.4 · Dec 25, 2026
+
+- **Model tests keep an eye on your graphics card's temperature.** "Find the best model" waits for the card to cool before each test, and shows the temperature. A test that gets the card close to its own limit is stopped and tried once more. If the card won't cool down, the run stops and asks you to check its fan and airflow. Works for AMD, NVIDIA and Intel cards that report a temperature; others get a 30-second break between tests.
+- **See how hot each model gets.** Test results show the highest card temperature next to the card's limit.
+- **Fixed: "Best so far" could skip your best model.** It now counts every result you already have.
+- **Test results stay after you delete a model** on Skypane's list.
+- **Failed tests show in red and stay,** with the reason, until you test the model again.
+- **House, Tools and Speed follow real tests:** your own, or shared ones if you haven't tested that model. Good is green, so-so is orange and poor is red.
+- **See everyone's shared test results** on the Local AI page: a green, orange or red result, and how many people tested it. Click Details for the numbers.
+- **A tip on the Devices page:** hide the devices you never ask for by voice, so the AI answers faster and picks the right one more often.
+
+## 1.1.3 · Dec 25, 2026
+
+- **Fixed: Voice woke up, then missed your command.** It now hears many more commands said right after "Hey Jarvis", most of all with a TV on. With a TV on it can still miss some, and now and then it may answer the TV.
+- **Muting ends the turn sooner.** If you mute an Echo Show while it's listening, Voice stops after about 4 seconds. It used to take about 15.
+
 ## 1.1.2 · Dec 24, 2026
 
 More of what you say is now done at once, without the AI. That makes it faster, and it works with the AI turned off too.
