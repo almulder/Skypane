@@ -2,6 +2,12 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.126 · Dec 24, 2026
+- **After an update, an open Manager page signs out and loads the new version by itself.** Before, a tab left open kept
+  running the old version until you refreshed it. If you are just signing in, or already signed in again in another tab,
+  you stay signed in. A layout you were working on is offered again; other changes you hadn't saved are lost.
+- Wall panels and phones aren't signed out. A tab opened before this version needs one last refresh by hand.
+
 ## 3.1.125 · Dec 24, 2026
 - **"Who's here?" is off unless you switch it on,** also on panels you already have. It's the row of faces on a panel's
   Home page: Panels → the panel → General → Who uses it → Show the avatar row.
