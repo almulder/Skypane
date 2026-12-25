@@ -2,6 +2,12 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.125 · Dec 24, 2026
+- **"Who's here?" is off unless you switch it on,** also on panels you already have. It's the row of faces on a panel's
+  Home page: Panels → the panel → General → Who uses it → Show the avatar row.
+- **Never on phone pages:** a phone belongs to one person. A phone also no longer switches to someone else's view when
+  they're the only one home.
+
 ## 3.1.124 · Dec 24, 2026
 - **Changing an alarm or timer uses the whole screen,** with Delete, Cancel and Save always in view. On a small screen
   they were below the edge.
