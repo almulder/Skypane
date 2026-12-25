@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-Everything Skypane Voice can do as of version 1.1.1 (December 24, 2026).
+Everything Skypane Voice can do as of version 1.1.2 (December 24, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -44,6 +44,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Save notices** - If a change could not be saved, the page says which one and the Dashboard lists it.
 - **Settings check** - If Voice ever can't read its saved settings, the Dashboard says so, unlocking and disarming by voice stay off until you save the Safety page again, and your other choices go back to their defaults for you to set again.
 - **Faces** - Pick one of 20 talking faces for each Echo Show, Echo Spot and tablet, and try it in your browser; screens keep the orb until a coming Skypane Satellite update.
+- **Words under the face** - An Echo Show or tablet that shows a face also shows what Voice says, "Listening…" and "Thinking…"; you can turn the words off for each screen.
 
 ## Dashboard
 

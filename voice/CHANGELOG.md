@@ -12,6 +12,27 @@ had only small fixes.
 
 ---
 
+## 1.1.2 · Dec 24, 2026
+
+More of what you say is now done at once, without the AI. That makes it faster, and it works with the AI turned off too.
+
+- **All the lights:** "Turn off all the lights" is the room you're in. Add "in the whole house" for every room. Fans and blinds work the same way, and "Lock all the doors" is always the whole house.
+- **The room can come last:** "Turn on the fan in the kitchen", "Close the blinds in the bedroom".
+- **Thermostats:** "Set the thermostat to 70", "Set the thermostat to cool".
+- **Questions about several things:** "Are any lights on?", "Which windows are open?", "Are all the doors locked?"
+- **TVs and speakers:** "Volume up", "Set the TV volume to 30", "Mute the TV", "Pause", "Next song".
+- **Brightness and color said another way:** "Set the bedroom brightness to 50 percent", "Change the color of the lamp to red".
+- **Timers:** "Set a timer for 1 hour and 5 minutes", "Set a timer named pizza for 20 minutes", "Increase the timer by 5 minutes", "Pause the timer in the kitchen", "Cancel all timers".
+- **Words under the face:** an Echo Show or tablet that shows a face now also shows what Voice says, and "Listening…" and "Thinking…". You can turn the words off for each screen on the Faces page. The small round Spot shows only the face.
+- **"Voice orb" is now called "No face"** on the Faces page. It works as before.
+- **The page updates itself:** if Voice's page is open while Voice is updated, it signs you out and loads the new version by itself. After updating to 1.1.2, refresh the page one last time with Ctrl + F5 if it was open.
+- **Speaker settings:** "Face Status" and "Face Trial" are gone from Diagnostics.
+- Fixed: "Cancel the 5 minute timer" or "Pause the timer named pizza" could say there is no such timer while it was running.
+- Fixed: Stopping a timer that rings never stops another one that is still running.
+- Fixed: "Turn off all the lights" leaves plugs for things like a freezer or a pump on, even with "light" in the name.
+
+Voice is now also checked against test sentences from the Home Assistant Intents project (CC BY 4.0).
+
 ## 1.1.1 · Dec 24, 2026
 
 - **Fixed: "Speech to text stuck, restart Voice".** A bug in the speech engine could make Voice stop hearing everyone
