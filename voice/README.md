@@ -10,7 +10,7 @@
 to your home only through Skypane (plus any cloud AI you choose to turn on), so it controls your Hubitat devices with
 no Home Assistant and no extra hub.
 
-**Version:** 1.1.0 (Dec 24, 2026), a test version. 1.0.0 went to testers on Dec 20, 2026, after 100 development builds (0.3.0-dev.1 to dev.100) plus
+**Version:** 1.1.1 (Dec 24, 2026), a test version. 1.0.0 went to testers on Dec 20, 2026, after 100 development builds (0.3.0-dev.1 to dev.100) plus
 earlier 0.1 and 0.2 work.
 
 - **[FEATURES.md](FEATURES.md):** the full list of what Voice can do.
@@ -105,7 +105,7 @@ Speech is turned into text and back into speech on your own machine.
 - **Unlocking and opening by voice are off by default.** When you turn them on, you choose which locks, doors and
   speakers are allowed. When you ask directly, Voice always asks "Are you sure?" and needs a clear spoken yes. It never unlocks while you're
   away, and there are limits on how often it can unlock.
-- **When you just ask, unlocks, opens and mode changes always need a spoken yes.** If Voice isn't sure what it heard,
+- **When you just ask, unlocks, opens and leaving an away mode always need a spoken yes.** If Voice isn't sure what it heard,
   it asks.
 - **Routines.** Routines you build yourself run their steps without asking. Use the Devices page to choose which locks
   and doors a routine may touch.

@@ -12,6 +12,18 @@ had only small fixes.
 
 ---
 
+## 1.1.1 · Dec 24, 2026
+
+- **Fixed: "Speech to text stuck, restart Voice".** A bug in the speech engine could make Voice stop hearing everyone
+  until it was restarted, more often in homes with many device and room names. Voice now uses a newer engine without that
+  bug. It is also less likely to hear a room name in plain noise. Its spoken voices may sound very slightly different.
+- **Heaters and air conditioners just turn on.** Voice no longer asks "Are you sure?" first, and you can also turn them on
+  by typing. The same goes for any other switch you marked to ask for the PIN in Skypane. Want a question for one of them?
+  Set it to **Ask first** on the **Devices** page. Locks, doors, garages, gates and valves are as careful as before.
+- **You choose if Voice asks before it changes the house mode** (Hubitat connected directly to Voice). The switch is on
+  the **Safety** page, under unlocking and opening. Leaving an away mode still follows the unlocking rules and always
+  asks, and so does a mode change while the alarm is set.
+
 ## 1.1.0 · Dec 24, 2026
 
 - **Pick a face for each screen.** The new Faces page has a tab for each Echo Show, Echo Spot and tablet. Choose one of

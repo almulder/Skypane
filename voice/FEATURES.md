@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-Everything Skypane Voice can do as of version 1.1.0 (December 24, 2026).
+Everything Skypane Voice can do as of version 1.1.1 (December 24, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -283,7 +283,7 @@ These rules cover what people ask for by voice or in the app. Routines you build
 
 These work only in a home linked directly to a Hubitat hub. In a Skypane home, the alarm is never disarmed by voice.
 
-- **Change the house mode** - "Set the house to night" changes the hub's mode after a spoken yes, and leaving an away mode follows the unlock rules.
+- **Change the house mode** - "Set the house to night" changes the hub's mode; a switch on the Safety page decides if Voice asks first. Leaving an away mode follows the unlock rules and always asks, and so does a change while the alarm is set.
 - **Arm the alarm** - "Arm the alarm", "arm the alarm for the night" or "set the alarm to away" arm your hub's Safety Monitor.
 - **Allow disarming by voice** - Off by default; when on, disarming works only from "Speakers that may disarm", after "Are you sure?", and within "Disarms per hour, at most".
 - **No unlocking while armed** - A spoken request to unlock or open is refused while the alarm is armed away or night, or when Voice can't read its state.
