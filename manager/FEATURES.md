@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.127 (December 24, 2026).
+Everything Skypane Manager can do as of version 3.1.128 (December 25, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -119,6 +119,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Pages & bar** - The main page, the order of the bar, hidden pages, adding a page, the bar's style and edge, swiping and page dots.
 - **Screen & sleep** - Tablet app, brightness, screensaver, calm clock, screen off and waking, music screensaver and light strip.
 - **Content** - People, calendars, cameras and music for this panel, each with a link to where it is set up.
+- **Satellite app updates** - A new Skypane Satellite version waits for a yes: on the tablet's own quiet notice (Update now, or Later for 6 hours), or in the Manager for one tablet or all. An alarm or timer due within 15 minutes is mentioned first.
 - **Alerts & sounds** - The five levels explained, the lowest level shown, sound and quiet hours, the notification light, the chime, alarms and Echo timers.
 - **Security** - The panel PIN, PIN pad sound, how long the PIN stays unlocked, unlocking doors from this panel, the keypad and its mode keys, and guest lockdown.
 - **Per-page settings** - Each page has its own name, alias and look, or follows the main page.
@@ -276,7 +277,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Quick settings** - On the Home page of square panels, a swipe down from the top edge shows Volume, Mute, Brightness, Auto brightness and, on Echo devices, the microphone; a swipe up anywhere closes it. The Manager shows the same settings, except the microphone.
 - **Back to Home** - The panel returns to its main page after a time you set, and pages can show a Back button.
 - **Personal views** - "Who's here?" (off until you switch it on for a wall panel) shows the same Home page with one person's things first; the panel can also pick the view by who is home or who it belongs to.
-- **Settings on the tablet** - The gear opens Settings after the panel PIN, with a sound mix for speaking, chimes and alerts, the child lock, the panel PIN and, with Skypane Satellite, the tablet's own settings; on a tablet with FreeKiosk, a button opens FreeKiosk's settings (behind its own PIN).
+- **Settings on the tablet** - The gear opens Settings after the panel PIN, with a sound mix for speaking, chimes and alerts, the child lock, the panel PIN and, with Skypane Satellite, the tablet's own settings; on a tablet with FreeKiosk, a button opens FreeKiosk's settings (behind its own PIN) and another opens Android's settings.
 - **Settings when offline** - Settings still open, with the panel PIN, when Skypane cannot be reached, so the tablet's Wi-Fi can be fixed.
 - **Refresh by itself** - "New version ready" or "Devices changed in Hubitat" shows with a Refresh button, and the panel reloads at a quiet moment.
 - **Lost connection bar** - The panel says when it has lost Skypane and reconnects by itself.

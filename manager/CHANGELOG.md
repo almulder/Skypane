@@ -2,6 +2,20 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.128 · Dec 25, 2026
+- **An Echo's app never updates by itself anymore.** A new version of the Skypane Satellite app waits for a yes. The Echo
+  shows a quiet notice, **Update now** or **Later (6 hours)**: no sound, never on a dark screen, never over an alarm or
+  alert, and not on guest pages.
+- **Alarms come first.** When an alarm or timer rings within 15 minutes, Skypane says so before it updates, and you
+  choose. While one is ringing, the update waits.
+- **Update one Echo or all of them** on the Manager's Panels → Status, under the panels.
+- **Wireless debugging from Skypane.** A switch in the Manager (the panel's Screen & sleep → Tablet app) and on the Echo
+  (the gear → Tablet): on for 1 hour, then off by itself. It needs a newer Skypane Satellite app, which comes with
+  Skypane Voice; until then the switch isn't there.
+- **Android settings on FreeKiosk tablets.** The gear → **Tablet** → **Open Android settings**, behind the panel PIN. It
+  needs FreeKiosk's MQTT connection.
+- The help has a new page for setting up an Echo: updates and Wireless debugging.
+
 ## 3.1.127 · Dec 24, 2026
 - **Remote control cards keep up with fast presses.** A card made only of buttons can now send 50 commands in 10 seconds
   (6 before), so quick volume presses all go through. Cards with their own code, and plugins' cards, can send 12.
