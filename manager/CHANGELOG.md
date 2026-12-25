@@ -2,6 +2,14 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.124 · Dec 24, 2026
+- **Changing an alarm or timer uses the whole screen,** with Delete, Cancel and Save always in view. On a small screen
+  they were below the edge.
+- **One column:** each alarm and timer is a row across the screen. The line that said where an alarm came from is gone; a
+  name you gave it still shows.
+- **Swipe left to delete** an alarm or a timer, with Undo for 5 seconds. Delete in the editor works the same way.
+- **No PIN** to delete an alarm on a panel.
+
 ## 3.1.123 · Dec 24, 2026
 - **Fixed:** Auto brightness, turned off in a panel's quick settings, came back on after a few seconds. It now stays off.
 - **The panel and the Manager follow each other:** brightness, Auto brightness and volume are the same settings in both
