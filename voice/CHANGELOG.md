@@ -12,6 +12,16 @@ had only small fixes.
 
 ---
 
+## 1.1.0 · Dec 24, 2026
+
+- **Pick a face for each screen.** The new Faces page has a tab for each Echo Show, Echo Spot and tablet. Choose one of
+  20 faces, its color and, for some, its background.
+- **Try it first:** every face can talk in your browser, with Voice's own voice and your own sentence.
+- **Screens need a coming update of the Skypane Satellite app to show faces.** Until then they keep the orb, and your
+  choice is saved.
+- **The first Echo Show 5 keeps the orb for now,** because it may have too little memory.
+- The realistic faces are AI-made pictures, not real people.
+
 ## 1.0.12 · Dec 24, 2026
 
 - **Cancel or change an alarm with the time at the end too:** "Cancel the alarm for 7:01 PM" or "Change my alarm at 7 to
