@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.128 (December 25, 2026).
+Everything Skypane Manager can do as of version 3.1.129 (December 25, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -135,7 +135,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Drag and drop** - Cards are dragged onto the page, moved, and resized from eight handles.
 - **Grid or Free** - A wall-panel page snaps its cards to a grid or lets you place them freely, with overlap if you allow it; phone pages are arranged as List or Free.
 - **Try it** - Switch from Arrange to Try it to use the page as it works on the wall; it is a demo, so nothing switches for real.
-- **Screen sizes** - Pick the tablet's screen from a list by brand or type your own size.
+- **Screen sizes** - Pick the tablet's screen from a list by brand or type your own size. The builder tells you when the page's size isn't the panel's real one, and one button fixes it.
 - **Card palette** - Find cards by search or by category: This page's room, Devices, Climate, Security, People, Time & planning, Cameras & pictures, Info, Network, Plugins and Your cards.
 - **Undo, Redo, Copy, Cut, Paste, Duplicate** - Work across pages and panels, with a right-click menu and keyboard shortcuts.
 - **Card settings** - Five tabs for each card: Shows, Style, Actions, Show when, and Size & position.

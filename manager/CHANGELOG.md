@@ -2,6 +2,15 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.129 · Dec 25, 2026
+- **Fixed: a panel now always shows your page the way you built it.** On an upright screen 600 pixels wide or less, such
+  as a small tablet, the panel put the cards one under another, in a different order than the Manager showed. That
+  stacking is gone, on every screen. Phones keep their own pages.
+- **The builder tells you when a page is built for another screen size than the panel has**, because the cards look
+  different there. **Use this panel's size** changes the page to fit; Undo takes it back.
+- **Fixed:** the Manager said a page with another shape is shown "with bars" on the panel. It is stretched to fill the
+  screen, and the Manager now says so.
+
 ## 3.1.128 · Dec 25, 2026
 - **An Echo's app never updates by itself anymore.** A new version of the Skypane Satellite app waits for a yes. The Echo
   shows a quiet notice, **Update now** or **Later (6 hours)**: no sound, never on a dark screen, never over an alarm or
