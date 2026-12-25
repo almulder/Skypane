@@ -2,6 +2,20 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.127 · Dec 24, 2026
+- **Remote control cards keep up with fast presses.** A card made only of buttons can now send 50 commands in 10 seconds
+  (6 before), so quick volume presses all go through. Cards with their own code, and plugins' cards, can send 12.
+- **On and Off always work on a remote** (a device with more than 8 buttons), even when Hubitat already shows it that
+  way. Never to a garage door, a valve or anything that needs the panel PIN.
+- **Button numbers up to 100** (20 before). Fixed: a card's numbered button was refused.
+- **Devices with more than 12 buttons** show a list and one Press button on the Manager's Devices page.
+- **FreeKiosk's settings open from the panel.** On a tablet that runs FreeKiosk: the gear → **Tablet** → **Open FreeKiosk
+  settings**; FreeKiosk then asks for its own PIN. So you can pick **Corner Taps** in FreeKiosk (Security → Return to
+  Settings, FreeKiosk 2.1.0 or newer), and tapping fast on a card, such as volume, no longer opens FreeKiosk. With
+  Corner Taps the button needs FreeKiosk's MQTT connection. The tablet setup guide has the new step.
+- The [card guide](../additional-cards/CARD-GUIDE.md#21-why-the-limits-are-there-and-how-to-ask-for-more) now says why
+  each limit is there, and how to ask for more.
+
 ## 3.1.126 · Dec 24, 2026
 - **After an update, an open Manager page signs out and loads the new version by itself.** Before, a tab left open kept
   running the old version until you refreshed it. If you are just signing in, or already signed in again in another tab,

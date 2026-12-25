@@ -26,5 +26,9 @@ red under 20 %.
 limit, the live values and buttons you can use without code, the `window.Skypane` bridge for script cards, colors and
 sizes, a step-by-step example, installing, testing, updating, security and troubleshooting.
 
+**Is a limit in your way?** The guide lists [every limit, why it's there and how to ask for
+more](CARD-GUIDE.md#21-why-the-limits-are-there-and-how-to-ask-for-more). Tell us what your card needs in an
+[issue](https://github.com/almulder/Skypane/issues/new).
+
 Need something Hubitat doesn't have, like a device with its own app or an online service? That is a plugin:
 see [Additional plugins](../additional-plugins/).

@@ -414,7 +414,7 @@ S.icon(el, "light", index)      // draws the slot's picture in el; true when it 
 
 - `get` gives up after 30 s, `post` after 150 s (it may wait for the PIN pad). A refusal rejects the Promise with a
   short code: `too-many` (the rate limit), `timeout`, `no-route`, `too-big`.
-- `command` and `act` work only within 3 s of a real tap on the card, at most 6 in 10 s; they're refused with
+- `command` and `act` work only within 3 s of a real tap on the card, at most 12 in 10 s (6 before 3.1.127); they're refused with
   `need-tap`, `too-many`, `busy`, `not-declared` or `no-device`.
 - **In the builder** the card runs for real (its GET routes answer) but `post()` is refused with `design`, and view
   state lives only until the builder closes.
@@ -721,7 +721,7 @@ the choices". Renaming the setting's key fixed it. Plan a new key whenever a sav
 | Tick list (`checks`) | list fields only; `max` 1–500 (200); ≤ 500 options; value ≤ 200, label ≤ 120; icon PNG `data:` URL ≤ 11,000 characters |
 | Manager buttons | ≤ 30 calls a minute per login; `text` ≤ 500 characters; learned `save` values ≤ 8 KB |
 | Card settings | ≤ 24; types text, number, bool, select (1–20 options, values ≤ 40), color, item; slider min–max ≤ 1,000,000 apart, unit ≤ 8; Skypane's own keys refused (section 4) |
-| Card slots | ≤ 12 per card; ≤ 30 attributes; `many` max 1–50; commands from Skypane's list; ≤ 6 commands in 10 s, within 3 s of a tap |
+| Card slots | ≤ 12 per card; ≤ 30 attributes; `many` max 1–50; commands from Skypane's list; ≤ 12 commands in 10 s (6 before 3.1.127), within 3 s of a tap. [Why, and how to ask for more](../additional-cards/CARD-GUIDE.md#21-why-the-limits-are-there-and-how-to-ask-for-more) |
 | Worker answer | JSON only, ≤ 2 MB, 20 s deadline, no NaN / Infinity |
 | Panel call | ≤ 64 KB body; query ≤ 20 values, ≤ 2 KB, ≤ 500 characters each; 120 calls a minute per panel and plugin (all its cards together), then 429 `too-many`; bridge waits 30 s (get) / 150 s (post) |
 | Card view state | ≤ 16 KB per card |

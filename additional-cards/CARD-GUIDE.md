@@ -1,7 +1,7 @@
 # Making your own Skypane card
 
 A complete guide to making, testing and sharing a card of your own for the Skypane wall panels: what a card is made
-of, every rule Skypane checks, the features you can use, and a full worked example. Up to date with Skypane 3.1.096.
+of, every rule Skypane checks, the features you can use, and a full worked example. Up to date with Skypane 3.1.127.
 Most of it works on any Skypane 3; the parts added later say which release brought them.
 
 A card is **one small JSON file**. There is no server code, no build step and nothing to download: you write the file,
@@ -28,6 +28,7 @@ check it in the Manager, install it, and place it on a page with the layout buil
 18. [Sharing your card](#18-sharing-your-card)
 19. [Checklist](#19-checklist)
 20. [Reference: every limit in one place](#20-reference-every-limit-in-one-place)
+21. [Why the limits are there, and how to ask for more](#21-why-the-limits-are-there-and-how-to-ask-for-more)
 
 ---
 
@@ -293,6 +294,12 @@ true. Style it with `.on` in your CSS.
 
 - `data-cmd="slot:command"` or `"slot:command:value"`: a tap asks the panel to send that command. The slot must list
   the command, or the panel refuses it.
+- **Numbered buttons:** `data-cmd="dev:push:12"` presses button 12 of a remote or button device, 1 to 100. This needs
+  Skypane 3.1.127; before it, `push` from a `data-cmd` was refused.
+- **On and off:** a press on `on` or `off` is sent to a remote control (a device with more than 8 buttons) even when
+  Hubitat already shows it that way, because a remote only guesses whether the TV is on (3.1.127). For any other device
+  in one of the house's rooms, a command it already reports isn't sent again, so a second press can't move a garage
+  door that hangs on a relay.
 - `data-act="slot:press"` or `"slot:hold"` (3.0.49): a tap runs what the owner set up for that slot in its Actions tab
   in the builder, through Skypane's normal tap handling (PIN, "Ask before doing it" and so on). A press left on
   Automatic does only what the slot's `commands` allow; a slot that only reads never switches its device.
@@ -568,8 +575,8 @@ Skypane doesn't rely on anyone reading your code. A card can't do harm because o
 5. **It only hears what it declared.** The devices the owner picked for its slots, and only the readings those slots
    list.
 6. **It only sends what it declared, after a real tap.** A command must be one the slot lists, for a device the owner
-   picked, within 4 seconds of someone touching that card, at most 6 in 10 seconds, and never while a PIN pad or
-   pop-up is open. Then Skypane's usual checks apply: the panel PIN where that device needs it, and the panel's own
+   picked, within 4 seconds of someone touching that card, at most 50 in 10 seconds from a template card and 12 from a
+   script card, and never while a PIN pad or pop-up is open. Then Skypane's usual checks apply: the panel PIN where that device needs it, and the panel's own
    device limits.
 7. **A stuck card is stopped.** The panel checks every card every 5 seconds. A card that hasn't started after 15
    seconds, or stops answering for 15 seconds, is paused, and the other cards keep running.
@@ -606,7 +613,8 @@ command.
 | A reading never arrives | It isn't in the slot's `attributes`, or it is a reading Skypane doesn't pass on |
 | `{{…}}` stays as written | It is inside an attribute, or a script added it later. Only text in the original HTML is filled in |
 | `data-if` is always shown | It has no operator, so any value counts. Write `dev.switch=on` |
-| A button does nothing | The command isn't in the slot's `commands`, no device is picked, a "many" slot has no `data-i`, or the tap and rate rules stopped it |
+| A button does nothing | The command isn't in the slot's `commands`, no device is picked, a "many" slot has no `data-i`, or the tap and rate rules stopped it: the panel's log then says why (Manager → **Display** → **Logs**). See [section 21](#21-why-the-limits-are-there-and-how-to-ask-for-more) |
+| Fast presses go missing | More than the limit in 10 seconds, or a Skypane before 3.1.127 (6 in 10 seconds for every card) |
 | Part of your HTML is missing | The cleaning took it out: the install screen lists what. See [section 5](#what-the-cleaning-keeps-in-your-html) |
 | A background picture is gone | CSS `url()` only takes `data:image/…` pictures |
 | *Card paused: It didn't start (or its code failed)* | Your JavaScript failed while loading. Check for ES6 on an older tablet, or a typo |
@@ -663,7 +671,46 @@ the file and a screenshot.
 | Settings | up to 24; key `[a-zA-Z][a-zA-Z0-9_]{0,23}`, unique ignoring capitals; label 40 characters; types `text number bool select color`; text default 60 characters; select 1–20 options of 40 characters; section 40 characters |
 | `data-…` attributes | name up to 30 characters, value up to 300 |
 | Pictures | `data:image/png`, `jpeg`, `webp`, `gif` (base64) in HTML; also `svg+xml` in CSS `url()` |
-| Commands from a card | only declared ones, within 4 s of a touch on the card, at most 6 in 10 s, not while a PIN pad or pop-up is open |
-| Command value | a number, or text up to 64 characters |
+| Commands from a card | only declared ones, within 4 s of a touch on the card; in any 10 s at most 50 from a template card, 12 from a script card (6 for both before 3.1.127); not while a PIN pad or pop-up is open |
+| Command value | a number, or text up to 64 characters; a button number (`push`) is 1–100 |
 | State updates | about 4 a second per card at most (the owner's own changes at once) |
 | Watchdog | a check every 5 s; paused after 15 s without starting or answering |
+
+---
+
+## 21. Why the limits are there, and how to ask for more
+
+People install cards made by someone they don't know, on a panel that can switch real things in their home. The limits
+keep a card with a mistake in it, or a bad one, from doing harm. They aren't meant to get in the way of a good card.
+
+| Limit | Why |
+|---|---|
+| A command only within 4 s of a touch | A card can't switch things by itself, at night or while nobody is there |
+| 50 commands in 10 s, template card | It has no code, so every command is a press on one of its buttons. 50 is more than quick volume presses need, and still keeps one panel from flooding the hub. The hub itself gets about 5 a second: a very long burst can be refused for a moment |
+| 12 commands in 10 s, script card | Skypane sees that the card was touched, but not what your code does with that touch. One touch must not set off a long run of commands |
+| Only declared readings and commands | The person installing it sees exactly what the card can read and do |
+| Nothing while a PIN pad or pop-up is open | A card can't act behind something the person is busy with |
+| No second `on` or `off` to a switch or relay in one of the house's rooms | Some garage doors and gates hang on a relay that moves on every command |
+| No network | A card can't send your home's information anywhere |
+| Sizes, slots, settings | Older wall tablets have little memory, and a page can hold many cards |
+| Stopped after 15 s without an answer | One stuck card must not hold up the panel |
+
+**Making a remote control?** Make it a template card with one `data-cmd` for each button. It gets the higher limit and
+needs no code.
+
+### Is a limit in your way?
+
+Please say so. These numbers are choices, and they can change when a real card needs more: the remote control cards
+are why a template card went from 6 to 50 presses.
+[Open an issue](https://github.com/almulder/Skypane/issues/new) and tell us:
+
+1. **What your card does**, and what you expected to happen.
+2. **Which limit you hit**, and what the panel's log says, if it says anything (for example *too many commands
+   from one card*; **Keep logs** must be on).
+3. **What you need and why**: "a volume button people press 15 times in a row" helps more than "a higher limit".
+4. **Your Skypane version**, and the card's `.json` if you can share it. Take out real names, addresses and device
+   names first.
+
+Each request gets looked at, and the answer comes in the issue: a changed limit, another way to do it, or the reason it
+has to stay. Already found a way around it, like borrowing a command meant for something else? Tell us that too: it
+shows us what's missing, and then the card can do it the normal way.
