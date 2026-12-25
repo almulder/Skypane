@@ -71,7 +71,7 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 
 ## 0.39.0 · Dec 21, 2026
 
-- **A mic for your phone's home screen.** Tap it, speak, and Voice answers without opening the app. Add it from
+- **A mic widget for your phone's home screen.** Tap it, speak, and Voice answers without opening the app. Add it from
   Settings > Display > Voice. Your app lock still comes first.
 - **Trips and place alerts are no longer lost** when Skypane refuses one entry in an upload. The rest go through, and
   Diagnostics tells you if one could not be sent.

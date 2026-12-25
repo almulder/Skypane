@@ -204,7 +204,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
 
 Voice needs a Skypane Voice server in your home, and an admin has to switch it on for you.
 
-- **Home screen mic** - Tap a mic on your phone's home screen and speak; Voice answers without opening the app. Add it from Settings > Display > Voice.
+- **Home screen mic widget** - Tap a mic on your phone's home screen and speak; Voice answers without opening the app. Add it from Settings > Display > Voice.
 - **Voice chat** - A message thread with Voice: type, or tap the microphone and talk.
 - **Voice replies** - A switch that has Voice speak its answers out loud.
 - **Conversation** - Hands-free back and forth, with Voice replies on: Voice listens again after each answer, you can tap to interrupt, and it ends when you say "stop" or "that's all", go quiet, or leave it running untouched for a long run of answers. Switch it on in Voice chat or hold the microphone.
