@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.122 (December 24, 2026).
+Everything Skypane Manager can do as of version 3.1.123 (December 24, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -273,7 +273,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Room bar** - The bar holds the alarm button, Home, your pages, Cameras, Music, the bell and the gear, in six styles (Pill, Rail, Segmented, Tabs, Chips and Split) on any edge.
 - **Always, folded or swiped in** - The bar can stay on screen, fold to a small handle, or hide until you swipe it in from the edge (bottom, left or right).
 - **Swipe between pages** - A sideways swipe goes to the next page, with page dots to tap.
-- **Quick settings** - On the Home page of square panels, a swipe down from the top edge shows Volume, Brightness and auto-dim; a swipe up anywhere closes it.
+- **Quick settings** - On the Home page of square panels, a swipe down from the top edge shows Volume, Mute, Brightness, Auto brightness and, on Echo devices, the microphone; a swipe up anywhere closes it. The Manager shows the same settings, except the microphone.
 - **Back to Home** - The panel returns to its main page after a time you set, and pages can show a Back button.
 - **Personal views** - "Who's here?" shows the same Home page with one person's things first; the panel can also pick the view by who is home or who it belongs to.
 - **Settings on the tablet** - The gear opens Settings after the panel PIN, with a sound mix for speaking, chimes and alerts, the child lock, the panel PIN and, with Skypane Satellite, the tablet's own settings.
@@ -287,7 +287,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Seven built-in round pages** - Home, Clock, Weather, Light, Thermostat, Scenes and Now playing, each adjustable part by part: background, colors, sizes, fonts and shadows.
 - **Your own round pages** - Any page of the panel can be made round in the builder.
 - **Swipe, dots and auto-change** - Swipe between round pages with dots along the bottom curve; pages can change by themselves after a set time.
-- **Quick settings pull-down** - A swipe down from the top shows Brightness, Auto brightness, Volume, Home screen, Calm clock now and Open Settings.
+- **Quick settings pull-down** - A swipe down from the top shows Brightness, Auto brightness, Volume, Mute, the microphone, Home screen, Calm clock now and Open Settings.
 - **Long-press for Settings** - With no gear on a round screen, a long press anywhere opens Settings.
 - **Alerts on the circle** - A level 4 or 5 alert fills the circle, and level 1 to 3 notes show as a pill above the dots.
 - **Round keypad** - The alarm keypad and PIN pad fit the round screen.

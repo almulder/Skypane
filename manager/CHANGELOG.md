@@ -2,6 +2,16 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.123 · Dec 24, 2026
+- **Fixed:** Auto brightness, turned off in a panel's quick settings, came back on after a few seconds. It now stays off.
+- **The panel and the Manager follow each other:** brightness, Auto brightness and volume are the same settings in both
+  places. The volume is remembered after a restart.
+- **Mute:** quick settings and the Manager can mute a panel. Alarms, timers and level 4 and 5 alerts still sound.
+- **Microphone switch:** on Echo devices with Skypane Satellite 0.8.0 or later, quick settings can mute the microphone. It
+  follows the device's own mute button.
+- **Volume buttons:** the buttons on an Echo move the slider too.
+- **No PIN** for any of these, also with child lock on. The Echo Spot's pull-down has them too.
+
 ## 3.1.122 · Dec 24, 2026
 - **Quick settings on the Home page only (square panels):** the swipe down and its small handle are no longer on the other
   pages. Swipe up from anywhere, or tap beside it, to close it; the page behind it doesn't react.
