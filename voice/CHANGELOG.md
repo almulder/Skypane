@@ -12,6 +12,16 @@ had only small fixes.
 
 ---
 
+## 1.0.11 · Dec 24, 2026
+
+- **Setting an alarm works with more ways of saying it,** such as "Set an alarm for four o'eight PM", "Wake me up Monday
+  at 7" and "Set an alarm for 7 AM and repeat it every day".
+- **If you leave out the time,** or Voice can't make it out, it asks and listens. It remembers the day you already said.
+- **An alarm and something else in one sentence** works: "Turn off the lights and wake me up at 7 AM".
+- **When you ask for an alarm,** the AI can no longer say one is set when it isn't, or start a timer in its place.
+- **"Cancel" ends a ringing alarm or timer right away,** also in its first seconds.
+- **Not possible yet:** one alarm for two separate days ("Monday and Friday"). Voice sets nothing and tells you.
+
 ## 1.0.10 · Dec 22, 2026
 
 - A speaker that still has an old encryption key now tells you how to remove it on an Echo Show or Echo Spot.

@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-Everything Skypane Voice can do as of version 1.0.10 (December 22, 2026).
+Everything Skypane Voice can do as of version 1.0.11 (December 24, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
