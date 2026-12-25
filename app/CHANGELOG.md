@@ -35,6 +35,20 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.40.0 · Dec 25, 2026
+
+- **New setting for the microphone widget** (Settings > Security > Home screen mic): Always ask, Once per phone
+  unlock, or Don't ask. The widget never works while the phone is locked, and the rest of the app still asks.
+- **The crash alert countdown now shows on the screen,** with "I'm OK" and "Send now", also when the phone is locked
+  or dark. Before, you could only hear it.
+- **Crash detection is less likely to miss a crash.** When in doubt, it now asks you.
+- **Crash alerts and "I'm in trouble" carry on** if Android closes the app halfway, and are sent only once.
+- **A help or smoke alert** is no longer covered by the app's PIN screen.
+- **What you typed in a trip log stays** when you leave the app or turn the phone.
+- **Thermostat buttons and sliders** send one command when you stop, instead of one per step.
+- **List items added without a connection** are kept and arrive once.
+- **A dashboard page that lost its connection** comes back by itself.
+
 ## 0.39.3 · Dec 24, 2026
 
 - **Biometric unlock now accepts only fingerprint or face unlock that Android rates as strong.** If your phone's face
