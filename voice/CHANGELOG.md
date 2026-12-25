@@ -12,6 +12,16 @@ had only small fixes.
 
 ---
 
+## 1.0.12 · Dec 24, 2026
+
+- **Cancel or change an alarm with the time at the end too:** "Cancel the alarm for 7:01 PM" or "Change my alarm at 7 to
+  7:30". "Cancel the alarm I just set" works for 10 minutes on the same speaker.
+- **A repeating alarm is safe when you name one day.** "Cancel my alarm in the morning" skips the next morning only.
+  "Cancel my alarm on Mondays" leaves a weekday alarm alone and tells you how to skip a day.
+- **"Change tomorrow's alarm to 8"** no longer moves every day of a repeating alarm.
+- **Cancelling an alarm by its time or name while it rings** ends that ring only. It stays on for its other days.
+- **"Cancel my evening alarm"** no longer picks a morning alarm.
+
 ## 1.0.11 · Dec 24, 2026
 
 - **Setting an alarm works with more ways of saying it,** such as "Set an alarm for four o'eight PM", "Wake me up Monday
