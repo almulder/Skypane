@@ -12,6 +12,17 @@ had only small fixes.
 
 ---
 
+## 1.1.5 · Dec 26, 2026
+
+- **Fixed: a plain "Yes" was refused.** When Voice asks "Are you sure?" about locking a door or switching something, "Yes" is now enough. Unlocking, opening, turning off the alarm, and changing the house or guest mode still need more, such as "Yes, unlock it", and Voice tells you so.
+- **Fixed: new installs couldn't download speech.**
+- **Lists:** say several items in one sentence, take items off, and let Voice make a list that isn't there yet.
+- **Timers and alarms:** more ways to ask, and "Cancel that" right after setting one.
+- **Two requests in one sentence** work more often, and Voice tells you if it left one out.
+- **"Cancel" stops Voice** right away.
+- **One bigger test for AI models,** with a single score of up to 10,000.
+- **Download or delete several AI models at once.**
+
 ## 1.1.4 · Dec 25, 2026
 
 - **Model tests watch your graphics card's temperature** (AMD, NVIDIA and Intel cards that report one). If the card stays too hot, the run stops and asks you to check its fan and airflow.

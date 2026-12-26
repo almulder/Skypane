@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do as of version 1.1.4 (December 25, 2026).
+What Skypane Voice can do as of version 1.1.5 (December 26, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane or directly, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -271,7 +271,7 @@ These rules cover what people ask for by voice or in the app. Routines you build
 - **Allow unlocking and opening by voice** - The main switch, off by default; while it is off a spoken request never unlocks a lock or opens a garage door, gate, door, window or valve.
 - **Only what you tick** - "Locks that may be unlocked" and "Garage doors, gates, doors, windows and valves that may be opened" list the only devices voice may unlock or open.
 - **Speakers that may do it** - Only the speakers you tick may be asked to unlock or open.
-- **"Are you sure?"** - Voice asks first and needs a clear yes; say what you want along with it.
+- **"Are you sure?"** - A plain "yes" is enough for locking and switching; for unlocking, opening, turning off the alarm and changing the house or guest mode, say what you want along with it, such as "Yes, unlock it".
 - **At most, per hour** - A limit you can change on how often voice may unlock or open; the Safety page shows the number.
 - **Away modes** - Choose the house modes that count as away; a spoken request never unlocks or opens in them.
 - **Careful listening** - If Voice isn't sure it heard you right, it asks you to say it again before it unlocks or opens anything.

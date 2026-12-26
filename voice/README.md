@@ -10,7 +10,7 @@
 to your home through Skypane, or directly to a Hubitat hub, so it controls your Hubitat devices with no Home Assistant
 and no extra hub. A cloud AI is used only if you turn one on.
 
-**Version:** 1.1.4 (Dec 25, 2026), a test version. 1.0.0 went to testers on Dec 20, 2026, after 100 development builds (0.3.0-dev.1 to dev.100) plus
+**Version:** 1.1.5 (Dec 26, 2026), a test version. 1.0.0 went to testers on Dec 20, 2026, after 100 development builds (0.3.0-dev.1 to dev.100) plus
 earlier 0.1 and 0.2 work.
 
 - [HIGHLIGHTS.md](HIGHLIGHTS.md): what Voice does, on one page

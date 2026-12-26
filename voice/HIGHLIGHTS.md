@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do today, in short. As of version 1.1.4 (December 25, 2026).
+What Skypane Voice can do today, in short. As of version 1.1.5 (December 26, 2026).
 Voice is with a small group of testers and has no public download yet.
 
 ## Talking to your home
@@ -30,6 +30,7 @@ Voice is with a small group of testers and has no public download yet.
 ## Lists, weather, calendar and time
 
 - Add to your lists and send them to your phone
+- Add several things in one sentence, or take them off again
 - Time and date
 - Hear your lists, the weather and your calendar (with an AI turned on)
 
