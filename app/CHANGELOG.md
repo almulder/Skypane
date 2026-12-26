@@ -35,6 +35,18 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.41.0 · Dec 25, 2026
+
+- **Finish a panel's reminder from your phone.** A trash reminder's notification now has the same button as the panel
+  ("Taken out", "Emptied" or "At the curb"). One tap clears it on every panel and on the other phones.
+- **Alerts of level 1 to 3 and Skypane Voice notices have a Dismiss button** that works the same way. Levels 4 and 5 have
+  no such button.
+- The same button is in the app's Notifications list, which then shows who did it and when.
+- If an alert changed before you tapped, nothing is cleared: the phone shows the new text and asks you to look again.
+- If your tap doesn't reach Skypane, the phone says so and you can try again. It is never sent later by itself.
+- On a locked phone you unlock first. On Android 11 and older the button opens the app.
+- Needs Skypane 3.1.131 or newer.
+
 ## 0.40.0 · Dec 25, 2026
 
 - **New setting for the microphone widget** (Settings > Security > Home screen mic): Always ask, Once per phone

@@ -2,7 +2,7 @@
 
 [Back to the app page](README.md)
 
-What the Skypane app can do as of version 0.40.0 (December 2026).
+What the Skypane app can do as of version 0.41.0 (December 2026).
 
 The Skypane app is the Android phone app for a Skypane home, the self-hosted dashboard system built around a Hubitat hub. It puts your dashboards, devices, shared lists and alerts on your phone, and gives your family a private location map, trip history and help alerts whose data is kept on your own Skypane at home instead of someone else's cloud. Where a feature needs extra setup or is still in testing, this page says so.
 
@@ -105,6 +105,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
 - **Read and jump** - Tap a notification to read the whole message; one about a person, a list, Monitor or the driving summary then offers to open it.
 - **Unread counts** - A number on the bell and, where your phone's home screen shows one, on the app icon; choose whether lists and arrivals and departures are counted.
 - **In the notification shade** - Pull a notification open to read its full text. Skypane can have a newer notice replace the older one about the same thing, and family arrivals and departures are grouped together.
+- **Finish it from the phone** - A button on the notification, and in the list, marks a trash reminder as done or dismisses an alert of level 1 to 3 or a Voice notice, on every panel and on the other phones (needs Skypane 3.1.131 or newer).
 - **Kinds and levels** - Choose which kinds of notification you get, and from which of the five levels for Skypane alerts:
   - Always on: a possible crash, "I need help", and level 5 alarms.
   - Skypane: Skypane alerts, Monitor, schedule changes, messages from Voice, Voice's own warnings, lists sent to this phone, card and plugin alerts picked in the Manager (such as trash bins and 3D printers), "Skypane is offline", and a reminder when the Tailscale backup needs a new sign-in.
