@@ -1,6 +1,6 @@
 # Skypane Voice — what's new
 
-Skypane Voice is developed in a private repository; this is the plain-words list of what each build added or fixed. Newest first.
+This is the plain-words list of what each build added or fixed. Newest first.
 
 Voice is **still under heavy development, and we are making great headway.** It is with a small group of testers
 only and is not public yet. Build numbers ran from 0.3.0-dev.1 to 0.3.0-dev.100 (after earlier 0.1 and 0.2 work),
@@ -14,52 +14,50 @@ had only small fixes.
 
 ## 1.1.4 · Dec 25, 2026
 
-- **Model tests keep an eye on your graphics card's temperature.** "Find the best model" waits for the card to cool before each test, and shows the temperature. A test that gets the card close to its own limit is stopped and tried once more. If the card won't cool down, the run stops and asks you to check its fan and airflow. Works for AMD, NVIDIA and Intel cards that report a temperature; others get a 30-second break between tests.
-- **See how hot each model gets.** Test results show the highest card temperature next to the card's limit.
-- **Fixed: "Best so far" could skip your best model.** It now counts every result you already have.
+- **Model tests watch your graphics card's temperature** (AMD, NVIDIA and Intel cards that report one). If the card stays too hot, the run stops and asks you to check its fan and airflow.
+- **See how hot each model gets** in the test results.
 - **Test results stay after you delete a model** on Skypane's list.
 - **Failed tests show in red and stay,** with the reason, until you test the model again.
 - **House, Tools and Speed follow real tests:** your own, or shared ones if you haven't tested that model. Good is green, so-so is orange and poor is red.
-- **See everyone's shared test results** on the Local AI page: a green, orange or red result, and how many people tested it. Click Details for the numbers.
-- **A tip on the Devices page:** hide the devices you never ask for by voice, so the AI answers faster and picks the right one more often.
+- **See everyone's shared test results** on the Local AI page, and how many people tested each model.
+- **A tip on the Devices page:** hide the devices you never use by voice.
+- Fixed: "Best so far" could skip your best model.
 
 ## 1.1.3 · Dec 25, 2026
 
-- **Fixed: Voice woke up, then missed your command.** It now hears many more commands said right after "Hey Jarvis", most of all with a TV on. With a TV on it can still miss some, and now and then it may answer the TV.
-- **Muting ends the turn sooner.** If you mute an Echo Show while it's listening, Voice stops after about 4 seconds. It used to take about 15.
+- **Fixed: Voice woke up, then missed your command.** Listening is better, most of all with a TV on. With a TV on it can still miss some commands, and now and then it may answer the TV.
+- **Muting an Echo Show while it's listening** ends the turn sooner.
 
 ## 1.1.2 · Dec 24, 2026
 
 More of what you say is now done at once, without the AI. That makes it faster, and it works with the AI turned off too.
 
 - **All the lights:** "Turn off all the lights" is the room you're in. Add "in the whole house" for every room. Fans and blinds work the same way, and "Lock all the doors" is always the whole house.
-- **The room can come last:** "Turn on the fan in the kitchen", "Close the blinds in the bedroom".
-- **Thermostats:** "Set the thermostat to 70", "Set the thermostat to cool".
-- **Questions about several things:** "Are any lights on?", "Which windows are open?", "Are all the doors locked?"
-- **TVs and speakers:** "Volume up", "Set the TV volume to 30", "Mute the TV", "Pause", "Next song".
-- **Brightness and color said another way:** "Set the bedroom brightness to 50 percent", "Change the color of the lamp to red".
-- **Timers:** "Set a timer for 1 hour and 5 minutes", "Set a timer named pizza for 20 minutes", "Increase the timer by 5 minutes", "Pause the timer in the kitchen", "Cancel all timers".
-- **Words under the face:** an Echo Show or tablet that shows a face now also shows what Voice says, and "Listening…" and "Thinking…". You can turn the words off for each screen on the Faces page. The small round Spot shows only the face.
+- **Thermostats:** "Set the thermostat to 70".
+- **Questions about several things:** "Are any lights on?", "Are all the doors locked?"
+- **TVs and speakers:** volume, mute, pause and next song.
+- **Timers:** give a timer a name, add time, pause it, or cancel all of them.
+- **Improved:** Voice understands more ways to ask, also for rooms, brightness and color.
+- **Words under the face:** an Echo Show or tablet that shows a face now also shows what Voice says. You can turn the words off for each screen on the Faces page. The small round Spot shows only the face.
 - **"Voice orb" is now called "No face"** on the Faces page. It works as before.
-- **The page updates itself:** if Voice's page is open while Voice is updated, it signs you out and loads the new version by itself. After updating to 1.1.2, refresh the page one last time with Ctrl + F5 if it was open.
+- **The page updates itself:** if Voice's page is open while Voice is updated, it signs you out and loads the new version. After updating to 1.1.2, refresh the page one last time with Ctrl + F5 if it was open.
 - **Speaker settings:** "Face Status" and "Face Trial" are gone from Diagnostics.
-- Fixed: "Cancel the 5 minute timer" or "Pause the timer named pizza" could say there is no such timer while it was running.
-- Fixed: Stopping a timer that rings never stops another one that is still running.
-- Fixed: "Turn off all the lights" leaves plugs for things like a freezer or a pump on, even with "light" in the name.
+- Fixed: canceling or pausing a timer by its length or name could say there is no such timer.
+- Fixed: stopping a timer that rings never stops another one that is still running.
+- Fixed: "Turn off all the lights" leaves plugs for things like a freezer or a pump on.
 
-Voice is now also checked against test sentences from the Home Assistant Intents project (CC BY 4.0).
+Credit: uses material from the Home Assistant Intents project (CC BY 4.0).
 
 ## 1.1.1 · Dec 24, 2026
 
-- **Fixed: "Speech to text stuck, restart Voice".** A bug in the speech engine could make Voice stop hearing everyone
-  until it was restarted, more often in homes with many device and room names. Voice now uses a newer engine without that
-  bug. It is also less likely to hear a room name in plain noise. Its spoken voices may sound very slightly different.
+- **Fixed: "Speech to text stuck, restart Voice".** Voice could stop hearing everyone until it was restarted.
+- **Improved listening.** The spoken voices may sound very slightly different.
 - **Heaters and air conditioners just turn on.** Voice no longer asks "Are you sure?" first, and you can also turn them on
   by typing. The same goes for any other switch you marked to ask for the PIN in Skypane. Want a question for one of them?
   Set it to **Ask first** on the **Devices** page. Locks, doors, garages, gates and valves are as careful as before.
 - **You choose if Voice asks before it changes the house mode** (Hubitat connected directly to Voice). The switch is on
-  the **Safety** page, under unlocking and opening. Leaving an away mode still follows the unlocking rules and always
-  asks, and so does a mode change while the alarm is set.
+  the **Safety** page. Leaving an away mode still follows the unlocking rules and always asks, and so does a mode change
+  while the alarm is set.
 
 ## 1.1.0 · Dec 24, 2026
 
@@ -73,75 +71,70 @@ Voice is now also checked against test sentences from the Home Assistant Intents
 
 ## 1.0.12 · Dec 24, 2026
 
-- **Cancel or change an alarm with the time at the end too:** "Cancel the alarm for 7:01 PM" or "Change my alarm at 7 to
-  7:30". "Cancel the alarm I just set" works for 10 minutes on the same speaker.
+- **Improved:** Voice understands more ways to cancel or change an alarm, such as "Change my alarm at 7 to 7:30" or
+  "Cancel the alarm I just set".
 - **A repeating alarm is safe when you name one day.** "Cancel my alarm in the morning" skips the next morning only.
-  "Cancel my alarm on Mondays" leaves a weekday alarm alone and tells you how to skip a day.
-- **"Change tomorrow's alarm to 8"** no longer moves every day of a repeating alarm.
+  "Cancel my alarm on Mondays" does not change a weekday alarm; Voice tells you how to skip a day.
 - **Cancelling an alarm by its time or name while it rings** ends that ring only. It stays on for its other days.
-- **"Cancel my evening alarm"** no longer picks a morning alarm.
+- Fixed: "Change tomorrow's alarm to 8" moved every day of a repeating alarm.
+- Fixed: "Cancel my evening alarm" could pick a morning alarm.
 
 ## 1.0.11 · Dec 24, 2026
 
-- **Setting an alarm works with more ways of saying it,** such as "Set an alarm for four o'eight PM", "Wake me up Monday
-  at 7" and "Set an alarm for 7 AM and repeat it every day".
-- **If you leave out the time,** or Voice can't make it out, it asks and listens. It remembers the day you already said.
-- **An alarm and something else in one sentence** works: "Turn off the lights and wake me up at 7 AM".
-- **When you ask for an alarm,** the AI can no longer say one is set when it isn't, or start a timer in its place.
-- **"Cancel" ends a ringing alarm or timer right away,** also in its first seconds.
+- **Improved:** Voice understands more ways to set an alarm, also together with something else: "Turn off the lights and
+  wake me up at 7 AM".
+- **If you leave out the time,** or Voice can't make it out, it asks and listens.
+- **"Cancel" ends a ringing alarm or timer right away.**
+- Fixed: Voice could say an alarm was set when it wasn't, or start a timer in its place.
 - **Not possible yet:** one alarm for two separate days ("Monday and Friday"). Voice sets nothing and tells you.
 
 ## 1.0.10 · Dec 22, 2026
 
-- A speaker that still has an old encryption key now tells you how to remove it on an Echo Show or Echo Spot.
+- Clearer help when an Echo Show or Echo Spot still has an old encryption key that must be removed.
 
 ## 1.0.9 · Dec 22, 2026
 
 - **A timer goes off only on the device you asked,** unless you name another one or say "everywhere".
 - **Ask how long is left on a timer** and you hear hours, minutes and seconds.
-- **"Set a 10-minute timer"** now works right away, without the AI.
+- **Improved:** "Set a 10-minute timer" now works right away, without the AI.
 - **Your local AI can answer questions and tell stories.** If you also use a cloud AI, choose which one answers on the
   Cloud AI page.
-- **One Test for each AI model.** It runs on a practice copy of your home, so nothing real is switched. It also scores
-  questions and stories. "Test with my house" is gone.
+- **One Test for each AI model.** Nothing real is switched. "Test with my house" is gone.
 - **What is shared:** while sharing is on, the scores of this test are shared as before, with your hardware details,
   never your devices, rooms or names. Voice shows its updated notice before it sends a new result.
 - **Find the best model** can test every model you've downloaded, or download and test all the options for your machine.
   You can stop and continue later.
 - **Delete failed models** lists the models that did badly, so you can free up space.
 - After the update, models show as not tested until you test them again.
-- **If a long answer doesn't fit,** only the end is left out. Before, the whole answer was dropped.
+- Fixed: an answer that was too long was dropped. Now only the end is left out.
 
 ## 1.0.8 · Dec 21, 2026
 
 - **Nicknames you teach by voice** are now remembered after a restart. The Safety page lists them, says why one isn't
   used, and lets you remove them.
-- **Saving the Safety page while your house isn't answering** no longer loses the locks and doors you picked. Names
-  your house no longer has are shown so you can untick them.
-- **If a saved file is damaged,** Voice now tells you what happened and what to do. Settings come back from the last
-  good copy, with unlocking by voice off until you turn it on again.
-- **If Voice can't read its saved keys or login,** it asks for a restart and never replaces them.
-- **The Connect page** explains why a call from the Skypane app was refused, for example when the clocks are too far
-  apart.
-- **Guest mode:** a limited speaker is told no right away for devices that aren't on the guest list, and the AI only
-  hears about the guest list's devices. The Speakers page shows which speakers are limited.
+- **Fixed: saving the Safety page while your house isn't answering** could lose the locks and doors you picked.
+- **If a saved file is damaged,** Voice now tells you what happened and what to do. Unlocking by voice then stays off
+  until you turn it on again.
+- **If Voice can't read its saved keys or login,** it asks for a restart.
+- **The Connect page** explains why a call from the Skypane app was refused, for example when the clocks of the
+  two are too far apart.
+- **Guest mode:** a limited speaker says no right away to devices that aren't on the guest list. The Speakers page shows
+  which speakers are limited.
 - **After adding an Echo Show,** Voice tells you the wake word it starts with.
 
 ## 1.0.7 · Dec 21, 2026
 
 - **Changed: AI model test results are now shared automatically.** Press Test or Find the best model, and if the model
-  is on Skypane's list, its scores are sent when the test ends. There is no Share button and no second run any more.
+  is on Skypane's list, its scores are sent when the test ends. There is no Share button any more.
 - Voice shows a notice about this first, and sends nothing before you've seen it. You can turn sharing off on the
   notice, or any time on the Local AI page. If you had turned sharing off before, it stays off.
 - What is sent: your graphics card, processor type, memory size, software versions, the models with their settings and
   scores, the time, and a random ID. Never names, rooms, your smart home devices or anything you say. Shared results
   are public and can't be taken back.
-- Each model shows whether its result was shared, or is waiting to be sent. If the results server can't be reached,
-  Voice tries again for up to 7 days.
-- Test always uses a made-up house, so scores can be compared. Test with my house is a separate button, and that result
-  is never shared.
-- Fixed: a model that crashed during a test was given a score. The test now says it failed, with no score, and nothing
-  is sent.
+- Each model shows whether its result was shared, or is waiting to be sent. If it can't be sent, Voice tries again for
+  up to 7 days.
+- Test with my house is a separate button, and that result is never shared.
+- Fixed: a model that crashed during a test was given a score. The test now says it failed, and nothing is sent.
 - Fixed: the AI model you use now comes back reliably after a test.
 
 ## 1.0.6 · Dec 21, 2026
@@ -161,43 +154,34 @@ Voice is now also checked against test sentences from the Home Assistant Intents
 
 ## 1.0.4 · Dec 20, 2026
 
-- Fixed: when Skypane Voice and Skypane Manager run as two Dockers on the same server, using the server's address
-  with different ports, phone chat, the AI status card and tablet app updates now work. Before, Voice refused the
-  Manager's calls in that setup.
-- New: in that setup the Connect page says "Skypane Manager runs on this same machine" and explains what it means.
-  Every call from the Manager still needs the secret key the two share.
-- Tip: to keep it stricter, give Skypane Manager its own address on your network (on Unraid: Custom: br0 with a fixed
-  IP). The notice then goes away by itself.
+- Fixed: phone chat, the AI status card and tablet app updates now work when Skypane Voice and Skypane Manager run on the
+  same server.
+- New: in that setup the Connect page shows a notice and explains what it means.
+- Tip: to keep it stricter, give Skypane Manager its own address on your network. The notice then goes away by itself.
 
 ## 1.0.3 · Dec 20, 2026
 
-- A "yes" that speech-to-text writes with a question mark ("Yes, unlock it?") now counts. A reply that asks something
-  back still refuses.
-- Routine steps that unlock, open a door, gate or garage, or disarm need an "I understand the danger" tick before the
-  routine can be saved. Routines saved earlier keep running as they are, and the Safety page lists every routine with
-  such a step.
+- Improved: Voice recognizes a clear "yes" more often when it asks before unlocking.
+- Routine steps that unlock, open a door, gate or garage, or disarm now need you to accept the danger before the routine
+  can be saved. Routines saved earlier keep running as they are, and the Safety page lists every routine with such a
+  step.
 - Away modes are tick boxes for Skypane houses too, like Hubitat.
-- If Voice can't read its settings file, changes it makes on its own now say "Done, but not saved" instead of failing
-  quietly.
-- The Add Echo Show page says plainly that Skypane Satellite 0.7.x pairs with its own key.
-- Echo setup kit: the Echo Spot now installs Skypane's own Spot build, checks its checksum, and asks you to confirm a
-  clean install first. The guide's Voice screenshots show the key-based Add.
+- If a change can't be saved, Voice now says "Done, but not saved" instead of failing quietly.
+- Clearer help for adding an Echo Show.
+- Echo setup kit: the Echo Spot now installs Skypane's own Spot build, and asks you to confirm a clean install first.
 
 ## 1.0.2 · Dec 20, 2026
 
-- Every page now loads its saved settings, however you open it. Safety and Cloud AI keep Save off until the settings
-  have loaded, and show a Try again notice if loading fails.
-- Damaged settings and key files are now kept aside, never written over. Voice runs on safe defaults and the
-  Dashboard says so until you save the Safety page.
-- Speakers Voice can't use are kept and listed on the Speakers page with a Remove button.
-- Stricter "yes" before unlocking, opening or disarming: a reply that asks something back, or "sure" in the middle of
-  a sentence, no longer counts.
-- Voice checks a door or lock again before acting, so it never sends a second "open" to a door that is already open
-  or moving.
+- Fixed: every page now loads its saved settings, however you open it, and tells you if loading fails.
+- If settings or key files are damaged, Voice keeps them, runs on safe defaults and says so on the Dashboard until you
+  save the Safety page.
+- Speakers Voice can't use are listed on the Speakers page with a Remove button.
+- Stricter check of your "yes" before unlocking, opening or disarming.
+- Improved: safer handling of a door that is already open or moving.
 - The Safety page checks your away modes against your house's real modes, and says plainly that routines skip its
   rules.
 - Getting started now says to use your speaker's own wake word (most start with "Okay Nabu").
-- The Echo setup guides now add each Echo with its own key, and list FreeKiosk as the optional alternative.
+- Updated Echo setup guides, with FreeKiosk as the optional alternative.
 
 ## 1.0.1 · Dec 20, 2026
 
@@ -214,25 +198,25 @@ Voice is now also checked against test sentences from the Home Assistant Intents
 
 - **Released to testers.**
 - Speech start-up is more reliable, and the "speech is stuck" notice is clearer.
-- Models from the catalog are checked again, to make sure they are complete and genuine, before you use or test them.
+- Models from the catalog are checked again before you use or test them, to make sure they are complete and genuine.
 - Sharing your local AI test results is simpler: one Share switch. (Not fully live yet.)
-- Updated the local AI engine, which fixes a big slowdown on NVIDIA, AMD and Intel graphics.
-- Echo Spot: the mute button step no longer needs extra access on the device. Setup guides are linked from Voice.
+- Fixed: a big slowdown of the local AI on NVIDIA, AMD and Intel graphics.
+- Echo Spot: the mute button is easier to set up. Setup guides are linked from Voice.
 - Adding time to a timer now tells you how much time is left.
 - Rename a timer by voice (Voice's own timers for now; Skypane timers will follow).
-- Voice checks in with Skypane Satellite tablets more often. Includes Skypane Satellite 0.7.1.
+- Improved the link with Skypane Satellite tablets. Includes Skypane Satellite 0.7.1.
 - "Set up again" for a speaker that was reset.
-- Better logging when a speaker hears nothing.
+- Easier troubleshooting when a speaker hears nothing.
 
 ## dev.100 · Dec 19, 2026
 
 - More speech recognition models to choose from.
-- Speech recognition can run separately from the local AI, so both stay fast.
+- Improved: speech recognition and the local AI both stay fast.
 - First step toward sharing local AI test results.
 
 ## dev.99 · Dec 19, 2026
 
-- Updated the local AI engine.
+- Improved the local AI.
 
 ## dev.98 · Dec 19, 2026
 
@@ -290,7 +274,7 @@ Voice is now also checked against test sentences from the Home Assistant Intents
 
 ## dev.83 – dev.84 · Dec 15, 2026
 
-- More ways of saying alarms are understood, even when misheard.
+- Improved: Voice understands more ways to ask for alarms.
 
 ## dev.82 · Dec 15, 2026
 
@@ -333,7 +317,7 @@ Voice is now also checked against test sentences from the Home Assistant Intents
 
 ## dev.73 · Dec 11, 2026
 
-- Commands said during the wake chime are no longer lost.
+- Fixed: commands said right after the wake word could be lost.
 
 ## dev.72 · Dec 11, 2026
 
@@ -385,12 +369,12 @@ Voice is now also checked against test sentences from the Home Assistant Intents
 
 ## dev.58 · Dec 8, 2026
 
-- If speech recognition gets stuck, Voice shows a notice so you can restart it, then uses a simpler mode for a day.
+- If speech recognition gets stuck, Voice shows a notice so you can restart it.
 
 ## dev.57 · Dec 4, 2026
 
-- Speech recognition on the graphics card.
-- A list of words Voice should expect to hear.
+- Speech recognition can use the graphics card.
+- Add your own words, so Voice hears them better.
 - A way to test speech recognition with a recorded clip.
 
 ## dev.56 · Dec 3, 2026
@@ -424,10 +408,10 @@ Voice is now also checked against test sentences from the Home Assistant Intents
 
 ## dev.33 – dev.47 · Nov 26 – 29, 2026 (grouped)
 
-- **dev.46 – dev.47:** Whisper mode tuning and a whisper sensitivity setting.
+- **dev.46 – dev.47:** Improved whisper mode, with a whisper sensitivity setting.
 - **dev.39 – dev.44:** Whisper mode: whisper a command and the answer comes back quieter.
-- **dev.37:** Better at telling your voice from a TV in the room.
-- **dev.36:** Listens for speech right after the wake word.
+- **dev.37:** Improved listening with a TV in the room.
+- **dev.36:** Improved listening right after the wake word.
 - **dev.34 – dev.35:** Messages to the Skypane phone app, timers and lists through Skypane, asking which timer to
   cancel when there's more than one, and fixes.
 - **dev.33:** Fixes for Echo Shows running our earlier voice app (a repeated reminder on screen).

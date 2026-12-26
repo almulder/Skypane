@@ -7,13 +7,14 @@
 > The Skypane API it uses is in beta.
 
 **Skypane Voice** adds private voice control to Skypane. It's a separate install (one Docker container) that connects
-to your home only through Skypane (plus any cloud AI you choose to turn on), so it controls your Hubitat devices with
-no Home Assistant and no extra hub.
+to your home through Skypane, or directly to a Hubitat hub, so it controls your Hubitat devices with no Home Assistant
+and no extra hub. A cloud AI is used only if you turn one on.
 
 **Version:** 1.1.4 (Dec 25, 2026), a test version. 1.0.0 went to testers on Dec 20, 2026, after 100 development builds (0.3.0-dev.1 to dev.100) plus
 earlier 0.1 and 0.2 work.
 
-- **[FEATURES.md](FEATURES.md):** the full list of what Voice can do.
+- [HIGHLIGHTS.md](HIGHLIGHTS.md): what Voice does, on one page
+- **[FEATURES.md](FEATURES.md):** a longer list of what Voice can do.
 - **[CHANGELOG.md](CHANGELOG.md):** every build in plain words, newest first.
 
 ## What it does
@@ -24,10 +25,10 @@ earlier 0.1 and 0.2 work.
   repeating ones ("every weekday"), and snooze them. Spoken alarms are real Skypane alarms, so they show up on your
   Skypane panels too.
 - **Lists.** Add to your lists and send a list to the Skypane phone app.
-- **Weather and calendar.** Ask about the weather and what's coming up.
+- **Weather and calendar.** Ask about the weather and what's coming up (with an AI turned on).
 - **Teach it your words.** Tell Voice what you call a device, for example "pot lights means the kitchen recessed
   lights".
-- **Announcements.** Your hub can speak through your speakers in Voice's voice.
+- **Announcements.** In a home linked directly to Hubitat, your hub can speak its announcements in Voice's voice.
 - **Pick a voice.** Choose from many free voices.
 - **Keep talking.** After an answer, the speaker keeps listening for a moment so you can follow up without saying the
   wake word again. You can also chat with Voice from the Skypane phone app.
@@ -84,9 +85,10 @@ Voice has three ways to answer. You choose which ones to use.
 
 - **Basic AI (instant, free).** Built in. It handles everyday commands right away on your own machine, with no
   internet needed.
-- **Local AI (optional).** A smarter brain that runs on your own machine: no cloud, nothing leaves your house. Voice
-  checks your hardware, suggests models that fit, and can test a model against your own house before you use it. It
-  works with NVIDIA, AMD and Intel graphics, or on the processor alone.
+- **Local AI (optional).** A smarter brain that runs on your own machine: no cloud, and what you say to it stays in
+  your house. Voice suggests models that fit your hardware and can test a model safely before you use it. It works with
+  NVIDIA, AMD and Intel graphics, or on the processor alone. Test results are shared publicly with your hardware
+  details, never your devices or words. You see a notice first and can turn sharing off.
 - **Cloud AI (optional, paid).** Claude, ChatGPT or another compatible service, using your own account. You set a
   monthly limit, and Voice stops when your balance runs out.
 
@@ -98,23 +100,25 @@ Voice has three ways to answer. You choose which ones to use.
 
 A separate switch decides whether your lists, timers and calendar may go to the cloud.
 
-Speech is turned into text and back into speech on your own machine.
+What your speakers hear is turned into text, and answers into speech, on your own machine. The phone app uses the
+phone's own speech to text.
 
 ## Voice safety
 
 - **Unlocking and opening by voice are off by default.** When you turn them on, you choose which locks, doors and
-  speakers are allowed. When you ask directly, Voice always asks "Are you sure?" and needs a clear spoken yes. It never unlocks while you're
-  away, and there are limits on how often it can unlock.
-- **When you just ask, unlocks, opens and leaving an away mode always need a spoken yes.** If Voice isn't sure what it heard,
-  it asks.
-- **Routines.** Routines you build yourself run their steps without asking. Use the Devices page to choose which locks
-  and doors a routine may touch.
+  speakers are allowed, and Voice asks "Are you sure?" when you ask for one. It needs a clear yes; say
+  what you want along with it.
+- **Answer out loud.** A whispered answer to "Are you sure?" may not count. That question is always asked at normal
+  volume.
+- **Never from away.** When you ask, Voice doesn't unlock or open doors while you're away, and that includes the phone
+  app. At home, unlocking by voice from the app is off by default too. Away from home the app never disarms the
+  alarm either. For devices that need a PIN, your phone must have a screen lock set.
+- **Routines run without asking.** Routines you build yourself skip the rules above, also for steps that unlock or
+  open. Use the Devices page to choose which locks and doors a routine may touch. From the phone app, routines run only
+  at home, and steps that need a yes are skipped.
 - **The alarm system.** In a Skypane home, the alarm is never disarmed by voice, including Voice in the phone app.
-- **Voice in the phone app.** Away from home it never unlocks, opens or disarms. At home, unlocking by voice from the
-  app is off by default. For devices that need a PIN, the phone app asks for your PIN and your phone must have a screen lock set.
-- **Whisper mode** can't answer "Are you sure?". That question is always played at normal volume.
-- **Your settings are protected.** Cloud keys and passwords are stored encrypted. The owner pages are meant for your
-  home network only; don't open them to the internet.
+- **Keep the owner pages off the internet.** They are meant for your home network only. Cloud keys and passwords are
+  stored encrypted.
 
 ## Joining Skypane
 
