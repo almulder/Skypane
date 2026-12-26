@@ -2,6 +2,12 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.130 · Dec 25, 2026
+- **Fixed: an alert that gets worse now reaches your phones again.** When a Hubitat rule raised an alert that was still
+  up to a higher level, the panels showed and sounded it, but the phones got nothing new. Now it goes to the phones
+  again, at once. Repeats at the same or a lower level stay quiet, and an alert that keeps jumping up and down rings the
+  phones at most once every 5 minutes for a level they already got.
+
 ## 3.1.129 · Dec 25, 2026
 - **Fixed: a panel now always shows your page the way you built it.** On an upright screen 600 pixels wide or less, such
   as a small tablet, the panel put the cards one under another, in a different order than the Manager showed. That
