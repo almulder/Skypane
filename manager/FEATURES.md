@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.130 (December 25, 2026).
+Everything Skypane Manager can do as of version 3.1.131 (December 25, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -413,6 +413,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Live location links** - See the links a phone shared and stop one at once.
 - **Map icon** - Pick the icon shown while driving and walking, a color, initials or your own picture.
 - **Notifications** - A switch per kind of push for each person: Skypane alerts from a level you pick, family, Voice, Hubitat, cards and plugins, and Skypane itself; life-safety pushes are always on. A phone gets pushes only while "Away from home" is on for it.
+- **Finish a notice from the phone** - A button on the notification marks a trash reminder as taken out, or dismisses an alert of level 1 to 3 or a Voice notice, on every panel and on the other phones (needs a newer Skypane app).
 - **Quiet hours for phones** - Between two times, pushes below level 4 arrive silently; level 5 always rings.
 - **Recent pushes** - A 30-day log of every push with its level, sender, text and how it went, plus "Send a test push".
 - **One push per message** - When Hubitat and Skypane send the same text within seconds, the phone gets it once.

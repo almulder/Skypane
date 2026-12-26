@@ -2,6 +2,16 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.131 · Dec 25, 2026
+- **Finish a notice right from your phone.** A trash reminder can be marked **Taken out**, and an alert of level 1 to 3 or
+  a notice from Skypane Voice can be dismissed, with a button on the phone's notification. It does what the button on a
+  panel does, on every panel, and the notice comes down on the other phones too. It needs a newer Skypane app; until
+  then your phones work as before.
+- **Alerts of level 4 and 5 have no such button.** And a tap never clears an alert that got worse or changed in the
+  meantime: the phone shows the new text first.
+- **A louder alert now replaces the quieter one** on the phone instead of standing next to it.
+- **The Timeline says who finished a notice** from which phone.
+
 ## 3.1.130 · Dec 25, 2026
 - **Fixed: an alert that gets worse now reaches your phones again.** When a Hubitat rule raised an alert that was still
   up to a higher level, the panels showed and sounded it, but the phones got nothing new. Now it goes to the phones
