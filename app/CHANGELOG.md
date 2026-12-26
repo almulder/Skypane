@@ -35,6 +35,13 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.42.0 · Dec 26, 2026
+
+- **Choose when the app asks for your PIN or fingerprint.** Settings › Security › When to ask now also has "Once per phone unlock" and "Don't ask", next to Always ask and 30 seconds to 10 minutes. "Don't ask" needs your PIN first, so nobody holding your open phone can simply turn the lock off.
+- **All Voice settings in one place.** The new Settings › Voice page has Voice chat, voice replies, conversation, the floating mic, the home screen widget and when it asks, and Voice's notifications and sound.
+- **Voice chat shows what you said through the widget.** Those messages now say "widget" instead of "floating mic".
+- **Ready for reminders by voice.** Reminders have their own switch under Notifications and on the Voice page. They start when Skypane and Skypane Voice have them too.
+
 ## 0.41.0 · Dec 25, 2026
 
 - **Finish a panel's reminder from your phone.** A trash reminder's notification now has the same button as the panel

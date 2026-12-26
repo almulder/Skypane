@@ -2,7 +2,7 @@
 
 [Back to the app page](README.md)
 
-What the Skypane app can do as of version 0.41.0 (December 2026).
+What the Skypane app can do as of version 0.42.0 (December 2026).
 
 The Skypane app is the Android phone app for a Skypane home, the self-hosted dashboard system built around a Hubitat hub. It puts your dashboards, devices, shared lists and alerts on your phone, and gives your family a private location map, trip history and help alerts whose data is kept on your own Skypane at home instead of someone else's cloud. Where a feature needs extra setup or is still in testing, this page says so.
 
@@ -205,7 +205,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
 
 Voice needs a Skypane Voice server in your home, and an admin has to switch it on for you.
 
-- **Home screen mic widget** - Tap a mic on your phone's home screen and speak; Voice answers without opening the app. Add it from Settings > Display > Voice. Choose how often it asks who you are in Settings > Security > Home screen mic; it never works while the phone is locked.
+- **Home screen mic widget** - Tap a mic on your phone's home screen and speak; Voice answers without opening the app. Add it and choose how often it asks who you are in Settings > Voice; it never works while the phone is locked.
 - **Voice chat** - A message thread with Voice: type, or tap the microphone and talk.
 - **Voice replies** - A switch that has Voice speak its answers out loud.
 - **Conversation** - Hands-free back and forth, with Voice replies on: Voice listens again after each answer, you can tap to interrupt, and it ends when you say "stop" or "that's all", go quiet, or leave it running untouched for a long run of answers. Switch it on in Voice chat or hold the microphone.
@@ -219,7 +219,7 @@ Voice needs a Skypane Voice server in your home, and an admin has to switch it o
 
 - **App lock** - Skypane opens with your 4-digit PIN, whichever way you come into the app.
 - **Biometrics** - Unlock with your fingerprint or face instead, if Android rates your phone's as strong; your PIN always works too.
-- **Lock after** - Choose when the app locks again: Always, after 30 seconds, 1, 2, 5 or 10 minutes away, or Never (only when the app starts again). Coming back within 2 minutes from something Skypane opened for you, such as a maps app or a share, does not ask again.
+- **When to ask** - Choose when the app asks again: Always, after 30 seconds, 1, 2, 5 or 10 minutes away, once per phone unlock, or Don't ask (which needs your PIN first). Coming back within 2 minutes from something Skypane opened for you, such as a maps app or a share, does not ask again.
 - **Wrong-PIN wait** - After too many wrong PINs the app makes you wait, longer each time.
 - **Change PIN** - Confirm it is you, then enter the new PIN twice.
 - **Forgot PIN?** - An admin presses Reset app PIN for your phone in the Skypane Manager, you tap Check now, and choose a new PIN.
