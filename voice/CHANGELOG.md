@@ -16,6 +16,8 @@ had only small fixes.
 
 - **Unlock a door by voice** in a home that uses Skypane Manager. It's off until you turn it on and choose the locks and speakers on the **Safety** page. Voice asks "Are you sure?" and needs a full answer such as "Yes, unlock it". It never works from a phone that's away from home.
 - **Before you update, check the Safety page.** Locks you ticked there earlier had no effect until now. From this version they can be unlocked by voice.
+- **Check your routines too.** A routine you built with an unlock step runs it without asking, even when unlocking by voice is
+  off. The Safety page lists these routines. To stop them, set the lock's **Unlock** to **Off** on the Devices page.
 - **Fixed: "Send the list to my phone" could take several tries.** If you have more than one list, Voice asks which one, and its name is enough.
 - **Answer any question Voice asks,** also one from your cloud AI. "Yes", "no" or a few words are enough.
 - **If you use a cloud AI only when you ask for it:** a short answer to its own question goes to it too.
