@@ -2,6 +2,16 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.132 · Dec 26, 2026
+- **Reminders by voice, the panels' part.** When a reminder is due, every panel shows a quiet note until someone taps
+  **Done** on any of them. A reminder no speaker could say shows as **Missed reminder**, with one short tone (never in
+  quiet hours). It needs a newer Skypane Voice; until then nothing changes.
+- **A reminder can go to a phone.** It rings in quiet hours too, unless that person has level 4 silent then. Each person
+  has a **Reminders** switch.
+- **Panels set to a higher "Lowest level shown" still show reminders.** Guest pages and phones never show the notes, and
+  a reminder doesn't wake a dark screen.
+- **Guest mode has a new tick**, "Set and read reminders", off until you turn it on.
+
 ## 3.1.131 · Dec 25, 2026
 - **Finish a notice right from your phone.** A trash reminder can be marked **Taken out**, and an alert of level 1 to 3 or
   a notice from Skypane Voice can be dismissed, with a button on the phone's notification. It does what the button on a
