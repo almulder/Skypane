@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.132 (December 26, 2026).
+Everything Skypane Manager can do as of version 3.1.133 (December 26, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -299,6 +299,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Full-screen alerts** - Levels 4 and 5 fill the screen with the level, a heading and the message, are spoken, and sound until dismissed; "Dismiss - we're on it" asks the panel PIN and clears the alert on every panel.
 - **Silence** - When the admin allows "Silence without the PIN", Silence stops the sound on that panel for 5 minutes while the alert stays up.
 - **Notes** - Levels 1 to 3 show as a note above the room bar with an x; level 3 plays a gentle sound, level 1 a short tone, level 2 is silent.
+- **Wrong panel names caught** - An alert that names only panels that don't exist goes to every panel and phone, and the Manager shows which name is wrong.
 - **How long an alert stays** - Levels 1 and 2 go after 60 seconds and levels 3 to 5 stay until dismissed, unless the rule sets its own time.
 - **One in front, the rest wait** - The most serious alert shows first; the others wait in the Notifications list, reached from a button on Home or the bell on the bar, with "Dismiss all".
 - **Where a dismissal counts** - Levels 3 to 5 clear on every panel, levels 1 and 2 on that panel only, and Hubitat hears every dismissal.

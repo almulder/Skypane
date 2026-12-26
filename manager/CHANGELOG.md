@@ -2,6 +2,16 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.133 · Dec 26, 2026
+- **Fixed: an alert with a misspelled panel name is no longer lost.** When a Hubitat rule named only panels that don't
+  exist, its alert showed nowhere, even a smoke alarm. Now it goes to every panel and phone.
+- **The Manager tells you which name is wrong,** on the Overview and under Health, also when just one of several names is
+  wrong. Speech, a camera or a volume sent only to a wrong name still goes nowhere, but now you're told.
+- **Chats from the app's home screen widget** say "widget" on the Voice page.
+- **Many outdated words fixed** in the Manager, its Help and the setup guides.
+- **Smaller fixes:** a saved guest Wi-Fi password is hidden until you press **Show**, the time of an alert is no longer
+  cut off on the Overview, and a switch that did nothing is gone.
+
 ## 3.1.132 · Dec 26, 2026
 - **Reminders by voice, the panels' part.** When a reminder is due, every panel shows a quiet note until someone taps
   **Done** on any of them. A reminder no speaker could say shows as **Missed reminder**, with one short tone (never in
