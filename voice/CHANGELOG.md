@@ -14,9 +14,9 @@ had only small fixes.
 
 ## 1.1.5 · Dec 26, 2026
 
-- **Fixed: a plain "Yes" was refused.** When Voice asks "Are you sure?" about locking a door or switching something, "Yes" is now enough. Unlocking, opening, turning off the alarm, and changing the house or guest mode still need more, such as "Yes, unlock it", and Voice tells you so.
+- **Fixed: a plain "Yes" was refused.** When Voice asks "Are you sure?" about locking a door or switching something, "Yes" is now enough. Unlocking, opening and changing guest mode still need more, such as "Yes, unlock it", and Voice tells you so. So do turning off the alarm and changing the house mode, which work only in a home linked directly to a Hubitat hub.
 - **Fixed: new installs couldn't download speech.**
-- **Lists:** say several items in one sentence, take items off, and let Voice make a list that isn't there yet.
+- **Lists:** say several items in one sentence, and take items off. In a home linked directly to a Hubitat hub, Voice can also make a list that isn't there yet.
 - **Timers and alarms:** more ways to ask, and "Cancel that" right after setting one.
 - **Two requests in one sentence** work more often, and Voice tells you if it left one out.
 - **"Cancel" stops Voice** right away.

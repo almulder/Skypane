@@ -271,7 +271,7 @@ These rules cover what people ask for by voice or in the app. Routines you build
 - **Allow unlocking and opening by voice** - The main switch, off by default; while it is off a spoken request never unlocks a lock or opens a garage door, gate, door, window or valve.
 - **Only what you tick** - "Locks that may be unlocked" and "Garage doors, gates, doors, windows and valves that may be opened" list the only devices voice may unlock or open.
 - **Speakers that may do it** - Only the speakers you tick may be asked to unlock or open.
-- **"Are you sure?"** - A plain "yes" is enough for locking and switching; for unlocking, opening, turning off the alarm and changing the house or guest mode, say what you want along with it, such as "Yes, unlock it".
+- **"Are you sure?"** - A plain "yes" is enough for locking and switching; for unlocking, opening and changing guest mode, say what you want along with it, such as "Yes, unlock it". The same goes for turning off the alarm and changing the house mode, which work only in a home linked directly to a Hubitat hub.
 - **At most, per hour** - A limit you can change on how often voice may unlock or open; the Safety page shows the number.
 - **Away modes** - Choose the house modes that count as away; a spoken request never unlocks or opens in them.
 - **Careful listening** - If Voice isn't sure it heard you right, it asks you to say it again before it unlocks or opens anything.
