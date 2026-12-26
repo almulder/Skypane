@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do as of version 1.1.5 (December 26, 2026).
+What Skypane Voice can do as of version 1.1.6 (December 26, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane or directly, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -185,7 +185,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 
 - **Add to a list** - "Add milk to the shopping list" adds it, with an amount if you say one ("a dozen eggs").
 - **Hear or tick off a list** - Reading a list out or ticking an item off is done by the Local or Cloud AI.
-- **Send a list to the phone** - "Send the shopping list to my phone" sends it to the phones picked under "Send lists to" in Skypane Manager (in a home linked directly to Hubitat, the phones picked on the hub), or only to your own phone when you ask from the app.
+- **Send a list to the phone** - "Send the shopping list to my phone" sends it to the phones picked under "Send lists to" in Skypane Manager (in a home linked directly to Hubitat, the phones picked on the hub), or only to your own phone when you ask from the app. With several lists, Voice asks which one.
 - **Skypane's lists** - In a Skypane home Voice uses the household lists kept in Skypane, where new lists are made.
 - **Voice's own lists** - In a home linked directly to Hubitat, Voice keeps the lists itself: say "make a garden list", or use the Lists page (New list, add items with a quantity, tick, Clear ticked, Send to phones, Rename list, Delete list).
 - **Weather** - Ask about the weather and your Local or Cloud AI answers from Skypane's forecast, or from the weather source you picked on the Connect page.
@@ -198,6 +198,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Local AI (optional)** - A smarter brain on your own machine for requests Basic AI doesn't handle.
 - **Cloud AI (optional, paid)** - Harder requests can go to the cloud service you chose, if you allow it.
 - **General questions and chat** - Questions that are not about the house, stories, poems and jokes are answered by your Local AI or your Cloud AI; with both, you choose which one on the Cloud AI page.
+- **Answer any question** - When Voice asks you something, "yes", "no", a name or a few words are enough.
 - **Ask for the cloud** - Start with "Ask Claude ..." or "Ask ChatGPT ..." to send one question to the cloud, or "think hard ..." to use its stronger model.
 - **Honest answers** - Voice is built not to say it did something when it didn't.
 - **Protected from outside text** - Voice is built so that words in a calendar, a list or a name can't make it unlock, open or disarm anything. After reading one out, it may ask you to say an unlock request again.

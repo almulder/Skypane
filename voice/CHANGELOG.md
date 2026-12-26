@@ -12,6 +12,14 @@ had only small fixes.
 
 ---
 
+## 1.1.6 · Dec 26, 2026
+
+- **Unlock a door by voice** in a home that uses Skypane Manager. It's off until you turn it on and choose the locks and speakers on the **Safety** page. Voice asks "Are you sure?" and needs a full answer such as "Yes, unlock it". It never works from a phone that's away from home.
+- **Before you update, check the Safety page.** Locks you ticked there earlier had no effect until now. From this version they can be unlocked by voice.
+- **Fixed: "Send the list to my phone" could take several tries.** If you have more than one list, Voice asks which one, and its name is enough.
+- **Answer any question Voice asks,** also one from your cloud AI. "Yes", "no" or a few words are enough.
+- **If you use a cloud AI only when you ask for it:** a short answer to its own question goes to it too.
+
 ## 1.1.5 · Dec 26, 2026
 
 - **Fixed: a plain "Yes" was refused.** When Voice asks "Are you sure?" about locking a door or switching something, "Yes" is now enough. Unlocking, opening and changing guest mode still need more, such as "Yes, unlock it", and Voice tells you so. So do turning off the alarm and changing the house mode, which work only in a home linked directly to a Hubitat hub.
