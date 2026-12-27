@@ -12,6 +12,11 @@ had only small fixes.
 
 ---
 
+## 1.1.9 · Dec 27, 2026
+
+- **Voice keeps listening when it asks you something.** Now also when it says more after the question. Just answer, no wake word needed. Say "cancel" to end it.
+- **Set a reminder with the TV on.** Right after setting one, Voice still takes "no, 7 PM", "cancel that" and home commands, and ignores other talk in the room. For anything else, say the wake word first.
+
 ## 1.1.8 · Dec 27, 2026
 
 - **Reminders!** Say "remind me at 5 to call Mom", "remind me in 20 minutes to check the oven" or "remind me tomorrow morning to call the dentist". At that time every speaker in the room chimes and says it.

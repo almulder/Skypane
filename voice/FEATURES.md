@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do as of version 1.1.8 (December 27, 2026).
+What Skypane Voice can do as of version 1.1.9 (December 27, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane or directly, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -101,7 +101,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 ## Speaker settings
 
 - **Wake word** - Pick the wake word a speaker listens for from the ones it offers; most start with "Okay Nabu", some speakers can't change it from Voice, and Echo Dots set theirs in EchoMuse.
-- **Keep listening after answering** - The speaker can listen again for a few seconds after an answer, so you can follow up without the wake word.
+- **Keep listening after answering** - The speaker can listen again for a few seconds after an answer, so you can follow up without the wake word. When Voice asks you a question, it always listens for your answer.
 - **Say when it's thinking** - The speaker says a short notice such as "Let me think." when an answer takes a moment, with "Test the notice" to hear it.
 - **Quieter answer when I whisper (in testing)** - A whispered request gets a quieter answer, and you can adjust how quiet and how sensitive it is; quiet whispers may still be missed. Answer "Are you sure?" out loud, because a whispered answer may not count; that question is always asked at normal volume.
 - **The speaker's own controls** - Volume, mute, lights and other switches the speaker reports are shown in groups (Controls, Settings, Advanced for tinkerers, Diagnostics) while it is online.
