@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do as of version 1.1.6 (December 26, 2026).
+What Skypane Voice can do as of version 1.1.7 (December 26, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane or directly, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -199,6 +199,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Cloud AI (optional, paid)** - Harder requests can go to the cloud service you chose, if you allow it.
 - **General questions and chat** - Questions that are not about the house, stories, poems and jokes are answered by your Local AI or your Cloud AI; with both, you choose which one on the Cloud AI page.
 - **Answer any question** - When Voice asks you something, "yes", "no", a name or a few words are enough.
+- **About itself, and some fun** - Ask "Who created you?" or "What can you do?", flip a coin, roll the dice, or go looking for easter eggs.
 - **Ask for the cloud** - Start with "Ask Claude ..." or "Ask ChatGPT ..." to send one question to the cloud, or "think hard ..." to use its stronger model.
 - **Honest answers** - Voice is built not to say it did something when it didn't.
 - **Protected from outside text** - Voice is built so that words in a calendar, a list or a name can't make it unlock, open or disarm anything. After reading one out, it may ask you to say an unlock request again.

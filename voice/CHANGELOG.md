@@ -12,6 +12,12 @@ had only small fixes.
 
 ---
 
+## 1.1.7 · Dec 26, 2026
+
+- **Ask Voice about itself.** Try "Who created you?", "What is Skypane?", "What can you do?" or "Are you recording me?"
+- **Easter eggs!** We won't list them all, but you could start with "Open the pod bay doors."
+- **Quick games:** flip a coin, roll the dice, pick a number, or play rock, paper, scissors.
+
 ## 1.1.6 · Dec 26, 2026
 
 - **Unlock a door by voice** in a home that uses Skypane Manager. It's off until you turn it on and choose the locks and speakers on the **Safety** page. Voice asks "Are you sure?" and needs a full answer such as "Yes, unlock it". It never works from a phone that's away from home.
