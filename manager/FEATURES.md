@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.136 (December 27, 2026).
+Everything Skypane Manager can do as of version 3.1.137 (December 27, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -311,7 +311,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Crash banner** - A possible crash sensed by a family phone shows on the panels as a level 5 with who and when (needs the Skypane app).
 - **Camera pop-ups** - A Hubitat rule or the doorbell makes chosen panels show a camera or a saved view full screen for a set time.
 - **Skypane's own notices** - Panels say when the hub link or the Helper needs attention, and can show Skypane Voice's notices as a bar.
-- **Someone at a camera** - With Frigate, a camera can pop up on the panels you pick when it sees people or packages (cars and animals if you like), once until it's quiet again. Phones can get a notification from UniFi Protect and Frigate cameras, off until you turn it on for each person.
+- **Someone at a camera** - With Frigate, a camera can pop up on the panels you pick when it sees people or packages (cars and animals if you like), once until it's quiet again. Phones can get a notification from UniFi Protect and Frigate cameras: each person has their own picks, camera by camera, and everything is off at first.
 - **New device joined** - With UniFi Network, the panels you pick can show a small notice when a device the network has never seen joins it.
 - **Try it** - Send a made-up alert of any level to one panel; nothing reaches the hub.
 

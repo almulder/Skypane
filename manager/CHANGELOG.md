@@ -2,6 +2,13 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.137 · Dec 27, 2026
+- **Camera notifications: each person picks their own cameras.** Phones has a new tab for it: turn it on, then pick
+  people, packages, cars or animals for each camera you want. Everything is off at first, and a new camera stays off
+  until you pick it. UniFi Protect and Frigate cameras are in one list with a search box.
+- **Pick your cameras again after this update.** The earlier picks were for the whole house and don't carry over; until
+  you pick, no camera notifications are sent.
+
 ## 3.1.136 · Dec 27, 2026
 - **Reminders by voice show only where you asked.** Ask on the kitchen Echo, and only the kitchen panel shows the note,
   not every panel. If you ask on a speaker without a panel and nobody hears the reminder, every panel shows it, so it

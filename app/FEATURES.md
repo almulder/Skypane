@@ -106,7 +106,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
 - **Read and jump** - Tap a notification to read the whole message; one about a person, a list, Monitor or the driving summary then offers to open it.
 - **Unread counts** - A number on the bell and, where your phone's home screen shows one, on the app icon; choose whether lists and arrivals and departures are counted.
 - **In the notification shade** - Pull a notification open to read its full text. Skypane can have a newer notice replace the older one about the same thing, and family arrivals and departures are grouped together.
-- **Someone at a camera** - A notification with the camera's picture; a tap opens that camera live. For Frigate cameras (Skypane 3.1.134 or newer) and UniFi Protect cameras (3.1.135 or newer), and off until it is turned on for a person.
+- **Someone at a camera** - A notification with the camera's picture; a tap opens that camera live. For Frigate cameras (Skypane 3.1.134 or newer) and UniFi Protect cameras (3.1.135 or newer), and off until it is turned on for a person. From Skypane 3.1.137 on, each person's cameras are picked in the Manager: Phones → the phone → Camera notifications.
 - **Finish it from the phone** - A button on the notification, and in the list, marks a trash reminder as done or dismisses an alert of level 1 to 3 or a Voice notice, on every panel and on the other phones (needs Skypane 3.1.131 or newer).
 - **Kinds and levels** - Choose which kinds of notification you get, and from which of the five levels for Skypane alerts:
   - Always on: a possible crash, "I need help", and level 5 alarms.
