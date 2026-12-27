@@ -2,6 +2,16 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.134 · Dec 26, 2026
+- **New: Frigate cameras.** If you run [Frigate](https://frigate.video/), a free camera recorder that recognizes people,
+  packages, cars and animals, add it under Integrations. Its cameras then work like your other cameras.
+- **A camera can pop up when someone is there.** People and packages to start with; you can add cars and animals per
+  camera and pick the panels. It pops up once, until it's quiet there again. One switch turns this off.
+- **New card: Last seen.** The newest pictures of people, packages, cars and animals. A tap plays the clip.
+- **Phones can get a notification** when someone is at a camera, off until you turn it on for each person. The picture
+  in it needs a newer Skypane app, which isn't out yet.
+- **Skypane only looks at Frigate:** it never changes or deletes anything there.
+
 ## 3.1.133 · Dec 26, 2026
 - **Fixed: an alert with a misspelled panel name is no longer lost.** When a Hubitat rule named only panels that don't
   exist, its alert showed nowhere, even a smoke alarm. Now it goes to every panel and phone.

@@ -9,7 +9,7 @@ and does three jobs:
   and who may see and control what.
 - **The dashboards:** what your wall tablets and the Skypane app's home pages show.
 
-**Status:** 3.1.133, more than 220 releases so far. Still under heavy development in a private repository; no public
+**Status:** 3.1.134, more than 220 releases so far. Still under heavy development in a private repository; no public
 download yet.
 
 - **[FEATURES.md](FEATURES.md):** the full list of what the Manager can do.
@@ -27,7 +27,7 @@ download yet.
 **Cards**
 - Lights, fans, shades, switches, locks, garage doors and gates, thermostats, scenes, power, energy flow and UPS.
 - Calendars, to-do and shopping lists, a family note board, countdowns, timers and an alarms screen.
-- Trash day with animated bins, Sonos with album art, UniFi network, cameras (UniFi Protect or RTSP), 3D printers
+- Trash day with animated bins, Sonos with album art, UniFi network, cameras (UniFi Protect, Frigate or RTSP), 3D printers
   (Bambu Lab), an Unraid server card, family and travel map cards, an alarm keypad.
 - More than 1,600 device drawings that show their device live, many with parts that each follow their own device.
 

@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.133 (December 26, 2026).
+Everything Skypane Manager can do as of version 3.1.134 (December 26, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -15,7 +15,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **30 themes, a live sky and screensavers** - Themes for grown-ups and kids, an animated sky that follows the real weather, photo and aerial video screensavers, and a calm night clock.
 - **Five alert levels** - Hubitat rules send alerts that range from a quiet reminder to a full-screen life-safety alarm, with sounds, lights, quiet hours and weather warnings.
 - **Alarm keypad, PIN and guests** - A drawn alarm keypad, one panel PIN, a child lock, and guest pages for visitors.
-- **Cameras** - UniFi Protect and your own cameras, live or as light stills, with pop-ups from a rule or the doorbell. H.265 video is turned into H.264, or into plain pictures, for a panel that can't play it.
+- **Cameras** - UniFi Protect, Frigate and your own cameras, live or as light stills, with pop-ups from a rule or the doorbell. H.265 video is turned into H.264, or into plain pictures, for a panel that can't play it.
 - **The family organizer** - Shared lists, notes, calendars, holidays, bin days, timers, countdowns and an alarms screen.
 - **People and phones** - With the Skypane app (in testing): a family map, places, alerts, trips and mileage, and rules for who may see and control what.
 - **Integrations and plugins** - UniFi Network, battery backups, Bambu Lab printers, Unraid, music through Sonos Panel, Skypane Voice, and plugins you install yourself.
@@ -200,6 +200,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Family** - Who is home, away or at a place, as avatars, a list or a map (needs the Skypane app; an admin places it).
 - **Travel map** - Where the family's phones are while out, with each person's last 30 minutes (needs the Skypane app; an admin places it).
 - **Camera** - A camera or a saved view live; a tap opens it full screen.
+- **Last seen** - The newest people, packages, cars and animals from your Frigate cameras; a tap plays the clip.
 - **Slide show / Picture** - One picture, or several as a slide show with ten transitions plus Mix.
 - **Now playing** - What a speaker plays with album art, play or pause, next and volume, in styles Row, Chip, Card, Big, Cover, Strip and Volume only, with grouped speakers and a record player when there is no cover.
 
@@ -310,6 +311,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Crash banner** - A possible crash sensed by a family phone shows on the panels as a level 5 with who and when (needs the Skypane app).
 - **Camera pop-ups** - A Hubitat rule or the doorbell makes chosen panels show a camera or a saved view full screen for a set time.
 - **Skypane's own notices** - Panels say when the hub link or the Helper needs attention, and can show Skypane Voice's notices as a bar.
+- **Someone at a camera** - With Frigate, a camera can pop up on the panels you pick when it sees people or packages (cars and animals if you like), once until it's quiet again; phones can get a notification too.
 - **New device joined** - With UniFi Network, the panels you pick can show a small notice when a device the network has never seen joins it.
 - **Try it** - Send a made-up alert of any level to one panel; nothing reaches the hub.
 
@@ -353,6 +355,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 ## Cameras
 
 - **UniFi Protect and your own cameras** - Skypane reads your Protect cameras and live views, and plays other cameras from an RTSP, RTMP or MJPEG address with its built-in video.
+- **Frigate** - Cameras from a Frigate recorder, next to your others. Skypane only looks and never changes anything there.
 - **Live** - Every camera your login may see at once in the Manager, as Spotlight or Side by side, with recent motion.
 - **Setup** - A table of every camera with its name, room, streams, the panels that show it and a test picture, plus camera details you can copy and "Pull cameras again".
 - **Camera views** - Named tabs of a few cameras for the panels' camera page, from Protect or made in Skypane; each panel can order, rename or hide them.
@@ -550,7 +553,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Tablets** - Android tablets with FreeKiosk or the Skypane Satellite app, Amazon Echo Show and Echo Spot devices converted to run Skypane Satellite, and tablets with an LED strip.
 - **Server** - Unraid, Docker Compose, plain Docker, Synology Container Manager and Docker Desktop on Intel or AMD hardware.
 - **Other Skypane parts** - The Skypane app for phones and Skypane Voice with its Skypane Satellite tablet app; additional plugins are separate downloads.
-- **Cameras** - UniFi Protect, and cameras with an RTSP, RTMP or MJPEG address.
+- **Cameras** - UniFi Protect, Frigate, and cameras with an RTSP, RTMP or MJPEG address.
 - **Network and power** - UniFi Network, and UPSes through UniFi, NUT or the UPS's own network card.
 - **Music** - Sonos, through the separate Sonos Panel page.
 - **Printers and servers** - Bambu Lab 3D printers and Unraid 7.2 or newer.
