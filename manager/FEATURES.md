@@ -472,7 +472,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Voice status** - The joined Voice's name, version, when it joined and when it was last heard, with a link to its own page.
 - **Devices it can use** - You pick the devices Voice gets; Voice's own safety settings decide what it will do by voice.
 - **Alarms by voice** - An alarm set on a voice speaker rings on its linked panel with Stop and Snooze and shows on the Alarms screen.
-- **Reminders by voice** - A reminder that is due shows as a quiet note on the panel where you asked until someone taps Done, and can go to a person's phone. It needs a newer Skypane Voice than testers have today.
+- **Reminders by voice** - A reminder that is due shows as a quiet note on the panel where you asked until someone taps Done, and can go to a person's phone. It needs Skypane Voice 1.1.8 or newer.
 - **Echo timers** - A timer said to an Echo that runs Skypane Voice shows in the corner of its linked panel, counts down full screen for the last 15 seconds in one of 8 styles, and rings there, with +1 min, Pause and swipe to delete.
 - **Speakers and panels** - Each speaker is linked to the panel that shows its alarms and timers; a tablet with Skypane Satellite links by itself.
 - **Voice in the app** - Per person: talk to Voice from the Skypane app, with "Control devices" and "Lists & info"; for a phone that counts as away, Voice does not unlock, open or disarm.

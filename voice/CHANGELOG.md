@@ -12,6 +12,16 @@ had only small fixes.
 
 ---
 
+## 1.1.8 · Dec 27, 2026
+
+- **Reminders!** Say "remind me at 5 to call Mom", "remind me in 20 minutes to check the oven" or "remind me tomorrow morning to call the dentist". At that time every speaker in the room chimes and says it.
+- **A note on your panel** stays up until you tap **Done** or say "got it". It shows on the panel linked to the speaker you asked. If nobody could hear the reminder, the note changes to "Missed".
+- **Remind somebody else:** "Remind Alex at 5 to take out dinner" goes to that person's phone. A reminder you ask for in the Skypane app comes on that phone only.
+- **Change your mind:** "no, 7 PM", "make it Wednesday" or "cancel that". Later, ask "what are my reminders?"
+- **"Remind me in 20 minutes" is a real reminder now, not a timer.** Say "set a timer" for a countdown.
+- **Reminders need Skypane Manager 3.1.132 or newer.** For the note on one panel only, use 3.1.136 or newer; with an older one it shows on every panel.
+- **Did a speaker ignore you?** The Log page can now show how close it came to hearing its wake word. For Echoes and tablets with Skypane Satellite. No sound and no words are kept.
+
 ## 1.1.7 · Dec 26, 2026
 
 - **Ask Voice about itself.** Try "Who created you?", "What is Skypane?", "What can you do?" or "Are you recording me?"

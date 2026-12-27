@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do today, in short. As of version 1.1.7 (December 26, 2026).
+What Skypane Voice can do today, in short. As of version 1.1.8 (December 27, 2026).
 Voice is with a small group of testers and has no public download yet.
 
 ## Talking to your home
@@ -26,6 +26,12 @@ Voice is with a small group of testers and has no public download yet.
 - Alarms for a time, a day or every weekday, with snooze
 - Alarms show on your Skypane wall panels, and timers on the panel linked to the speaker
 - Alarms still ring when Skypane Manager is down
+
+## Reminders
+
+- "Remind me at 5 to call Mom": said on every speaker in the room, with a note on your Skypane panel
+- Remind somebody else on their phone
+- Change, list or cancel them by voice
 
 ## Lists, weather, calendar and time
 

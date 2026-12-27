@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do as of version 1.1.7 (December 26, 2026).
+What Skypane Voice can do as of version 1.1.8 (December 27, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane or directly, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -181,6 +181,16 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Rings even if Skypane Manager is down** - Your alarms still go off when Voice can't reach Skypane Manager.
 - **In a home linked directly to Hubitat** - Voice keeps the timers itself and announces "Your pasta timer is done" a few times on the room's speaker (or every speaker), unless someone says "stop" or presses "Stop ringing" on the Dashboard or Lists page first; alarms there are one-time and up to 24 hours ahead.
 
+## Reminders
+
+- **Set one** - "Remind me at 5 to call Mom", "in 20 minutes" or "tomorrow morning". Every speaker in the room chimes and says it at that time.
+- **A note on the panel** - The panel linked to the speaker you asked shows a note until you tap Done or say "got it".
+- **Missed** - If nobody could hear it, the note changes to "Missed".
+- **For somebody else** - "Remind Alex at 5 to take out dinner" goes to that person's phone.
+- **From your phone** - A reminder you ask for in the Skypane app comes on that phone only.
+- **Change, list or cancel** - "No, 7 PM", "what are my reminders?" or "cancel the reminder about Mom".
+- **Works without an AI** - Reminders need Skypane Manager. Daily and weekly reminders aren't there yet.
+
 ## Lists, weather, calendar and time
 
 - **Add to a list** - "Add milk to the shopping list" adds it, with an amount if you say one ("a dozen eggs").
@@ -309,7 +319,7 @@ These work only in a home linked directly to a Hubitat hub. In a Skypane home, t
 ## Guest mode
 
 - **Limited speakers** - While guest mode is on in Skypane, a speaker marked Limited in Skypane Manager can only use the devices on the guest list.
-- **Guest features** - Skypane Manager's checklist decides what else a Limited speaker may do: timers, alarms and weather unless you untick them, and lists, calendars and chat only if you tick them.
+- **Guest features** - Skypane Manager's checklist decides what else a Limited speaker may do: timers, alarms and weather unless you untick them, and lists, calendars, reminders and chat only if you tick them.
 - **Refusal words** - A refused request gets Skypane's own words, by default "That isn't available in guest mode."
 - **Always works** - Stop, "never mind", stopping or snoozing a ringing alarm or timer, and the time and date.
 - **Never for a guest** - A Limited speaker cannot run a routine or teach a nickname.
@@ -321,6 +331,7 @@ These work only in a home linked directly to a Hubitat hub. In a Skypane home, t
 - **Practice mode** - While on, Voice only says what it would do; locks and doors can never be unlocked from Try it, only from a real speaker or the app.
 - **Log** - Recent requests step by step with times (what was heard, which brain answered, the reply), kept up to 7 days, with addresses, links and keys masked.
 - **Log filters** - Filter by speaker, by brain (Basic AI, Local AI, Cloud AI, Problems only, Typed on Try it) or by words, while new entries wait behind a "new: show" button so the page doesn't jump.
+- **Possible wake word tries** - For Echoes and tablets with Skypane Satellite, see how close a speaker came to hearing its wake word. No sound and no words are kept.
 - **Wake words with no speech** - A line under the log shows how often each speaker woke up and heard nothing after it.
 - **Download and Clear** - Download saves the log as a text file, and Clear removes it together with the Dashboard's Recent list.
 - **History** - Requests per day by who answered for up to 90 days (7, 30 or 90 days, Previous and Next, or two dates), with Requests, Basic, Local, Cloud, Ran out and Cloud cost; only counts and costs are kept.

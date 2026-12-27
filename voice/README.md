@@ -10,7 +10,7 @@
 to your home through Skypane, or directly to a Hubitat hub, so it controls your Hubitat devices with no Home Assistant
 and no extra hub. A cloud AI is used only if you turn one on.
 
-**Version:** 1.1.7 (Dec 26, 2026), a test version. 1.0.0 went to testers on Dec 20, 2026, after 100 development builds (0.3.0-dev.1 to dev.100) plus
+**Version:** 1.1.8 (Dec 27, 2026), a test version. 1.0.0 went to testers on Dec 20, 2026, after 100 development builds (0.3.0-dev.1 to dev.100) plus
 earlier 0.1 and 0.2 work.
 
 - [HIGHLIGHTS.md](HIGHLIGHTS.md): what Voice does, on one page
@@ -24,6 +24,8 @@ earlier 0.1 and 0.2 work.
 - **Timers and alarms.** Set, check, change and cancel timers by voice. Set alarms for a clock time, including
   repeating ones ("every weekday"), and snooze them. Spoken alarms are real Skypane alarms, so they show up on your
   Skypane panels too.
+- **Reminders.** "Remind me at 5 to call Mom" is said in the room, with a note on your Skypane panel. Reminders can go to
+  somebody else's phone too.
 - **Lists.** Add to your lists and send a list to the Skypane phone app.
 - **Weather and calendar.** Ask about the weather and what's coming up (with an AI turned on).
 - **Teach it your words.** Tell Voice what you call a device, for example "pot lights means the kitchen recessed
