@@ -2,6 +2,14 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.135 · Dec 26, 2026
+- **New: phone notifications from your UniFi Protect cameras.** When a camera recognizes a person or a package, phones
+  can get a notification, once per visit. You can add cars and animals for each camera. It's off until you turn it on
+  for each person. The picture in it, and a tap that opens the camera, need a newer Skypane app, which isn't out yet.
+- **A camera you have in both UniFi Protect and Frigate tells you once,** when it has the same name in both.
+- **Arming or disarming from a phone:** when the hub gives no clear answer, Skypane now checks right away what the alarm
+  really is.
+
 ## 3.1.134 · Dec 26, 2026
 - **New: Frigate cameras.** If you run [Frigate](https://frigate.video/), a free camera recorder that recognizes people,
   packages, cars and animals, add it under Integrations. Its cameras then work like your other cameras.
