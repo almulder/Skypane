@@ -2,6 +2,11 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.136 · Dec 27, 2026
+- **Reminders by voice show only where you asked.** Ask on the kitchen Echo, and only the kitchen panel shows the note,
+  not every panel. If you ask on a speaker without a panel and nobody hears the reminder, every panel shows it, so it
+  isn't lost. It needs a newer Skypane Voice, which isn't out yet.
+
 ## 3.1.135 · Dec 26, 2026
 - **New: phone notifications from your UniFi Protect cameras.** When a camera recognizes a person or a package, phones
   can get a notification, once per visit. You can add cars and animals for each camera. It's off until you turn it on
