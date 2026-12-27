@@ -12,6 +12,13 @@ had only small fixes.
 
 ---
 
+## 1.1.10 · Dec 27, 2026
+
+- **Echo Dots answer more reliably.** A short command such as "turn on the lights" was sometimes ignored. Fixed.
+- **Echo Dot settings in Voice.** Pick the Dot's wake word, how easily it wakes, a wake sound, interrupting an answer and noise clean-up, right on the Speakers page.
+- **All other Dot settings are one press away.** "Open in EchoMuse" opens that Dot's own settings.
+- **A remark is just a remark.** Saying "that's annoying" no longer changes your lights, timers or lists.
+
 ## 1.1.9 · Dec 27, 2026
 
 - **Voice keeps listening when it asks you something.** Now also when it says more after the question. Just answer, no wake word needed. Say "cancel" to end it.

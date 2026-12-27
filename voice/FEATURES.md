@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do as of version 1.1.9 (December 27, 2026).
+What Skypane Voice can do as of version 1.1.10 (December 27, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane or directly, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -100,7 +100,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 
 ## Speaker settings
 
-- **Wake word** - Pick the wake word a speaker listens for from the ones it offers; most start with "Okay Nabu", some speakers can't change it from Voice, and Echo Dots set theirs in EchoMuse.
+- **Wake word** - Pick the wake word a speaker listens for from the ones it offers; most start with "Okay Nabu" and some speakers can't change it from Voice.
 - **Keep listening after answering** - The speaker can listen again for a few seconds after an answer, so you can follow up without the wake word. When Voice asks you a question, it always listens for your answer.
 - **Say when it's thinking** - The speaker says a short notice such as "Let me think." when an answer takes a moment, with "Test the notice" to hear it.
 - **Quieter answer when I whisper (in testing)** - A whispered request gets a quieter answer, and you can adjust how quiet and how sensitive it is; quiet whispers may still be missed. Answer "Are you sure?" out loud, because a whispered answer may not count; that question is always asked at normal volume.
@@ -139,6 +139,8 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Turn on Echo Dot support** - The Add-ons page downloads EchoMuse (about 160 MB) and runs it inside Voice, so an Echo Dot (2nd gen) becomes a Voice speaker with no Home Assistant and no Amazon account (the page also names the Echo (2nd gen), which we have not tested); the page tells you which two ports to add to the container.
 - **Set up an Echo Dot** - Four steps: unlock the Dot, let Chrome use USB, "Open the setup wizard", then "Approve and add to Speakers" with a name and room.
 - **Echo Dots list** - The Dots EchoMuse sees are listed for you to approve or ignore.
+- **Wake word settings** - Pick the Dot's wake word, how easily it wakes, a wake sound, whether you can interrupt an answer, and noise clean-up, for that Dot only.
+- **Open in EchoMuse** - Opens that Dot's own page in EchoMuse, for every other setting.
 - **Ring** - Pick the ring's look (Standard, Airy, Malevolent, Pride or Custom with your own listening and thinking colors), "Show the volume arc", and "Identify (30 s)" to flash the ring of one Dot.
 - **Dot updates** - "Check for Dot updates" and "Install newest" put the newest Dot firmware or emOS from EchoMuse on a Dot after a question.
 - **Set up a Dot again or repair one** - Written steps for a Dot that moved, lost its Wi-Fi or will not connect.
