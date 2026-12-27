@@ -35,6 +35,13 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.43.0 · Dec 26, 2026
+
+- **New: camera notifications with a picture.** When someone is at a camera, the notification shows the picture, and a tap opens that camera live. This works for Frigate cameras with Skypane 3.1.134 or newer, and for UniFi Protect cameras with 3.1.135 or newer. It's off until you turn on "Someone at a camera" for a person.
+- **The pictures are in the app's notification list too.** Tap one there to open the camera.
+- **Arming and disarming: the app tells you what happened.** It watches the alarm after you arm or disarm, and says so when the alarm didn't change.
+- **Disarm as soon as you pull in.** If the alarm can only be disarmed at home, the app looks for up to 30 seconds whether you've arrived, then tries again by itself.
+
 ## 0.42.0 · Dec 26, 2026
 
 - **Choose when the app asks for your PIN or fingerprint.** Settings › Security › When to ask now also has "Once per phone unlock" and "Don't ask", next to Always ask and 30 seconds to 10 minutes. "Don't ask" needs your PIN first, so nobody holding your open phone can simply turn the lock off.

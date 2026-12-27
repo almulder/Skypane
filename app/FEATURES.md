@@ -2,7 +2,7 @@
 
 [Back to the app page](README.md)
 
-What the Skypane app can do as of version 0.42.0 (December 2026).
+What the Skypane app can do as of version 0.43.0 (December 2026).
 
 The Skypane app is the Android phone app for a Skypane home, the self-hosted dashboard system built around a Hubitat hub. It puts your dashboards, devices, shared lists and alerts on your phone, and gives your family a private location map, trip history and help alerts whose data is kept on your own Skypane at home instead of someone else's cloud. Where a feature needs extra setup or is still in testing, this page says so.
 
@@ -47,6 +47,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
 - **Mode** - If an admin has allowed it, shows your hub's current mode; tap to pick another.
 - **Hubitat Safety Monitor** - Arm Home, Arm Night, Arm Away or Arm All, and Disarm or Disarm All with your keypad code (4 to 8 digits); current alerts show here too.
   - Arming and disarming go through a keypad device chosen in the Skypane Manager. An admin decides who may arm and disarm and can limit disarming to when you are home; some people only see the state.
+  - After you arm or disarm, the app says so when the alarm didn't change. If disarming works only at home, it looks for up to 30 seconds whether you've arrived and tries again by itself.
 - **Locks, doors and windows** - One line says "All locked and closed" or counts what is open, unlocked or not reporting; roll it down to see each one and tap it for its control card.
 - **Monitor** - Shows All good, Issue or Alert for the Monitor groups an admin set up for you; tap to open Monitor, where each group rolls down to its readings and updates live.
 - **Where I am** - Where your phone thinks you are (at Home, at a place, or Away) and for how long; tap it to open the map.
@@ -105,6 +106,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
 - **Read and jump** - Tap a notification to read the whole message; one about a person, a list, Monitor or the driving summary then offers to open it.
 - **Unread counts** - A number on the bell and, where your phone's home screen shows one, on the app icon; choose whether lists and arrivals and departures are counted.
 - **In the notification shade** - Pull a notification open to read its full text. Skypane can have a newer notice replace the older one about the same thing, and family arrivals and departures are grouped together.
+- **Someone at a camera** - A notification with the camera's picture; a tap opens that camera live. For Frigate cameras (Skypane 3.1.134 or newer) and UniFi Protect cameras (3.1.135 or newer), and off until it is turned on for a person.
 - **Finish it from the phone** - A button on the notification, and in the list, marks a trash reminder as done or dismisses an alert of level 1 to 3 or a Voice notice, on every panel and on the other phones (needs Skypane 3.1.131 or newer).
 - **Kinds and levels** - Choose which kinds of notification you get, and from which of the five levels for Skypane alerts:
   - Always on: a possible crash, "I need help", and level 5 alarms.
