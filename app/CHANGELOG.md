@@ -35,6 +35,13 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.44.0 · Dec 27, 2026
+
+- **New: see who is at a camera without opening the app.** Turn on "Show the picture on screen" under Settings → Notifications → Cameras, and the camera's picture pops up over whatever is open. Tap it to see that camera live, or swipe it away. It closes by itself after about 10 seconds.
+- **On a locked phone,** the picture shows right after you unlock, if it's no more than 5 minutes old. Nothing shows over the lock screen.
+- **The picture stays away during quiet hours, Do Not Disturb and calls.** The normal notification still comes as before.
+- **The app tells you where to choose your cameras:** in the Skypane Manager, under Phones → the phone → Camera notifications (Skypane 3.1.137 or newer).
+
 ## 0.43.0 · Dec 26, 2026
 
 - **New: camera notifications with a picture.** When someone is at a camera, the notification shows the picture, and a tap opens that camera live. This works for Frigate cameras with Skypane 3.1.134 or newer, and for UniFi Protect cameras with 3.1.135 or newer. It's off until you turn on "Someone at a camera" for a person.
