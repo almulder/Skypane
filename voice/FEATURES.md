@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do as of version 1.1.10 (December 27, 2026).
+What Skypane Voice can do as of version 1.1.11 (December 27, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane or directly, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -380,7 +380,7 @@ These work only in a home linked directly to a Hubitat hub. In a Skypane home, t
 - **Skypane Satellite** - Tested only on the Show 5, Show 8 and Spot; other Android tablets are untested.
 - **Scenes** - Voice does not run scenes by voice in this version.
 - **Whisper mode** - Quiet whispers may be missed.
-- **With a TV on** - Voice can miss some commands, and now and then it may answer the TV.
+- **With a TV on** - Voice ignores most TV talk after a command, but it can still miss some commands, and now and then it may answer the TV.
 - **Alarms** - A date given by number is not understood, and one alarm can't cover two separate days, such as Monday and Friday.
 - **Earlier device changes** - "How long has it been on?" is answered from what Voice has seen since it last started.
 - **Local AI problems** - If the Local AI keeps stopping, it stays off until you start it again on the Local AI page.

@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do today, in short. As of version 1.1.10 (December 27, 2026).
+What Skypane Voice can do today, in short. As of version 1.1.11 (December 27, 2026).
 Voice is with a small group of testers and has no public download yet.
 
 ## Talking to your home
@@ -104,7 +104,7 @@ Voice is with a small group of testers and has no public download yet.
 - You need a computer at home that runs Docker and stays on, and a Hubitat hub, through Skypane or directly
 - English only
 - Converting an Echo wipes it, and it no longer works with Alexa
-- With a TV on, Voice can miss you or answer the TV
+- With a TV on, Voice can miss you, or now and then answer the TV
 - Keep Voice's own pages on your home network; don't open them to the internet
 
 ## New in each version

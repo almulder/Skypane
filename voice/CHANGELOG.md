@@ -12,6 +12,11 @@ had only small fixes.
 
 ---
 
+## 1.1.11 · Dec 27, 2026
+
+- **Fewer answers to the TV.** After a light or device command, Voice ignores talk that sounds like a TV or other people. For a general question right after a command, say the wake word again.
+- **"Lights on" with the TV talking behind it is just "lights on."** Voice does the command and ignores the rest.
+
 ## 1.1.10 · Dec 27, 2026
 
 - **Echo Dots answer more reliably.** A short command such as "turn on the lights" was sometimes ignored. Fixed.
