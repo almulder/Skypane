@@ -12,6 +12,11 @@ had only small fixes.
 
 ---
 
+## 1.1.13 · Dec 28, 2026
+
+- **No more long talks with the TV.** When Voice doesn't understand what it hears, it asks once. If it still doesn't understand, it says so and stops listening. Say the wake word to try again. Real questions, quizzes and games still get as much time as before.
+- **Easier to find out why a ring couldn't be stopped.** Voice keeps a short log around the latest rings on a reSpeaker or another ESP32 speaker. It stays on your own server, without spoken words or Wi-Fi names.
+
 ## 1.1.12 · Dec 28, 2026
 
 - **Timers ring until you stop them,** also on a speaker without a wall panel. Up to 5 minutes, and only on the speaker you set them on.
