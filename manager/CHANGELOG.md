@@ -2,6 +2,11 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.139 · Dec 28, 2026
+- **Fixed: cards in the wrong place on some older wall panels.** On a wide page the cards could be too wide, too far
+  right or missing. Now every card sits where you put it.
+- **Fixed: the small picture of an older panel** no longer turns yellow in the Manager.
+
 ## 3.1.138 · Dec 28, 2026
 - **Fixed: Screen & sleep opens again.** On a panel whose calm clock shows its own info lines, clicking the tab did
   nothing. No settings were lost.
