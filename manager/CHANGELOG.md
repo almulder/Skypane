@@ -2,6 +2,10 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.141 · Dec 28, 2026
+- **Real screen dimming on some older wall panels.** On a panel with buttons next to its screen, Skypane can now dim the
+  screen itself, not only the picture, and it goes fully dark when the screen is off. It needs the panel's own login.
+
 ## 3.1.140 · Dec 28, 2026
 - **A sharper small picture of older wall panels** in the Manager. It was right but blurry; now it looks like every other
   panel's.
