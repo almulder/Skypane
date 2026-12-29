@@ -2,6 +2,15 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.138 · Dec 28, 2026
+- **Fixed: Screen & sleep opens again.** On a panel whose calm clock shows its own info lines, clicking the tab did
+  nothing. No settings were lost.
+- **Pages and the Music page fill the screen.** The margin around them is now 0 unless you set one, also on panels you
+  already have. A page with its own margin keeps it, and a round Echo Spot looks as before. To get space back:
+  Look & Feel → Spacing, and Content → Music.
+- **Fixed: the button lights on a touch screen with side buttons** come back by themselves after the panel restarts.
+- **Fixed: dragging the room bar with a mouse** shows the drag as it should.
+
 ## 3.1.137 · Dec 27, 2026
 - **Camera notifications: each person picks their own cameras.** Phones has a new tab for it: turn it on, then pick
   people, packages, cars or animals for each camera you want. Everything is off at first, and a new camera stays off
