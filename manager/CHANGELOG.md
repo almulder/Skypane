@@ -2,6 +2,10 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.140 · Dec 28, 2026
+- **A sharper small picture of older wall panels** in the Manager. It was right but blurry; now it looks like every other
+  panel's.
+
 ## 3.1.139 · Dec 28, 2026
 - **Fixed: cards in the wrong place on some older wall panels.** On a wide page the cards could be too wide, too far
   right or missing. Now every card sits where you put it.
