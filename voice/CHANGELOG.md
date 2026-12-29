@@ -12,6 +12,13 @@ had only small fixes.
 
 ---
 
+## 1.1.12 · Dec 28, 2026
+
+- **Timers ring until you stop them,** also on a speaker without a wall panel. Up to 5 minutes, and only on the speaker you set them on.
+- **Stop an alarm or timer at a reSpeaker or a Home Assistant Voice.** Say the wake word or just "Stop", or press the button. Some home-made firmware may need it twice.
+- **Need more time?** On an Echo without a linked panel, say the wake word and "snooze" or "5 more minutes" while a timer rings. On a reSpeaker, say just "Snooze".
+- **"Stop" in another room** no longer ends a timer that rings somewhere else.
+
 ## 1.1.11 · Dec 27, 2026
 
 - **Fewer answers to the TV.** After a light or device command, Voice ignores talk that sounds like a TV or other people. For a general question right after a command, say the wake word again.

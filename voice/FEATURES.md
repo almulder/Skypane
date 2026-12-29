@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do as of version 1.1.11 (December 27, 2026).
+What Skypane Voice can do as of version 1.1.12 (December 28, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane or directly, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -173,7 +173,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Shown on the linked panel** - A timer set on a speaker that is linked to a wall panel in Skypane Manager shows as a countdown on that panel, where it can be stopped, paused or given more time.
 - **Manage timers** - Cancel a timer, pause and resume it, add time, or ask how long is left (in hours, minutes and seconds).
 - **Where it goes off** - Only on the device you asked, unless you name another one or say "everywhere".
-- **Stop the ringing** - Say "stop" or "ok thanks" and a ringing timer goes quiet.
+- **Stop the ringing** - A timer rings for up to 5 minutes on the speaker it was set on. Say "stop" or "ok thanks" there and it goes quiet; on a reSpeaker or Home Assistant Voice the wake word, "Stop" or the button does it.
 - **Rename a timer (in testing)** - Works for timers Voice keeps itself, not for timers kept by Skypane.
 - **Set an alarm** - "Set an alarm for 7 am", "wake me up at 6 tomorrow" or "every weekday at 7", with an optional name.
 - **Real Skypane alarms** - An alarm set by voice shows on the panel's Alarms screen with Stop and Snooze.
@@ -181,7 +181,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Rings on the speaker** - The alarm plays its tone on its speaker, can start quiet and get louder, and stops by itself after a while; a converted Echo Show that is also a panel rings it on the panel.
 - **Snooze or stop** - While it rings say "snooze", "snooze for 10 minutes", "I'm up" or "stop".
 - **Rings even if Skypane Manager is down** - Your alarms still go off when Voice can't reach Skypane Manager.
-- **In a home linked directly to Hubitat** - Voice keeps the timers itself and announces "Your pasta timer is done" a few times on the room's speaker (or every speaker), unless someone says "stop" or presses "Stop ringing" on the Dashboard or Lists page first; alarms there are one-time and up to 24 hours ahead.
+- **In a home linked directly to Hubitat** - Voice keeps the timers itself and rings them on the speaker they were set on until someone stops them there or presses "Stop ringing" on the Dashboard or Lists page; alarms there are one-time and up to 24 hours ahead.
 
 ## Reminders
 
