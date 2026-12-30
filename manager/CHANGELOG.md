@@ -2,6 +2,17 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.144 · Dec 29, 2026
+- **Guest panels, easier to set up.** The Guest panels page now looks like the regular panel settings, with a picture of
+  each page. A button on Panels → Status opens it.
+- **A theme and LED color for guests.** A guest panel can have its own theme, and on a panel with LEDs its own color and
+  brightness. Alerts keep their own colors.
+- **Calendar in guest mode, per panel.** Choose on each panel whether its calendar is blurred while guests stay.
+- **Notices you can read.** Notices and pop-ups are readable in every theme, and older panels no longer show empty boxes
+  where an emoji should be.
+- **A tidier Manager.** Notices are on the Overview, new panel requests have their own page under Admin, the sidebar has a
+  thin scroll bar, and the Save bar is much easier to see.
+
 ## 3.1.143 · Dec 28, 2026
 - **One look for "microphone off".** When Skypane's page shows that a panel's microphone is off, it now looks the same as
   on the Echo devices: a soft red ring around the screen, and "Microphone off" for a moment.

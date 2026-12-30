@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.143 (December 28, 2026).
+Everything Skypane Manager can do as of version 3.1.144 (December 29, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -335,10 +335,11 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Picture in the code** - The QR code can carry a picture of your own in the middle.
 - **Guest modes** - The Guest Wi-Fi page shows Hubitat's guest-mode switches, and an admin can switch them there.
 - **When guests stay** - While a chosen Hubitat switch is on, chosen panels ask the PIN for everything or keep the screen off until touched.
-- **Blur the calendar** - While guests stay, calendar cards on chosen panels are blurred; a tap asks the panel PIN and shows them for a short while.
+- **Blur the calendar** - While guests stay, calendar cards on the panels you choose are blurred, set per panel; a tap asks the panel PIN and shows them for a short while.
 - **Guest panels** - Make a set of guest pages for a screen size, with its own bar style, a Music choice, the switches that turn it on and the panels that use it.
 - **Guest pages on the panel** - While a guest switch is on the panel shows the guest pages instead of its own; the gear asks the panel PIN, and the panel's own pages stay until "Stay unlocked" runs out or the lock button is pressed. Level 4 and 5 alerts still show there, with a Silence button, and dismissing one asks the PIN; camera pop-ups still open.
 - **A look of their own** - Guest pages can look like the panel or have their own theme, background, sky and font.
+- **LEDs for guests** - On a panel with its own LEDs, pick a color and brightness for while guests stay, or turn them off; alerts keep their own colors.
 - **On the safe side** - A panel that has not heard from the hub since it restarted shows the guest pages.
 - **Voice in guest mode** - While a guest switch is on, voice speakers set to "Limited" can use only the devices on a guest list. In testing: it needs a matching Skypane Voice update, and without that update nothing is limited.
 
@@ -580,4 +581,4 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Weather effects depend on the tablet** - Slower tablets play fewer effects and can show cameras as stills.
 - **Plugins are programs** - A plugin runs its own program on your server, so install only plugins you trust.
 - **Feedback is public** - Reports become public issues; check "What will be sent" before you send.
-- **Help is a little behind** - The built-in Help does not yet cover the newest features, such as guest panels.
+- **Help is a little behind** - The built-in Help does not yet cover all of the newest features.
