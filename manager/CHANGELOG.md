@@ -2,6 +2,11 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.148 · Dec 30, 2026
+- **Music screensaver buttons that keep up.** Play / Pause now changes the moment you press it, instead of staying on the
+  old one until the next song, and your other panels with the same music follow quickly. Previous and next light up when
+  pressed, and a song skipped while paused shows right away.
+
 ## 3.1.147 · Dec 30, 2026
 - **When a camera notifies your phone.** For each camera you now also pick when it sends pictures to your phone: all the
   time, only while a guest mode is on (any of them, or the ones you pick), or only while no guest mode is on. Each
