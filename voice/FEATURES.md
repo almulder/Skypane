@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do as of version 1.1.13 (December 28, 2026).
+What Skypane Voice can do as of version 1.1.14 (December 29, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane or directly, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -91,6 +91,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Find new speakers** - Searches your home network and lists new speakers, blank boards, ones already added and speakers that belong to another system.
 - **Add by address** - Enter the speaker's address, a name and a room, with "Test (optional)", "Add speaker", and an Advanced fold for firmware you built yourself.
 - **"Is this your speaker?"** - Before adding, Voice shows what answered at the address (name, model, firmware) and asks "Yes, add it" or "No, that's not it".
+- **Only one speaker answers** - When several speakers hear you, the one that hears you best answers and the others turn off again; a switch on the Speakers page, on by default.
 - **Encrypted links** - Voice sets up encryption for each speaker that supports it, so you normally don't type a key.
 - **Speakers without encryption** - A few speakers can't be secured this way; Voice tells you and adds one only after you tick "Allow without encryption for this speaker".
 - **Use encryption** - A Skypane Satellite speaker that isn't encrypted yet gets a button for it, and keeps its name, room and settings.

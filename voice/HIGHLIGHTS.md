@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do today, in short. As of version 1.1.13 (December 28, 2026).
+What Skypane Voice can do today, in short. As of version 1.1.14 (December 29, 2026).
 Voice is with a small group of testers and has no public download yet.
 
 ## Talking to your home
@@ -16,6 +16,7 @@ Voice is with a small group of testers and has no public download yet.
 - Ask how things are: "Is the garage door open?"
 - Ask about earlier: "How long has the oven been on?"
 - Follow up without repeating yourself: "Turn it off"
+- When several speakers hear you, only the one that hears you best answers
 - Asks "Which one?" or "Did you mean...?" when it isn't sure
 - Tells you if a device didn't do what you asked
 - Learns your own names for devices (in testing)

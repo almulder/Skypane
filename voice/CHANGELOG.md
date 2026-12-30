@@ -12,6 +12,12 @@ had only small fixes.
 
 ---
 
+## 1.1.14 · Dec 29, 2026
+
+- **Only one speaker answers.** When several speakers hear you, the one that hears you best answers, and the others turn off again. They may still light up or chime for a moment first.
+- **You still get an answer** when that speaker didn't understand you: the next best takes over. Two people talking in two rooms normally each get their own answer.
+- **Your choice.** It is on by default; turn it off on the Speakers page. The Log page shows which speaker heard you best.
+
 ## 1.1.13 · Dec 28, 2026
 
 - **No more long talks with the TV.** When Voice doesn't understand what it hears, it asks once. If it still doesn't understand, it says so and stops listening. Say the wake word to try again. Real questions, quizzes and games still get as much time as before.
