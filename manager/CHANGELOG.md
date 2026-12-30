@@ -2,6 +2,13 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.146 · Dec 29, 2026
+- **A screen that is really dark.** On a wall panel with buttons next to its screen, "Screen on or off" now turns the
+  screen fully off, without a glow. A touch or any button brings it back, and so do level 4 and 5 alerts, alarm clocks
+  and Echo timers. Skypane Voice keeps listening.
+- **Button lights to match.** Pick right there whether the button lights go off, to 1 %, dim, or stay on meanwhile. Their
+  brightness now goes in steps of 1 %, and all the way to off in a dark room.
+
 ## 3.1.145 · Dec 29, 2026
 - **Phone notifications open again with Frigate connected.** A phone's notification settings could not be read while
   Frigate's cameras were on; now they open, and you can pick Frigate's cameras for each person.

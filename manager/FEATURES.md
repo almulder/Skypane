@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.145 (December 29, 2026).
+Everything Skypane Manager can do as of version 3.1.146 (December 29, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -265,7 +265,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Wake when someone walks up** - The tablet's camera or a Hubitat motion or presence sensor ends the screensaver and calm clock and wakes the screen, and the screen can stay up while someone is there.
 - **Brightness** - With Skypane Satellite: a brightness range from 0 to 100% and "Adjust to the room's light", measured per room with a live light reading, all day or only between the hours you pick.
 - **Brighter with touch** - Touching a dim screen brings it halfway up to its highest brightness, for 10 seconds after the last touch.
-- **Real backlight on some wall panels** - On a panel with buttons next to its screen, Skypane can dim the screen itself and turn it fully dark when the screen is off. Needs the panel's own login.
+- **Real backlight on some wall panels** - On a panel with buttons next to its screen, Skypane can dim the screen itself and one of its buttons can turn it fully dark, without a glow. The button lights can go dim or off with it. Needs the panel's own login.
 - **Extra dimming in the dark** - For tablets that are still bright at their lowest brightness: darkens the screen further in a dark room (Off, Light or Strong); level 4 and 5 alerts, the PIN pad and Settings stay at full brightness.
 - **Alerts and the screensaver** - Level 4 and 5 alerts wake the screen, and you choose for the house or per panel whether level 1 to 3 alerts keep the screensaver off until dismissed.
 - **Test on panel** - Shows the screensaver or calm clock on the real panel for 15 seconds with the settings you are editing.
