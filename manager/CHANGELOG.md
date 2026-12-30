@@ -2,6 +2,11 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.147 · Dec 30, 2026
+- **When a camera notifies your phone.** For each camera you now also pick when it sends pictures to your phone: all the
+  time, only while a guest mode is on (any of them, or the ones you pick), or only while no guest mode is on. Each
+  person has their own choice, and cameras picked before keep sending all the time.
+
 ## 3.1.146 · Dec 29, 2026
 - **A screen that is really dark.** On a wall panel with buttons next to its screen, "Screen on or off" now turns the
   screen fully off, without a glow. A touch or any button brings it back, and so do level 4 and 5 alerts, alarm clocks
