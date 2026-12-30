@@ -2,6 +2,14 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.145 · Dec 29, 2026
+- **Phone notifications open again with Frigate connected.** A phone's notification settings could not be read while
+  Frigate's cameras were on; now they open, and you can pick Frigate's cameras for each person.
+- **Camera notifications come back sooner** after your UniFi Protect console restarts.
+- **The brightness you see is the real one.** For a wall panel whose real backlight Skypane sets, the Manager keeps
+  "Now at …" current and notices when the panel didn't take a new brightness.
+- **A tip for a wall panel that goes black by itself:** the Manager now says which setting on the panel to change.
+
 ## 3.1.144 · Dec 29, 2026
 - **Guest panels, easier to set up.** The Guest panels page now looks like the regular panel settings, with a picture of
   each page. A button on Panels → Status opens it.
