@@ -2,6 +2,15 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.157 · Dec 31, 2026
+- **Update location (for the phone app):** a coming app version can ask a family member's phone where it is now, for people you already see on your family map.
+- **Less work for the server:** a missing fast part is back, so pages, panels and updates need less of the processor.
+- **Cameras rest behind a dark screen:** live pictures on a panel stop while its screen is off, and come back with it.
+- **Alarms after a lost connection:** a panel reads its alarms again as soon as it is connected.
+- **Safer after a power cut:** more of your settings are fully saved before the old copy is replaced.
+- **Printers:** a printer connection that stops unexpectedly is tried again by itself.
+- **Manager:** search boxes keep your place and letters while results load, and pages say so when something can't be read.
+
 ## 3.1.156 · Dec 31, 2026
 - **The music screen's record turns more slowly on slower tablets**, in smaller steps. After a new
   benchmark the tablet gets another try at full speed.
