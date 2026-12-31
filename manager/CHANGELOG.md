@@ -2,6 +2,11 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.151 · Dec 30, 2026
+- **Fixed: Play, Pause and Next on the music screensaver** did nothing for some speakers. They now work for every room you
+  pick for it, and rooms playing as a group are controlled together.
+- **Less work for slower panels** while a screensaver is up.
+
 ## 3.1.150 · Dec 30, 2026
 - **Lighter screensavers.** While a screensaver is up, the page behind it rests, which takes load off every panel. Wake the
   panel and it is up to date right away.
