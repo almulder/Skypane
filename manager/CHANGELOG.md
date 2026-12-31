@@ -2,6 +2,10 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.154 · Dec 30, 2026
+- **Clocks and dates are less work for a tablet** on every page.
+- **The tablet's camera rests** when the screensaver no longer wakes on it (FreeKiosk tablets).
+
 ## 3.1.153 · Dec 30, 2026
 - **The music screensaver is lighter work for slower panels**, and most cards rest while a screensaver is up.
 
