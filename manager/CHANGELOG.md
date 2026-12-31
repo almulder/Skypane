@@ -2,6 +2,16 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.158 · Dec 31, 2026
+- **The Manager opens sooner:** the first page no longer waits for the layout builder.
+- **Calmer on slow tablets:** small moving decorations stand still where a tablet has trouble with them; warnings keep moving. You can turn this on or off for each panel.
+- **Lighter camera video in full screen** on smaller panels, for UniFi Protect cameras. Skypane turns on the medium video quality in Protect for this.
+- **Busy sensors** such as power meters no longer keep a panel redrawing. Lights, locks and alerts still show at once.
+- **A tablet's motion camera rests** while nothing uses it.
+- **Dashboards on a phone** rest while you aren't looking at them; alarms, timers and alerts go on.
+- **Less work for the server** when several phones are connected, and panel pages load again faster.
+- **Fixed:** wrong theme colors on some older browsers.
+
 ## 3.1.157 · Dec 31, 2026
 - **Update location (for the phone app):** a coming app version can ask a family member's phone where it is now, for people you already see on your family map.
 - **Less work for the server:** a missing fast part is back, so pages, panels and updates need less of the processor.
