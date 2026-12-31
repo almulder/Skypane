@@ -35,6 +35,14 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.45.0 · Dec 31, 2026
+
+- **New: Update location.** Tap a person on the family map and press Update location to ask their phone where it is right now. The app tells you if the phone couldn't be found or didn't answer. Needs Skypane 3.1.157 or newer; until then the button stays hidden.
+- **Easier on your battery.** The map no longer keeps redrawing when nothing moves, the crash sensor only listens while you're moving, and the app checks in less often when there's nothing new. Tracking is as quick as before.
+- **Dashboards rest when you're not looking.** A dashboard behind another tab goes quiet after a minute, and wakes up for its timers and alarms.
+- **Smaller download.** 4.5 MB instead of 5.9 MB.
+- **Fixed:** in a rare case, the app could open to a blank screen on older Android versions when the app lock was on.
+
 ## 0.44.0 · Dec 27, 2026
 
 - **New: see who is at a camera without opening the app.** Turn on "Show the picture on screen" under Settings → Notifications → Cameras, and the camera's picture pops up over whatever is open. Tap it to see that camera live, or swipe it away. It closes by itself after about 10 seconds.

@@ -2,7 +2,7 @@
 
 [Back to the app page](README.md)
 
-What the Skypane app can do as of version 0.44.0 (December 2026).
+What the Skypane app can do as of version 0.45.0 (December 2026).
 
 The Skypane app is the Android phone app for a Skypane home, the self-hosted dashboard system built around a Hubitat hub. It puts your dashboards, devices, shared lists and alerts on your phone, and gives your family a private location map, trip history and help alerts whose data is kept on your own Skypane at home instead of someone else's cloud. Where a feature needs extra setup or is still in testing, this page says so.
 
@@ -135,6 +135,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
 - **Family map** - Everyone you are allowed to see, each with a vehicle while driving (pointing the way they are going) or a figure while walking or still, in their own color, with a tag showing their name and their speed, arrival estimate or how long ago they were seen; older positions fade.
 - **Places on the map** - Home and your places are drawn as circles.
 - **Tap a person** - See the place or street address, an arrival estimate when Skypane has one, speed and activity (Driving, Cycling, Walking, Running or Still), phone battery and charging, how exact the position is, how long ago it was updated, and distance and direction with an arrow that turns with your phone.
+  - Update location asks their phone where it is right now, and tells you if it couldn't be found or didn't answer (needs Skypane 3.1.157 or newer).
   - Navigate opens their spot in your maps app, ready for directions.
   - Share sends their spot as text with a map link.
   - Follow keeps the map centered on them until you tap Stop following.

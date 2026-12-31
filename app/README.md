@@ -124,8 +124,8 @@ admin in Skypane, not on each phone.
 
 ## How many versions so far?
 
-**About 90 builds so far (approximate),** from 0.1 up to 0.44.0. That number comes from the app's internal build
-counter, which goes up by one with each version. Of those, we can still name about 43 versions individually; the
+**About 90 builds so far (approximate),** from 0.1 up to 0.45.0. That number comes from the app's internal build
+counter, which goes up by one with each version. Of those, we can still name about 44 versions individually; the
 early ones were not written down one by one, so the [changelog](CHANGELOG.md) groups them.
 
 ## Every feature
