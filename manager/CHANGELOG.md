@@ -2,6 +2,13 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.150 · Dec 30, 2026
+- **Lighter screensavers.** While a screensaver is up, the page behind it rests, which takes load off every panel. Wake the
+  panel and it is up to date right away.
+- **A smoother record** on the music screensaver, most of all on slower panels.
+- **Fixed: a camera opened by the doorbell or a rule** could come up behind the screensaver. It now shows in front, and the
+  screensaver comes back when the camera closes. In the screen-off hours the screen stays black.
+
 ## 3.1.149 · Dec 30, 2026
 - **A record player that looks real.** The music screensaver shows a turning record with the album cover as its label. It
   gets up to speed, coasts to a stop on Pause, and turns more smoothly on slower panels. Tap it to see the cover big, tap
