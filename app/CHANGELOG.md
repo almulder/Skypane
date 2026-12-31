@@ -35,6 +35,13 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.46.0 · Dec 31, 2026
+
+- **Lists update faster, with less work for your phone.** A change someone else makes usually shows within a few seconds. Needs Skypane 3.1.158 or newer; with an older one, lists work as before.
+- **Devices are quieter too.** A sensor that keeps reporting the same value no longer keeps your phone busy, and its card still shows when it was last heard from. This also needs Skypane 3.1.158 or newer.
+- **Fixed:** opening a list from a notification while Skypane couldn't be reached left the old list on screen.
+- **Clearer message** when you've asked for someone's location too often.
+
 ## 0.45.0 · Dec 31, 2026
 
 - **New: Update location.** Tap a person on the family map and press Update location to ask their phone where it is right now. The app tells you if the phone couldn't be found or didn't answer. Needs Skypane 3.1.157 or newer; until then the button stays hidden.
