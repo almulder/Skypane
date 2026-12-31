@@ -2,6 +2,11 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.156 · Dec 31, 2026
+- **The music screen's record turns more slowly on slower tablets**, in smaller steps. After a new
+  benchmark the tablet gets another try at full speed.
+- **Fixed: the note that video needs a benchmark** stayed in the Manager after a good benchmark.
+
 ## 3.1.155 · Dec 30, 2026
 - **Less work for tablets:** the sky, moving theme backgrounds and the music screen's record are lighter to draw, and more
   rests while a screensaver is up or nothing in the house changed.
