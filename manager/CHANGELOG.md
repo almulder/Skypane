@@ -2,6 +2,9 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.153 · Dec 30, 2026
+- **The music screensaver is lighter work for slower panels**, and most cards rest while a screensaver is up.
+
 ## 3.1.152 · Dec 30, 2026
 - **Less work for the panel** while Sonos Panel is open in Skypane, and after you leave it.
 
