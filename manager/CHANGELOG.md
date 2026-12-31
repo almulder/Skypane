@@ -2,6 +2,12 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.155 · Dec 30, 2026
+- **Less work for tablets:** the sky, moving theme backgrounds and the music screen's record are lighter to draw, and more
+  rests while a screensaver is up or nothing in the house changed.
+- **The room bar answers right away:** a button lights up as soon as you tap it.
+- **Less work for the server**, and a much shorter log.
+
 ## 3.1.154 · Dec 30, 2026
 - **Clocks and dates are less work for a tablet** on every page.
 - **The tablet's camera rests** when the screensaver no longer wakes on it (FreeKiosk tablets).
