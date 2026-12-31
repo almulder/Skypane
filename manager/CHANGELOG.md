@@ -2,6 +2,9 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.159 · Dec 31, 2026
+- **A calmer record:** the turning record on the music screensaver takes six seconds a turn on every panel.
+
 ## 3.1.158 · Dec 31, 2026
 - **The Manager opens sooner:** the first page no longer waits for the layout builder.
 - **Calmer on slow tablets:** small moving decorations stand still where a tablet has trouble with them; warnings keep moving. You can turn this on or off for each panel.
