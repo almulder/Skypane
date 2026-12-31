@@ -67,7 +67,7 @@ admin in Skypane, not on each phone.
 - An admin or family member can ask a phone where it is.
 - If sharing is paused, the phone owner gets a request and chooses: share once, resume sharing, or not now.
   "Always allow" can be set for trusted people.
-- Every time a phone is located, its owner sees a note about who did it and when.
+- If your sharing is paused and your phone is located, you see a note about who did it and when.
 
 **Pause sharing**
 - Pause location sharing at any time from the app, a quick-settings tile, or the tracking notification. Your family is
