@@ -2,6 +2,9 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.152 · Dec 30, 2026
+- **Less work for the panel** while Sonos Panel is open in Skypane, and after you leave it.
+
 ## 3.1.151 · Dec 30, 2026
 - **Fixed: Play, Pause and Next on the music screensaver** did nothing for some speakers. They now work for every room you
   pick for it, and rooms playing as a group are controlled together.
