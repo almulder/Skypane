@@ -2,6 +2,10 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.160 · Dec 31, 2026
+- **A volume slider on the music screensaver,** with a mute button. When rooms play together it sets the volume of the whole group. It shows with the other music buttons, except on round screens.
+- **On an upright screen,** the music screensaver has more room for the song and its buttons.
+
 ## 3.1.159 · Dec 31, 2026
 - **A calmer record:** the turning record on the music screensaver takes six seconds a turn on every panel.
 
