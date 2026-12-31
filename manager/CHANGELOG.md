@@ -2,6 +2,13 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.149 · Dec 30, 2026
+- **A record player that looks real.** The music screensaver shows a turning record with the album cover as its label. It
+  gets up to speed, coasts to a stop on Pause, and turns more smoothly on slower panels. Tap it to see the cover big, tap
+  again for the record. The blurred cover fills the background behind both.
+- **More album covers.** Covers from a music library whose folder has parentheses or an apostrophe in its name now show.
+- The Now playing cards show the new record too, for a song without a cover.
+
 ## 3.1.148 · Dec 30, 2026
 - **Music screensaver buttons that keep up.** Play / Pause now changes the moment you press it, instead of staying on the
   old one until the next song, and your other panels with the same music follow quickly. Previous and next light up when

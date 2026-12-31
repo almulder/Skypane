@@ -2,7 +2,7 @@
 
 [Back to the Manager page](README.md)
 
-Everything Skypane Manager can do as of version 3.1.148 (December 30, 2026).
+Everything Skypane Manager can do as of version 3.1.149 (December 30, 2026).
 
 Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that run on a Hubitat hub. It runs on your own server, draws the dashboards on your wall tablets, and gives you one web page, the Manager, to set up and look after all of it. This is the full list of what is in the product today; where something is still in testing or needs another Skypane part, the line says so.
 
@@ -260,7 +260,7 @@ Skypane Manager is the center of Skypane, a self-hosted dashboard for homes that
 - **Calm clock** - A dim night clock with its own hours, color (White, Warm, Red or your own), size, font and optional date.
 - **Info on the calm clock** - The same as the screensaver, or its own: next alarm, weather now, tomorrow's weather, alarm mode, open doors and windows, alerts, next event and one device.
 - **Calm clock when the room is dark** - The panel goes calm by itself when the lights go off, using the tablet's light sensor or a Hubitat one (under Brightness).
-- **Music screensaver** - While a chosen room plays music, the screensaver shows the cover, the song and its progress.
+- **Music screensaver** - While a chosen room plays music, the screensaver shows a turning record with the album cover as its label, the song and its progress. Tap it to see the cover big.
 - **Screen off at night** - The screen goes black in the hours you set; a touch wakes it.
 - **Wake when someone walks up** - The tablet's camera or a Hubitat motion or presence sensor ends the screensaver and calm clock and wakes the screen, and the screen can stay up while someone is there.
 - **Brightness** - With Skypane Satellite: a brightness range from 0 to 100% and "Adjust to the room's light", measured per room with a live light reading, all day or only between the hours you pick.
