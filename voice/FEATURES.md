@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do as of version 1.1.14 (December 29, 2026).
+What Skypane Voice can do as of version 1.1.16 (December 31, 2026).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane or directly, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -225,7 +225,8 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Download** - A download is checked when it arrives, can continue after a dropped connection, and can be stopped.
 - **Use and Turn off** - Use starts the model inside Voice on your own machine, and Turn off stops it at any time; it recovers by itself from most problems.
 - **Test** - One test for each model shows how well it does with house requests, questions and stories; nothing real in your home is switched.
-- **Find the best model for this machine** - Tests every model you've downloaded, or downloads and tests all the options for your machine, one after another, and ranks them; you can stop and continue later, and Voice keeps working with Basic AI.
+- **Find the best model for this machine** - Tests every model you've downloaded, or downloads and tests the best few for your machine (or as many as you tick), one after another, and ranks them; you can stop and continue later, and Voice keeps working with Basic AI.
+- **Tested by Skypane** - Each model says how it did in our own test, or that we have not tested it yet.
 - **Heat check during tests** - "Find the best model" keeps an eye on your graphics card's temperature, on AMD, NVIDIA and Intel cards that report one, and each result shows how hot the card got.
 - **Results that stay** - Results are kept after you delete a model on Skypane's list, and a failed test stays in red with the reason until you test again.
 - **House, Tools and Speed** - Ratings follow real tests, your own or shared ones: green is good, orange is so-so and red is poor.

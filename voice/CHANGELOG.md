@@ -12,6 +12,16 @@ had only small fixes.
 
 ---
 
+## 1.1.16 · Dec 31, 2026
+
+- **Quicker answers.** There is less waiting after you've said something.
+- **Fewer long waits** when speech to text runs on a graphics card. Unlocking, opening and the alarm are still double-checked.
+- **The first question after a start** shouldn't take as long when the home AI runs on a graphics card.
+- **Easier on small computers.** The home AI uses less memory, and speech to text is faster on small processors.
+- **Find the best model starts with the best few.** Voice picks up to 4 models for your computer; the others are under "Test more".
+- **Which models Skypane tested.** Each model on the Local AI page says how it did in our own test, or that we haven't tested it yet.
+- **The speech test is simpler.** It shows whether speech to text works and how fast it is, without a score.
+
 ## 1.1.14 · Dec 29, 2026
 
 - **Only one speaker answers.** When several speakers hear you, the one that hears you best answers, and the others turn off again. They may still light up or chime for a moment first.
