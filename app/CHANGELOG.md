@@ -228,7 +228,7 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Location requests:** when someone wants to see where a paused phone is, its owner gets a request with Share once,
   Resume sharing or Not now. Nothing is shared without the owner's say.
 - **Always allow:** let trusted people see where you are, even while paused. You can stop allowing at any time.
-- Every time your phone is located, you see who did it and when.
+- Every time your phone is located while sharing is paused, you see who did it and when.
 - **Pause alerts about family,** with an "Ask to share" button.
 
 ## 0.34.0 · Dec 9, 2026
