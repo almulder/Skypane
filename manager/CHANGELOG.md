@@ -2,6 +2,13 @@
 
 Skypane is developed in a private repository; this is the plain-words list of what each release added or fixed. Newest first.
 
+## 3.1.161 · Jan 2, 2027
+- **Serious alerts are always heard,** even with the panel's volume at 0 (unless that panel's alert sounds are turned off). Alarms and timers still follow the volume slider, and the panel now says so when it's at 0.
+- **An alarm ringing during a serious alert:** the alert is on top, and the alarm is still there to stop afterward.
+- **A finished timer closes the screensaver,** so you can see which one ended. During the panel's screen-off hours the screen stays dark and you only hear it.
+- **Your settings are safer:** when a settings file can't be read for a moment, Skypane keeps using the last good one and doesn't save over it. The Health page says so if it lasts.
+- **With Skypane app 0.47.0 or newer:** logging out ends that phone's notifications, "I'm safe" says whether anyone was told, a phone with location tracking off says so, and the person you ask for their location sees who asked.
+
 ## 3.1.160 · Dec 31, 2026
 - **A volume slider on the music screensaver,** with a mute button. When rooms play together it sets the volume of the whole group. It shows with the other music buttons, except on round screens.
 - **On an upright screen,** the music screensaver has more room for the song and its buttons.
