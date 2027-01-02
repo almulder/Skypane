@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do as of version 1.1.16 (December 31, 2026).
+What Skypane Voice can do as of version 1.1.17 (January 1, 2027).
 
 Skypane Voice adds private voice control to a Skypane home. It runs as one Docker container on your own computer, turns speech into text and back at home, and controls your Hubitat devices through Skypane or directly, with no Home Assistant and no extra hub. Voice is still with a small group of testers and has no public download yet; this page lists what is in the product today.
 
@@ -104,7 +104,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Wake word** - Pick the wake word a speaker listens for from the ones it offers; most start with "Okay Nabu" and some speakers can't change it from Voice.
 - **Keep listening after answering** - The speaker can listen again for a few seconds after an answer, so you can follow up without the wake word. When Voice asks you a question, it always listens for your answer; if it keeps not understanding, it says so and stops.
 - **Say when it's thinking** - The speaker says a short notice such as "Let me think." when an answer takes a moment, with "Test the notice" to hear it.
-- **Quieter answer when I whisper (in testing)** - A whispered request gets a quieter answer, and you can adjust how quiet and how sensitive it is; quiet whispers may still be missed. Answer "Are you sure?" out loud, because a whispered answer may not count; that question is always asked at normal volume.
+- **Quieter answer when I whisper (in testing)** - A whispered request gets a quieter answer, and you can adjust how quiet and how sensitive it is; quiet whispers may still be missed. Answer "Are you sure?" out loud, because a whispered answer may not count; that question is always asked at normal volume. No sound is kept for this.
 - **The speaker's own controls** - Volume, mute, lights and other switches the speaker reports are shown in groups (Controls, Settings, Advanced for tinkerers, Diagnostics) while it is online.
 - **Firmware** - "Check for updates" asks the speaker to get its maker's firmware; Voice never installs anything on its own, and this is not offered for speakers without encryption.
 - **Sounds and announcements** - Voice plays timer and alarm sounds and spoken announcements on the speaker.
@@ -191,7 +191,7 @@ Skypane Voice adds private voice control to a Skypane home. It runs as one Docke
 - **Missed** - If nobody could hear it, the note changes to "Missed".
 - **For somebody else** - "Remind Alex at 5 to take out dinner" goes to that person's phone.
 - **From your phone** - A reminder you ask for in the Skypane app comes on that phone only.
-- **Change, list or cancel** - "No, 7 PM", "what are my reminders?" or "cancel the reminder about Mom".
+- **Change, list or cancel** - "No, 7 PM", "what are my reminders?" or "cancel the reminder about Mom". A reminder you heard but never cleared goes away after a day.
 - **Works without an AI** - Reminders need Skypane Manager. Daily and weekly reminders aren't there yet.
 
 ## Lists, weather, calendar and time

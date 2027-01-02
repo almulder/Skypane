@@ -12,6 +12,17 @@ had only small fixes.
 
 ---
 
+## 1.1.17 · Jan 1, 2027
+
+- **Whisper mode no longer keeps any sound.** Voice used to save the last few requests from speakers with this feature on, to tune it, and the page didn't say so. That has stopped, and saved files are deleted when this version starts. A backup of your server may still hold old copies.
+- **Your reminder list starts with what matters.** First the ones that couldn't be delivered, then the coming ones, then the ones not done yet.
+- **Old reminders end by themselves.** One that was said or shown goes away after a day. One nobody could hear or see stays for a week.
+- **Clearer answers about reminders.** "Next Friday" is answered with the date, and Voice says why when it can't do one.
+- **A timer that ended while Voice was off** is reported with how long ago it ended. After more than an hour, Voice stays quiet.
+- **Only real locks count as locks.** A door or garage opener that has the same name as a lock you allowed can't be opened by that choice.
+- **Several model downloads never fill the disk.** Voice keeps 10 GB free when more than one is waiting.
+- **If your browser blocks the EchoMuse window,** Voice says so and shows a button to open it.
+
 ## 1.1.16 · Dec 31, 2026
 
 - **Quicker answers.** There is less waiting after you've said something.

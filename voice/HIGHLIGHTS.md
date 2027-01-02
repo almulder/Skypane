@@ -2,7 +2,7 @@
 
 [Back to the Voice page](README.md)
 
-What Skypane Voice can do today, in short. As of version 1.1.16 (December 31, 2026).
+What Skypane Voice can do today, in short. As of version 1.1.17 (January 1, 2027).
 Voice is with a small group of testers and has no public download yet.
 
 ## Talking to your home
