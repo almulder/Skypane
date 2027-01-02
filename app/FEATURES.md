@@ -2,7 +2,7 @@
 
 [Back to the app page](README.md)
 
-What the Skypane app can do as of version 0.46.0 (December 2026).
+What the Skypane app can do as of version 0.47.0 (January 2027).
 
 The Skypane app is the Android phone app for a Skypane home, the self-hosted dashboard system built around a Hubitat hub. It puts your dashboards, devices, shared lists and alerts on your phone, and gives your family a private location map, trip history and help alerts whose data is kept on your own Skypane at home instead of someone else's cloud. Where a feature needs extra setup or is still in testing, this page says so.
 
@@ -106,7 +106,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
 - **Read and jump** - Tap a notification to read the whole message; one about a person, a list, Monitor or the driving summary then offers to open it.
 - **Unread counts** - A number on the bell and, where your phone's home screen shows one, on the app icon; choose whether lists and arrivals and departures are counted.
 - **In the notification shade** - Pull a notification open to read its full text. Skypane can have a newer notice replace the older one about the same thing, and family arrivals and departures are grouped together.
-- **Someone at a camera** - A notification with the camera's picture; a tap opens that camera live. If you turn it on, the picture also pops up on the screen of an unlocked phone. For Frigate cameras (Skypane 3.1.134 or newer) and UniFi Protect cameras (3.1.135 or newer), and off until it is turned on for a person. From Skypane 3.1.137 on, each person's cameras are picked in the Manager: Phones → the phone → Camera notifications.
+- **Someone at a camera** - A notification with the camera's picture; a tap opens that camera live. If you turn it on, the picture also pops up on the screen of an unlocked phone. For Frigate cameras (Skypane 3.1.134 or newer) and UniFi Protect cameras (3.1.135 or newer), and off until it is turned on for a person. From Skypane 3.1.137 on, each person's cameras are picked in the Manager: Phones → the phone → Camera notifications. Pictures in notifications can be turned off for text only.
 - **Finish it from the phone** - A button on the notification, and in the list, marks a trash reminder as done or dismisses an alert of level 1 to 3 or a Voice notice, on every panel and on the other phones (needs Skypane 3.1.131 or newer).
 - **Kinds and levels** - Choose which kinds of notification you get, and from which of the five levels for Skypane alerts:
   - Always on: a possible crash, "I need help", and level 5 alarms.
@@ -156,7 +156,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
 - **Pause sharing** - Stops sending live positions and trips until you turn sharing back on, from the GPS tab, the tracking notice or the "Share location" tile in Quick Settings; the phone has to be unlocked first. Your family sees "paused" instead of where you are, not a broken phone, and Skypane still knows whether you are home or away.
 - **Who is told when I pause** - Shown before you pause; your Skypane admin decides who is told.
 - **Location requests** - When someone asks to see a paused phone, you choose Share once, Resume sharing or Not now. The request shows over every tab and as a notification, says only "Location request" on the lock screen, and expires after an hour.
-- **Allowed to locate without asking** - Tick "Always allow" on a request and that person can see where you are while you are paused without asking again; you get a notice every time they look, with Stop allowing right on it. Only you can add people to this list, and you can take them off it in Settings > GPS & Family.
+- **Allowed to locate without asking** - Tick "Always allow" on a request and that person can see where you are while you are paused without asking again; you get a notice every time they look, with Stop allowing right on it. Only you can add people to this list, and you can take them off it in Settings > GPS & Family. With location tracking off, you are always asked first.
 - **Ask to share** - If your admin lets you ask, send a request to a family member who has paused, from their card on the map or from the notification that they paused.
 - **Locate now** - An admin can ask your phone for a fresh position from the Skypane Manager; a paused phone is not located this way and gets a request instead.
 - **I'm a passenger** - Tell Skypane you are not the one driving, for a time you pick in 15-minute steps (up to about a day), or until you tap "I'm driving again"; phones an admin allows can also mark family members as passengers.
@@ -194,7 +194,7 @@ The Skypane app is the Android phone app for a Skypane home, the self-hosted das
 ## Help and crash alerts
 
 - **I'm in trouble** - A red button on the GPS tab: hold "Hold for help" for 2 seconds, and after a silent 10-second countdown (or Send now) the family members chosen in the Manager are alerted and see where you are, with your location shared every few seconds until you say "I'm safe".
-- **Only you can call it off** - Cancelling the countdown or saying "I'm safe" asks for your app PIN.
+- **Only you can call it off** - Cancelling the countdown or saying "I'm safe" asks for your app PIN. The app keeps sending "I'm safe" for up to an hour if needed, and tells you whether your family was told.
 - **Call 911** - Always on the help and crash screens, next to your street address and GPS position to read out.
 - **Keeps trying** - If Skypane cannot be reached, the alert is retried for 10 minutes, and the screen tells you if it could not be sent.
 - **Help shortcut** - "Help" on the app icon opens the help screen directly, and help and crash screens work even while the app is locked.

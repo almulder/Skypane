@@ -35,6 +35,18 @@ Work in progress since 0.38.2. Mostly under-the-hood reliability work.
 - **Trip recording fix:** a trip that was still open when location tracking was turned off is now closed properly,
   so the next trip starts and records as it should.
 
+## 0.47.0 · Jan 1, 2027
+
+- **"I'm safe" keeps trying.** After a help alert, the app keeps sending "I'm safe" for up to an hour, even with the screen closed, and tells you whether your family was told.
+- **Clearer help alert while sharing is paused.** It now says that your family can't follow where you go.
+- **Tracking off means off.** With location tracking off, nobody gets your location unless you say yes to that request. This also goes for people you set to "Always allow".
+- **See who asked for your location.** A quiet notice names the person and the time. Needs a coming Skypane update.
+- **Camera pictures in notifications are your choice.** Turn them off under Settings > Notifications > Cameras to get text only, also on the lock screen.
+- **Disarming at home is stricter.** The phone counts as home when it's on your home Wi-Fi or has a real location reading there. With Location turned off, an old "home" is no longer repeated.
+- **Logging out is more reliable.** If the app closes halfway through, it finishes logging out the next time you open it.
+- **Plainer words when something isn't done.** The app says why, and the widget tells you when Voice isn't available.
+- **Open-source licenses** are now listed under Settings > About & diagnostics.
+
 ## 0.46.0 · Dec 31, 2026
 
 - **Lists update faster, with less work for your phone.** A change someone else makes usually shows within a few seconds. Needs Skypane 3.1.158 or newer; with an older one, lists work as before.
